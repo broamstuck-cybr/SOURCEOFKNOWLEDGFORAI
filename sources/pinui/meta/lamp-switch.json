@@ -1,0 +1,67 @@
+{
+ "slug": "lamp-switch",
+ "category": "controls",
+ "name": "Lamp Switch",
+ "clip": "/clips/loop/lamp-switch.mp4?v=2",
+ "poster": "/clips/loop/lamp-switch.jpg?v=2",
+ "hero": false,
+ "sound": false,
+ "zoom": 1,
+ "stage": "#e4dfd6",
+ "clipStage": "#e0ddd4",
+ "stageDark": "#313539",
+ "isNew": false,
+ "tagline": "A hanging ceramic lamp that swings on a cord and toggles with a liquid switch.",
+ "blurb": "A ceramic pendant lamp that drops in on its cord, lands into a stretch and a swing, and switches itself on. Pull the lamp down past the detent to click the light like a pull-chain, or drag the liquid switch with elastic rubber-banding. Turning it on flickers the bulb to life, casting a warm beam and ambient glow.",
+ "highlights": [
+  "Physics pendulum swing",
+  "Pull-cord chain detent",
+  "Liquid gooey switch",
+  "Bulb warm-up flicker"
+ ],
+ "usage": "import LampSwitch from \"@/components/library/LampSwitch\";\n\n<LampSwitch theme=\"dark\" onToggle={(on) => console.log(on)} />",
+ "props": [
+  {
+   "name": "autoOn",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "Switch the light on by itself once the lamp has dropped in and landed."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "A dim room with a warm bulb, or the same lamp in a daylit parchment room."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "fallback": "354",
+   "note": "The card's size in px at most. It shrinks to fit a narrow container, and the physics scales with it."
+  },
+  {
+   "name": "onToggle",
+   "type": "(on) => void",
+   "note": "Fired whenever the light turns on or off — by the switch, or by pulling the lamp."
+  }
+ ],
+ "files": [
+  {
+   "name": "LampSwitch.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "lamp-switch.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "A suspended pendant lamp drawn inside an architectural shadow box. The lamp hangs on a flexible cord governed by semi-implicit Euler integration: drag it sideways to set it swinging on a pendulum, or tug it down past the detent to click the pull-chain mechanism and toggle the light.",
+   "The toggle switch at the base uses an SVG gooey filter: dragging the knob stretches a trailing drop that snaps with velocity projection. Turning it on runs a realistic bulb warm-up flicker sequence, illuminating the room with a radial beam and glowing ambient halo."
+  ]
+ },
+ "origin": {
+  "label": "On,off"
+ }
+}

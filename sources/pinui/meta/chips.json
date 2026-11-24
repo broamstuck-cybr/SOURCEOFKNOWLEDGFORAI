@@ -1,0 +1,84 @@
+{
+ "slug": "chips",
+ "category": "controls",
+ "name": "Chips",
+ "clip": "/clips/loop/chips.mp4",
+ "poster": "/clips/loop/chips.jpg",
+ "sound": true,
+ "zoom": 0.94,
+ "stage": "#edeae4",
+ "stageDark": "#121211",
+ "wide": true,
+ "isNew": false,
+ "tagline": "A selection list of 3D chips that press into the surface.",
+ "blurb": "Every chip is extruded: its lip is a hard shadow as deep as the chip travels, and a press drives it down by exactly that much while the lip shrinks to match, so it lands on its own edge instead of just shrinking. The selected chip stays pressed in, inverted, a pixel proud of the surface.",
+ "highlights": [
+  "A real press, not a scale",
+  "Light and dark",
+  "Synthesised clicks",
+  "Arrow-key navigation"
+ ],
+ "usage": "import Chips from \"@/components/library/Chips\";\n\n<Chips corner={20} shadow={50} rows={2} theme=\"light\" />",
+ "props": [
+  {
+   "name": "corner",
+   "type": "number",
+   "fallback": "20",
+   "note": "Chip radius, clamped to 0–40px."
+  },
+  {
+   "name": "shadow",
+   "type": "number",
+   "fallback": "50",
+   "note": "How far the cast shadow is thrown, 0–100."
+  },
+  {
+   "name": "rows",
+   "type": "2 | 3 | 4",
+   "fallback": "2",
+   "note": "Rows of four chips. Changing it drops the new set in."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "Paper chips, or graphite. The selected chip is the inverse in both."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "Press, release, select and hover clicks, synthesised at play time."
+  },
+  {
+   "name": "defaultValue",
+   "type": "string | null",
+   "fallback": "\"start\"",
+   "note": "The chip selected on first render."
+  },
+  {
+   "name": "onChange",
+   "type": "(value) => void",
+   "note": "Fired with the selected chip's id, or null once it is deselected."
+  }
+ ],
+ "files": [
+  {
+   "name": "Chips.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "chips.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "Each chip is a little block with depth. Its lip is a hard shadow exactly as deep as the chip can travel, so pressing it drives the chip down onto its own edge while the lip shrinks to match — the soft ground shadow squashes with it. Hover lifts the chip a few pixels and tips its icon; letting go springs it back up with a pop.",
+   "Selecting a chip leaves it pressed in and inverted; selecting it again lets it back up. Every click is synthesised — a noise transient through a bandpass for the plastic, and a pitched body that drops fast for the travel — so there is nothing to download, and no two clicks are quite the same. The component sizes itself off its own width, so the same chips work on a stage, in a sidebar or on a phone."
+  ]
+ },
+ "origin": {
+  "label": "Chips"
+ }
+}

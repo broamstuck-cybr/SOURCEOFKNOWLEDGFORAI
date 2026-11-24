@@ -1,0 +1,14 @@
+{
+ "slug": "odometer-pricing",
+ "name": "Odometer Pricing",
+ "category": "pricing",
+ "thumb": "/blocx/thumbs/odometer-pricing.webp",
+ "files": [
+  "OdometerPricing.tsx",
+  "odometer-pricing.css"
+ ],
+ "summary": "Prices roll like an odometer on billing.",
+ "note": "Three plans with a billing switch: prices roll like an odometer, the popular plan glows with grain and a light trail follows the cursor; a swipeable row on phones.",
+ "stack": "React · CSS · Motion",
+ "canvas": "#ffffff"
+}

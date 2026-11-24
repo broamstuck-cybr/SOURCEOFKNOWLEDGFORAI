@@ -1,0 +1,80 @@
+{
+ "slug": "weather",
+ "category": "cards",
+ "name": "Weather",
+ "clip": "/clips/loop/weather.mp4",
+ "poster": "/clips/loop/weather.jpg",
+ "hero": false,
+ "sound": false,
+ "zoom": 1.15,
+ "stage": "#ebebeb",
+ "stageDark": "#0e0e0f",
+ "wide": true,
+ "isNew": false,
+ "tagline": "A weather square that opens out into a five-day forecast.",
+ "blurb": "One card, two states. Tap the square and it springs open into a black shell with the forecast sliding out beside it; pick a day and the panel takes its colour while the temperature rolls to the new reading, digit by digit. Every dimension is a custom property, so a tap mid-flight retargets from wherever the card has got to.",
+ "highlights": [
+  "Square to forecast",
+  "Rolling odometer",
+  "Recolours by day",
+  "Light and dark"
+ ],
+ "usage": "import Weather from \"@/components/library/Weather\";\n\n<Weather city=\"Los Angeles\" theme=\"light\" onSelect={(day) => console.log(day)} />",
+ "props": [
+  {
+   "name": "city",
+   "type": "string",
+   "fallback": "\"Los Angeles\"",
+   "note": "The city on the square, compact card."
+  },
+  {
+   "name": "forecastCity",
+   "type": "string",
+   "fallback": "\"Amsterdam\"",
+   "note": "The city once the card has opened into the forecast."
+  },
+  {
+   "name": "days",
+   "type": "WeatherDay[]",
+   "fallback": "Mon–Fri",
+   "note": "Day, condition, label, low and high. The first is shown on arrival."
+  },
+  {
+   "name": "defaultExpanded",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Start opened out rather than as the square."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "A black shell for a pale page, or a graphite one with a hairline edge for a dark page."
+  },
+  {
+   "name": "onSelect",
+   "type": "(day, index) => void",
+   "note": "Fired when a day is picked from the forecast."
+  }
+ ],
+ "files": [
+  {
+   "name": "Weather.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "weather.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "Shut, it is a yellow square: the condition, the temperature and the city. Tap it and the card widens into a black shell, the panel shrinks into its left side, and a dark five-day forecast slides out beside it, its rows arriving forty milliseconds apart. On a phone there is no room to go sideways, so the forecast stacks underneath and slides up instead — the same transitions with different numbers.",
+   "Pick a day and the panel takes its colour — yellow for sun, pale blue for cloud, slate for rain — while the condition swaps through a blur and the temperature rolls. Each digit is a strip of 0 to 9 behind a clipping box, so a new reading only slides the strips, and a second pick mid-roll carries on from wherever they are. Everything is a CSS transition on custom properties, so nothing ever snaps back to start."
+  ]
+ },
+ "origin": {
+  "label": "Weather-UI",
+  "href": "https://github.com/Rachit315/Weather-UI"
+ }
+}

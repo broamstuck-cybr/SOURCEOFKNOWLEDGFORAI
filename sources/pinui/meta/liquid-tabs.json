@@ -1,0 +1,68 @@
+{
+ "slug": "liquid-tabs",
+ "category": "lists",
+ "name": "Liquid Tabs",
+ "clip": "/clips/loop/liquid-tabs.mp4?v=2",
+ "poster": "/clips/loop/liquid-tabs.jpg?v=2",
+ "hero": false,
+ "sound": false,
+ "zoom": 1,
+ "stage": "#e9e9eb",
+ "clipStage": "#e8e8e8",
+ "spill": true,
+ "stageDark": "#0c0c0e",
+ "isNew": false,
+ "tagline": "A notifications card whose active tab is liquid, flowing from tab to tab.",
+ "blurb": "The card and its active tab are one liquid shape: switch tabs and the tab slides under the next label, flowing into the card on the way. Rows leave toward where you came from and arrive from where you went, through a blur; the selected row's avatar inverts with a bounce, and the chevron swaps the third tab from an overflow menu.",
+ "highlights": [
+  "Liquid folder tab",
+  "Direction-aware rows",
+  "Overflow tab menu",
+  "Light and dark"
+ ],
+ "usage": "import LiquidTabs from \"@/components/library/LiquidTabs\";\n\n<LiquidTabs corner={20} rows={4} theme=\"light\" onSelect={(item, tab) => console.log(tab, item)} />",
+ "props": [
+  {
+   "name": "corner",
+   "type": "number",
+   "fallback": "20",
+   "note": "The card's corner radius, clamped to 0–40px. The tab and the menu follow it."
+  },
+  {
+   "name": "rows",
+   "type": "2 | 3 | 4",
+   "fallback": "4",
+   "note": "How many rows each tab shows; the card is exactly that tall."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "A white card on a grey strip, or graphite on near-black."
+  },
+  {
+   "name": "onSelect",
+   "type": "(item, tab) => void",
+   "note": "Fired when a row is selected, with the tab it is on."
+  }
+ ],
+ "files": [
+  {
+   "name": "LiquidTabs.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "liquid-tabs.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The card's body and the active tab are drawn as two shapes under one goo filter, so the tab reads as part of the card — a folder tab — and when you switch, it slides under the next label on a spring and the two run together on the way. The grey strip behind the other tabs sits outside the filter, so they stay flat.",
+   "The rows know which way you went: they leave toward the tab you came from and arrive from the one you went to, through a blur, on a short stagger. Hovering slides one highlight between rows, the selected row's avatar inverts with a small bounce, and the chevron opens an overflow menu whose pick replaces the third tab — its label rolling over as the tab slides to it. Arrow keys move between tabs."
+  ]
+ },
+ "origin": {
+  "label": "tab"
+ }
+}

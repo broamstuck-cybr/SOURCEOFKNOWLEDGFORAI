@@ -1,0 +1,73 @@
+{
+ "slug": "selection-list",
+ "category": "lists",
+ "name": "Selection List",
+ "clip": "/clips/loop/selection-list.mp4",
+ "poster": "/clips/loop/selection-list.jpg",
+ "sound": false,
+ "zoom": 1,
+ "stage": "#f6f4f1",
+ "clipStage": "#f6f4f1",
+ "stageDark": "#221f20",
+ "isNew": false,
+ "tagline": "A single-choice list whose halves snap together like magnets.",
+ "blurb": "Each row is a coloured swatch and a grey label held a few pixels apart. Pick one and the two halves accelerate into each other, recoil a hair on contact and settle, the colour wiping across the label the moment they touch. Pick another and the old one's colour leaves through the right before its halves spring apart.",
+ "highlights": [
+  "Magnetic snap",
+  "Colour wipes in on contact",
+  "Wipes out through the right",
+  "Arrow keys and Escape"
+ ],
+ "usage": "import SelectionList from \"@/components/library/SelectionList\";\n\n<SelectionList theme={theme} onChange={(index) => console.log(index)} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "Pale label chips that read on a warm off-white or on a warm near-black field."
+  },
+  {
+   "name": "items",
+   "type": "{ label, accent, dark, activeText }[]",
+   "fallback": "Chat · Questions · Articles · Communities",
+   "note": "Each row's label, its swatch and fill colour, the dark tone for its dot and picked swatch, and the label's colour once picked."
+  },
+  {
+   "name": "defaultValue",
+   "type": "number | null",
+   "fallback": "0",
+   "note": "Which row fills once the list has arrived; null leaves them all empty."
+  },
+  {
+   "name": "onChange",
+   "type": "(index | null) => void",
+   "note": "Called with the picked row, or null when the choice is cleared — picking the same row again, or Escape."
+  },
+  {
+   "name": "label",
+   "type": "string",
+   "fallback": "\"Content types\"",
+   "note": "What the group is announced as."
+  }
+ ],
+ "files": [
+  {
+   "name": "SelectionList.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "selection-list.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "Every row is 32px and everything else is derived from it: a square swatch with a dot, and a label held 4px away. Picking a row moves each half half the gap plus half a pixel, so the two overlap and no hairline shows — accelerating in, recoiling a hair on contact and settling, on one keyframed tween. The label's colour, the swatch's darker tone and the dot's pop all wait for that moment of contact.",
+   "The fill is a clip-path with two edges. Picking wipes it in from the left; letting go wipes it out through the right; and interrupting either one reverses from wherever the edges are, so quick changes never jump. Only one row is picked at a time — the old one lets go as the new one snaps — and picking it again clears the choice.",
+   "Hovering a row nudges it right, pops its dot and teases its halves a little closer together. The rows take the arrow keys, Home and End, report their state as pressed buttons, and Escape clears the choice. On arrival the rows slide in one after another and the first one fills; with reduced motion it all simply lands."
+  ]
+ },
+ "origin": {
+  "label": "Folder · selection list"
+ }
+}

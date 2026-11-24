@@ -1,0 +1,15 @@
+{
+ "slug": "synais-footer",
+ "name": "Synais Footer",
+ "category": "footer",
+ "thumb": "/blocx/thumbs/synais-footer.webp",
+ "files": [
+  "SynaisFooter.tsx",
+  "synais-footer.css"
+ ],
+ "summary": "Dark link columns over a giant cream wordmark.",
+ "isNew": true,
+ "note": "A near-black finance footer: brand, socials and a working newsletter field, four columns of links and a fine-print row, with \"synais.\" set huge in cream, rising a letter at a time and bleeding off the bottom edge. Four columns on desktop, two on a tablet; pass onSubscribe to add the address to your list.",
+ "stack": "Next.js · React · CSS · Motion",
+ "canvas": "#0b0b0b"
+}

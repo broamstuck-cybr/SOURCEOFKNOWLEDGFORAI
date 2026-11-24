@@ -1,0 +1,87 @@
+{
+ "slug": "task-card",
+ "category": "cards",
+ "name": "Task Card",
+ "clip": "/clips/loop/task-card.mp4",
+ "poster": "/clips/loop/task-card.jpg",
+ "hero": false,
+ "sound": false,
+ "zoom": 1.3,
+ "stage": "#f6f6f7",
+ "clipStage": "#0a0a0b",
+ "stageDark": "#0a0a0b",
+ "spill": true,
+ "isNew": false,
+ "tagline": "A task with subtasks on a connector tree, progress, priority and status.",
+ "blurb": "A task card with its subtasks hung off one pixel-crisp connector tree. Tick one and its ring fills on a spring while the progress pill counts up and its bar fills; finish them all and the status turns to Done by itself. Priority and Status are coloured pills whose labels roll over as their width follows, and the ⋯ menu completes or resets everything.",
+ "highlights": [
+  "Pixel-crisp connector tree",
+  "Spring checkboxes",
+  "Status follows progress",
+  "Rolling pill labels"
+ ],
+ "usage": "import TaskCard from \"@/components/library/TaskCard\";\n\n<TaskCard theme=\"light\" onChange={({ subtasks, priority, status }) => console.log(subtasks, priority, status)} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "A white card on soft grey, or graphite on near-black; every surface cross-fades when it changes."
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "fallback": "\"Design System\"",
+   "note": "The task's name in the header."
+  },
+  {
+   "name": "subtasks",
+   "type": "{ label, done }[]",
+   "fallback": "four design tasks",
+   "note": "The subtasks; Reset in the ⋯ menu returns to these."
+  },
+  {
+   "name": "priority",
+   "type": "string",
+   "fallback": "\"Urgent\"",
+   "note": "Urgent, High, Medium or Low."
+  },
+  {
+   "name": "status",
+   "type": "string",
+   "fallback": "\"In Progress\"",
+   "note": "To Do, In Progress, In Review or Done; it follows the subtasks as they are ticked."
+  },
+  {
+   "name": "people",
+   "type": "{ name, avatar?, color? }[]",
+   "fallback": "three people",
+   "note": "The assignees; without an avatar, or if it fails to load, the initial shows."
+  },
+  {
+   "name": "onChange",
+   "type": "({ subtasks, priority, status }) => void",
+   "note": "Fired whenever anything on the card changes."
+  }
+ ],
+ "files": [
+  {
+   "name": "TaskCard.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "task-card.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The subtasks hang off a single SVG tree — a trunk that curves into the last row and a branch to every checkbox — drawn from the same geometry as the checkboxes, so each branch ends exactly under its ring's stroke and the join is seamless. Every stroke is snapped to whole device pixels and re-snapped when the window or the display's scaling changes, so at 125% or 150% no segment paints heavier than the others. On arrival the trunk draws down and the branches reach out on a stagger.",
+   "Ticking a subtask fills its ring on a spring and draws the tick; the progress pill counts up a number at a time, its bar fills, and its icon turns green once everything is done. Status follows along: complete every subtask and it becomes Done; reopen one and it goes back to In Progress.",
+   "Priority and Status are pills tinted by their value, with their own light and dark tones. Each opens a small menu that takes the arrow keys and Escape and closes on a press outside; picking an option slides the old label up and out and the new one in while the pill's width follows on the same spring. The ⋯ menu marks every subtask complete or resets them."
+  ]
+ },
+ "origin": {
+  "label": "tab"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "cart-card",
+ "category": "cards",
+ "name": "Add To Cart",
+ "clip": "/clips/loop/cart-card.mp4",
+ "poster": "/clips/loop/cart-card.jpg",
+ "sound": true,
+ "zoom": 1,
+ "stage": "#ececec",
+ "isNew": false,
+ "tagline": "A product card that is only a photo until you open it.",
+ "blurb": "Both growing regions are measured at their natural height and then sprung to it, so neither can be outgrown by its own content. The knob's transform is owned by the drag rather than by a spring, so the pointer is tracked exactly and nothing ever fights over the same property.",
+ "highlights": [
+  "Measured, not hard-coded",
+  "Drag, or arrow keys",
+  "Gooey heart burst",
+  "A cue for every beat"
+ ],
+ "usage": "import CartCard from \"@/components/library/CartCard\";\n\n<CartCard title=\"Air Force 1 Low Supr…\" brand=\"Nike\" price={59} />",
+ "props": [
+  {
+   "name": "title",
+   "type": "string",
+   "fallback": "\"Air Force 1 Low Supr…\"",
+   "note": "Clipped to one line, so anything fits."
+  },
+  {
+   "name": "brand",
+   "type": "string",
+   "fallback": "\"Nike\"",
+   "note": "The line under the title."
+  },
+  {
+   "name": "price",
+   "type": "number",
+   "fallback": "59",
+   "note": "Unit price. The figure rolls to price × quantity."
+  },
+  {
+   "name": "image",
+   "type": "string",
+   "fallback": "\"/library/shoe.jpg\"",
+   "note": "Multiplied onto the tile, so a white backdrop melts away."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "A synthesised cue for every interaction."
+  },
+  {
+   "name": "onConfirm",
+   "type": "(order) => void",
+   "note": "Fired once the slider is taken all the way across."
+  }
+ ],
+ "files": [
+  {
+   "name": "CartCard.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "cart-card.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "Shut, the card is only a photograph. Click the tile and the detail opens out of it: title, price, the bag, and a track you drag to confirm. Both growing regions are measured at their natural height and then sprung to it, so neither can ever be outgrown by its own content.",
+   "The knob's transform belongs to the drag rather than to a spring, so the pointer is tracked exactly and nothing fights over the same property — and if dragging is not for you, the track takes Enter and the arrow keys. Take it past nine tenths and the order lands: the card drops back to its small shape and the confirmation arrives underneath it."
+  ]
+ },
+ "origin": {
+  "label": "Cart"
+ }
+}

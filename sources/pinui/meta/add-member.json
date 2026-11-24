@@ -1,0 +1,77 @@
+{
+ "slug": "add-member",
+ "category": "lists",
+ "name": "Add Member",
+ "clip": "/clips/loop/add-member.mp4",
+ "poster": "/clips/loop/add-member.jpg",
+ "sound": false,
+ "zoom": 1.2,
+ "stage": "#f1f1f1",
+ "stageDark": "#08080a",
+ "isNew": false,
+ "tagline": "Pick people for a project, and watch their faces fly into the stack.",
+ "blurb": "The header springs the list open. Each row's toggle fills with a gooey drop that turns its plus into a minus, and the face flies from the row into the stack above Add to Project. Every sequence writes its end state down once it has had its time, so a background tab can never leave the card half-open.",
+ "highlights": [
+  "Gooey plus-to-minus",
+  "Faces fly to the stack",
+  "Paged list",
+  "Light and dark"
+ ],
+ "usage": "import AddMember from \"@/components/library/AddMember\";\n\n<AddMember corner={20} rows={4} theme=\"light\" onAdd={(names) => invite(names)} />",
+ "props": [
+  {
+   "name": "corner",
+   "type": "number",
+   "fallback": "20",
+   "note": "Card radius, clamped to 0–40px. The blue shell adds 12 to it."
+  },
+  {
+   "name": "rows",
+   "type": "2 | 3 | 4",
+   "fallback": "4",
+   "note": "People per page. The pager turns the rest."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "The card and its type invert; the blue shell stays blue."
+  },
+  {
+   "name": "open",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Start expanded rather than as a single header."
+  },
+  {
+   "name": "members",
+   "type": "Member[]",
+   "fallback": "eight people",
+   "note": "Name, role, portrait, status and an optional ring."
+  },
+  {
+   "name": "onAdd",
+   "type": "(names) => void",
+   "note": "Fired with the chosen names when Add to Project is pressed."
+  }
+ ],
+ "files": [
+  {
+   "name": "AddMember.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "add-member.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "Shut, the card is a single header. Press it and the list springs open, its rows sliding in one after another. The toggle on each row is drawn through an SVG goo filter: choosing someone floods it with a drop that splits and merges back as the plus folds into a minus, and their face lifts off the row and arcs into the stack of chosen people.",
+   "Add to Project confirms the lot — the stack hops, the button turns green with a tick and the count of people added — and then every row springs back to a plus and the bar folds away. The arrows and View All Members turn the list a page at a time, from the side you turned toward."
+  ]
+ },
+ "origin": {
+  "label": "Add member"
+ }
+}

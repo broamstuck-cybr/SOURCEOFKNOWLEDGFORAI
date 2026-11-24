@@ -1,0 +1,15 @@
+{
+ "slug": "pixelkit-sign-in",
+ "name": "Pixelkit Sign In",
+ "category": "auth",
+ "thumb": "/blocx/thumbs/pixelkit-sign-in.webp",
+ "files": [
+  "PixelkitSignIn.tsx",
+  "pixelkit-sign-in.css"
+ ],
+ "summary": "A lime tile, three providers and a magic link.",
+ "isNew": true,
+ "note": "A quiet one-column sign-in with no card: a lime app tile whose four pixels pop in, Google, GitHub and Apple side by side, an \"or\" rule, and an email field with a black Continue button for a magic link, then the terms. The rows rise and un-blur on a stagger, and the button rolls to \"Sending link…\" and \"Check your inbox\". Pass onSubmit to send the link.",
+ "stack": "Next.js · React · CSS · Motion",
+ "canvas": "#ffffff"
+}

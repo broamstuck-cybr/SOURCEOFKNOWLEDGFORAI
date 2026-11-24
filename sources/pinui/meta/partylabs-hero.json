@@ -1,0 +1,15 @@
+{
+ "slug": "partylabs-hero",
+ "name": "iPartyLabs Hero",
+ "category": "hero",
+ "thumb": "/blocx/thumbs/partylabs-hero.webp",
+ "files": [
+  "PartylabsHero.tsx",
+  "partylabs-hero.css"
+ ],
+ "summary": "A headline floating in a field of party photos.",
+ "isNew": true,
+ "note": "A glass nav with a search pill, a centred thesis and about thirty photos hand-placed at five depths around it. Depth sets each photo's size, blur, saturation, shadow and parallax, so the field reads as space; the photos fly out from the headline into place and keep drifting. The search cycles suggestions and \"/\" focuses it; on a phone the nav folds into a sheet. Photos are Unsplash.",
+ "stack": "Next.js · React · CSS · Motion",
+ "canvas": "#f7f5f1"
+}

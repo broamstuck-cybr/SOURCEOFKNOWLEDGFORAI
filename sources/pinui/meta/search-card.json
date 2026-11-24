@@ -1,0 +1,68 @@
+{
+ "slug": "search-card",
+ "category": "controls",
+ "name": "Search Card",
+ "clip": "/clips/loop/search-card.mp4",
+ "poster": "/clips/loop/search-card.jpg",
+ "sound": false,
+ "zoom": 1,
+ "stage": "#ececef",
+ "clipStage": "#ececef",
+ "stageDark": "#0b0b0d",
+ "isNew": true,
+ "tagline": "A centred search bar that rises and morphs open into a card of recent searches.",
+ "blurb": "A small search pill with a ⌘K hint, resting in the middle of the stage. Focus it and it rises as the same surface grows into a card: a panel of recent searches unfolds under it, each with its own drawn tile, and a row of category chips below. One sheet glides between the rows under the pointer, a trash button slides in with a tooltip, and the chip count rolls as you remove them.",
+ "highlights": [
+  "Rises and morphs into a card",
+  "⌘K from anywhere",
+  "One gliding hover sheet",
+  "Rolling chip count"
+ ],
+ "usage": "import SearchCard from \"@/components/library/SearchCard\";\n\n<SearchCard theme={theme} corner={26} rows={3} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "A pale card on a soft grey, or a graphite one on near-black. The tiles and chips keep their own colours in both."
+  },
+  {
+   "name": "corner",
+   "type": "number",
+   "fallback": "26",
+   "note": "The card's corner radius, 0–40. The panel inside follows it, 6px tighter."
+  },
+  {
+   "name": "rows",
+   "type": "number",
+   "fallback": "3",
+   "note": "How many recent searches it starts with, up to four."
+  },
+  {
+   "name": "shortcut",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "Listen for ⌘K / Ctrl K anywhere on the page to open and close it."
+  }
+ ],
+ "files": [
+  {
+   "name": "SearchCard.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "search-card.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The bar and the card are one surface with a Motion layout animation between a 300px pill and a 420px card, on an iOS sheet curve. At rest the bar sits in the middle of the room the open card needs; focused, it lifts off and rises to the top on a soft-start, long-settle curve while it widens, and everything below the search row unfolds and fades in a beat later. Closing folds it all back up and lowers it into the middle again, so the page around it never moves.",
+   "There is one hover sheet for the whole list rather than one per row: it glides to whichever row the pointer or focus is on, appears in place when it was hidden rather than sliding in from somewhere stale, and hides the dividers either side of it. The trash button slides in on that row with a delayed tooltip; removing a row collapses its height, and Clear all and Restore swap with a roll.",
+   "Typing filters the recent searches by title and description, with an empty state that names what was searched. Escape clears the query first, then closes; a press anywhere outside folds it back into the bar, and ⌘K / Ctrl K opens and closes it from anywhere on the page. The motion is eased tweens throughout — no springs — and it follows reduced motion."
+  ]
+ },
+ "origin": {
+  "label": "Folder · search card"
+ }
+}

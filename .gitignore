@@ -1,3 +1,5 @@
+.work/
+_local_archive/
 __pycache__/
 *.pyc
 _manifest.jsonl

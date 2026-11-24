@@ -1,0 +1,15 @@
+{
+ "slug": "caremetric-footer",
+ "name": "CareMetric Footer",
+ "category": "footer",
+ "thumb": "/blocx/thumbs/caremetric-footer.webp",
+ "files": [
+  "CaremetricFooter.tsx",
+  "caremetric-footer.css",
+  "caremetric-mark.ts"
+ ],
+ "summary": "Green link columns over a giant, bleeding mark.",
+ "note": "A soft green panel with four columns of links and a giant CareMetric mark that pops in and bleeds off the bottom edge.",
+ "stack": "React · CSS · Motion",
+ "canvas": "#ffffff"
+}

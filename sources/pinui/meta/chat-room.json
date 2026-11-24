@@ -1,0 +1,84 @@
+{
+ "slug": "chat-room",
+ "requestedBy": {
+  "handle": "hrstwt",
+  "url": "https://x.com/hrstwt"
+ },
+ "category": "lists",
+ "name": "Chat Room",
+ "clip": "/clips/loop/chat-room.mp4",
+ "poster": "/clips/loop/chat-room.jpg",
+ "hero": false,
+ "sound": true,
+ "zoom": 1,
+ "stage": "#f5f5f6",
+ "clipStage": "#f5f5f6",
+ "spill": true,
+ "stageDark": "#0c0c0d",
+ "isNew": false,
+ "tagline": "A stack of faces that morphs into a voice chat card, and back.",
+ "blurb": "A pill of faces that grows into a voice chat card. The faces fly to their seats, the hidden ones rise into the grid after them, the live badge parks in the corner and the count dissolves on the way in — then the whole thing folds back into the pill. One spring drives every piece, so they all land together, each step with its own soft synthesised sound.",
+ "highlights": [
+  "Shared-surface morph",
+  "Faces fly to their seats",
+  "Live equaliser badges",
+  "Synthesised UI sounds"
+ ],
+ "usage": "import ChatRoom from \"@/components/library/ChatRoom\";\n\n<ChatRoom corner={20} rows={4} theme=\"light\" onJoinChange={(joined) => console.log(joined)} />",
+ "props": [
+  {
+   "name": "corner",
+   "type": "number",
+   "fallback": "20",
+   "note": "The open card's corner radius, clamped to 0–40px."
+  },
+  {
+   "name": "rows",
+   "type": "2 | 3 | 4",
+   "fallback": "4",
+   "note": "How many faces the closed pill shows; the rest are counted as \"+3\"."
+  },
+  {
+   "name": "people",
+   "type": "ChatRoomPerson[]",
+   "fallback": "seven people",
+   "note": "Who is in the room — id, name, portrait URL and whether they are speaking. Up to eight sit on the card."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "A white card on soft grey, or graphite on near-black."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "The opening and closing pops and the join and leave chimes, synthesised at play time."
+  },
+  {
+   "name": "onJoinChange",
+   "type": "(joined) => void",
+   "note": "Fired when the join button is pressed, with whether you are now in."
+  }
+ ],
+ "files": [
+  {
+   "name": "ChatRoom.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "chat-room.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The pill and the card are one surface, shared through a layout id, inside a fixed stage — so the card grows out of the pill's own centre and nothing around it moves. The faces on the pill fly to their seats on the card, the hidden ones rise into the grid after them on a short stagger, the live badge parks in the header corner and the \"+3\" travels in and dissolves.",
+   "Closing runs it backwards: the card's contents fade out first, then the surface folds back into the pill and focus returns to it. Escape or a press outside closes it. Every equaliser bar animates by transform only, so nothing touches layout, and the sounds — a rising pop to open, a falling one to close, a two-note chime to join and its mirror to leave — are synthesised with Web Audio, with no files to load."
+  ]
+ },
+ "origin": {
+  "label": "chat-room"
+ }
+}

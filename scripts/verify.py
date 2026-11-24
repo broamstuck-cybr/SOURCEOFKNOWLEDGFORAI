@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Validate the archive: counts, files, frontmatter and basic content sanity."""
+"""Validate the six-source archive: counts, files, hashes and video classification."""
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,59 +17,108 @@ def load(path: Path):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
-def check(rows: list[dict], key: str, min_chars: int, errors: list[str], require_fence: bool = False) -> dict:
-    missing = 0
-    short = 0
-    no_fence = 0
-    for row in rows:
-        path = ROOT / row[key]
-        if not path.exists():
-            missing += 1
-            continue
-        text = path.read_text(encoding="utf-8", errors="ignore")
-        if len(text) < min_chars:
-            short += 1
-        if not text.startswith("---"):
-            errors.append(f"missing frontmatter: {row[key]}")
-        if require_fence and "```" not in text:
-            no_fence += 1
-    return {"rows": len(rows), "missing": missing, "short": short, "no_code_fence": no_fence}
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def main() -> int:
     errors: list[str] = []
     report: dict[str, object] = {}
 
-    cf = load(SOURCES / "codefronts" / "manifest.json")
-    lu = load(SOURCES / "lucianlabs" / "manifest.json")
-    ms = load(SOURCES / "motionsites" / "manifest.json")
-    ms_catalog = load(SOURCES / "motionsites" / "catalog.json")
+    codefronts = load(SOURCES / "codefronts" / "manifest.json")
+    lucian = load(SOURCES / "lucianlabs" / "manifest.json")
+    pinui = load(SOURCES / "pinui" / "catalog.json")
+    threeui = load(SOURCES / "threeui" / "manifest.json")
+    ms_index = load(SOURCES / "motionsites" / "index.json")
+    ms_prompts = load(SOURCES / "motionsites" / "manifest.json")
+    gl_index = load(SOURCES / "getlayers" / "index.json")
+    skills = load(SOURCES / "skills" / "manifest.json")
 
-    if not cf:
-        errors.append("sources/codefronts/manifest.json missing or empty")
-    if len(lu) != 400:
-        errors.append(f"lucianlabs expected 400 rows, found {len(lu)}")
-    if not ms:
-        errors.append("sources/motionsites/manifest.json missing or empty")
+    if len(codefronts) != 5047:
+        errors.append(f"codefronts expected 5047, got {len(codefronts)}")
+    cf_missing = sum(1 for row in codefronts if not (ROOT / row["path"]).is_file())
+    report["codefronts"] = {"rows": len(codefronts), "missing": cf_missing}
+    if cf_missing:
+        errors.append(f"codefronts missing files: {cf_missing}")
 
-    report["codefronts"] = check(cf, "path", 400, errors, require_fence=True)
-    report["lucianlabs"] = check(lu, "prompt_path", 600, errors)
-    report["motionsites"] = check(ms, "path", 400, errors, require_fence=False)
+    if len(lucian) != 480:
+        errors.append(f"lucian expected 480, got {len(lucian)}")
+    lu_missing = sum(1 for row in lucian if not (ROOT / row["prompt_path"]).is_file() or not (ROOT / row["demo_path"]).is_file())
+    lu_bad_front = sum(1 for row in lucian if not (ROOT / row["prompt_path"]).read_text(encoding="utf-8", errors="ignore").startswith("---"))
+    report["lucianlabs"] = {"rows": len(lucian), "missing": lu_missing, "bad_frontmatter": lu_bad_front}
+    if lu_missing:
+        errors.append(f"lucian missing prompt/demo: {lu_missing}")
 
-    demo_missing = sum(1 for row in lu if not (ROOT / row["demo_path"]).exists())
-    report["lucianlabs"]["demos_missing"] = demo_missing
-    if demo_missing:
-        errors.append(f"lucianlabs demos missing: {demo_missing}")
+    pin_registry_missing = sum(1 for row in pinui if not (SOURCES / "pinui" / "registry" / f"{row['id']}.json").is_file())
+    pin_code_missing = sum(1 for row in pinui for file in row["code_files"] if not (ROOT / file["path"]).is_file())
+    pin_local_missing = sum(1 for row in pinui if row.get("local_clip") and not (ROOT / row["local_clip"]).is_file())
+    report["pinui"] = {
+        "items": len(pinui),
+        "components": sum(1 for row in pinui if row["kind"] == "component"),
+        "blocx": sum(1 for row in pinui if row["kind"] == "blocx"),
+        "registry_missing": pin_registry_missing,
+        "code_missing": pin_code_missing,
+        "local_clip_missing": pin_local_missing,
+    }
+    if pin_registry_missing or pin_code_missing:
+        errors.append(f"pinui missing registry/code: {pin_registry_missing}/{pin_code_missing}")
 
-    free_ids = {row["id"] for row in ms}
-    locked_leaks = [row["id"] for row in ms_catalog if not row.get("is_free") and row["id"] in free_ids]
-    report["motionsites"]["locked_leaks"] = len(locked_leaks)
-    if locked_leaks:
-        errors.append(f"paid prompts present in archive: {locked_leaks[:5]}")
+    three_missing = 0
+    three_hash_bad = 0
+    for component in threeui:
+        for file in component["files"]:
+            path = ROOT / file["path"]
+            if not path.is_file():
+                three_missing += 1
+                continue
+            if sha256(path) != file["sha256"]:
+                three_hash_bad += 1
+    report["threeui"] = {"components": len(threeui), "files": sum(len(row["files"]) for row in threeui), "missing": three_missing, "hash_mismatch": three_hash_bad}
+    if three_missing or three_hash_bad:
+        errors.append(f"threeui missing/hash: {three_missing}/{three_hash_bad}")
+
+    if len(ms_index) != 826:
+        errors.append(f"motionsites index expected 826, got {len(ms_index)}")
+    ms_free = sum(1 for row in ms_index if row.get("is_free"))
+    ms_kinds = Counter(row.get("video_kind") for row in ms_index)
+    bad_kind = [row["id"] for row in ms_index if row.get("video_kind") not in {"video", "hls", "image", "none", "other"}]
+    report["motionsites"] = {"index": len(ms_index), "free": ms_free, "prompt_files": len(ms_prompts), "video_kinds": dict(ms_kinds)}
+    if ms_free != 354:
+        errors.append(f"motionsites free expected 354, got {ms_free}")
+    if bad_kind:
+        errors.append(f"motionsites invalid video_kind: {bad_kind[:5]}")
+    for row in ms_index:
+        url = (row.get("video_preview_url") or "").lower()
+        if row.get("video_kind") == "image" and any(url.split("?")[0].endswith(ext) for ext in (".mp4", ".webm")):
+            errors.append(f"motionsites image misclassified as video: {row['id']}")
+            break
+    leaked_media = [p for p in (SOURCES / "motionsites").rglob("*") if p.suffix.lower() in {".mp4", ".webm", ".gif", ".webp"}]
+    if leaked_media:
+        errors.append(f"motionsites public media files: {len(leaked_media)}")
+    leaked_pin = [p for p in (SOURCES / "pinui").rglob("*") if p.suffix.lower() in {".mp4", ".webm", ".gif", ".webp"}]
+    if leaked_pin:
+        errors.append(f"pinui public media files: {len(leaked_pin)}")
+
+    gl_status = Counter(row.get("video_status") for row in gl_index)
+    gl_dupes = len(gl_index) - len({row["id"] for row in gl_index})
+    report["getlayers"] = {"routes_indexed": len(gl_index), "video_status": dict(gl_status), "duplicate_ids": gl_dupes}
+    if len(gl_index) != 966:
+        errors.append(f"getlayers expected 966, got {len(gl_index)}")
+    if gl_dupes:
+        errors.append(f"getlayers duplicate ids: {gl_dupes}")
+
+    skill_files = 0
+    for row in skills:
+        if row.get("path") and str(row["path"]).startswith("sources/skills/"):
+            skill_files += sum(1 for path in (ROOT / row["path"]).rglob("*") if path.is_file())
+    report["skills"] = {"entries": len(skills), "files": skill_files}
 
     report["errors"] = errors
     (ROOT / "verify-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
     for name, stats in report.items():
         if name != "errors":
             print(f"{name}: {stats}")

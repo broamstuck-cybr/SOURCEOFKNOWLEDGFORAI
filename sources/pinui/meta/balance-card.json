@@ -1,0 +1,78 @@
+{
+ "slug": "balance-card",
+ "category": "cards",
+ "name": "Balance Card",
+ "clip": "/clips/loop/balance-card.mp4",
+ "poster": "/clips/loop/balance-card.jpg",
+ "sound": true,
+ "zoom": 1.25,
+ "stage": "#232323",
+ "isNew": false,
+ "tagline": "A counting balance, a liquid currency selector and a drawer that settles.",
+ "blurb": "The balance is held once, in USD. The figure on screen, the preset amounts and the toast are all derived from it through the current rate, so a currency swap can never leave two numbers disagreeing about what the account holds. The selector's blobs are two pills blurred into one by an SVG filter: the head snaps to the row and the tail trails after it.",
+ "highlights": [
+  "Gooey selection list",
+  "Counter that never skips",
+  "Synthesised cues",
+  "Pointer-tracked glow"
+ ],
+ "usage": "import BalanceCard from \"@/components/library/BalanceCard\";\n\n<BalanceCard balance={3400089.23} currency=\"USD\" />",
+ "props": [
+  {
+   "name": "balance",
+   "type": "number",
+   "fallback": "3400089.23",
+   "note": "Opening balance, always held in USD whatever is on display."
+  },
+  {
+   "name": "currency",
+   "type": "\"USD\" | \"EUR\" | \"GBP\" | \"INR\"",
+   "fallback": "\"USD\"",
+   "note": "Which currency the card opens on."
+  },
+  {
+   "name": "presets",
+   "type": "number[]",
+   "fallback": "[500, 1000, 5000, 25000]",
+   "note": "The four quick amounts, in USD."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "Deposit and withdraw cues, synthesised at play time."
+  },
+  {
+   "name": "credit",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "The credit line under the card, with the control that mutes the cues."
+  },
+  {
+   "name": "onSettle",
+   "type": "(change) => void",
+   "note": "Fired once a deposit or withdrawal has landed."
+  }
+ ],
+ "files": [
+  {
+   "name": "BalanceCard.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "balance-card.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The balance is held once, in USD. The figure on screen, the four preset amounts and the toast are all derived from it through the current rate, so switching currency can never leave two numbers disagreeing about what the account holds.",
+   "The currency list is the part worth stealing. Two white pills sit under the rows and are blurred into a single shape by an SVG filter; the head snaps to the row under the cursor while the tail lags behind, so the two stretch apart and pull back together like something liquid. Deposit and withdraw open the same drawer, and every cue — the till, the coins, the tick — is synthesised at play time, so the component ships no audio and fetches nothing."
+  ],
+  "pin": "https://in.pinterest.com/pin/1056657131344579045/"
+ },
+ "origin": {
+  "label": "Balance-Card",
+  "href": "https://github.com/Rachit315/Balance-Card"
+ }
+}

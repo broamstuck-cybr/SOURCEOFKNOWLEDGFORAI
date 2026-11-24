@@ -1,0 +1,90 @@
+{
+ "slug": "thermal-dial",
+ "category": "cards",
+ "name": "Thermal Dial",
+ "clip": "/clips/loop/thermal-dial.mp4?v=2",
+ "poster": "/clips/loop/thermal-dial.jpg?v=2",
+ "hero": false,
+ "sound": false,
+ "zoom": 1,
+ "stage": "#ebe9e5",
+ "clipStage": "#050706",
+ "spill": true,
+ "stageDark": "#060606",
+ "isNew": false,
+ "tagline": "A thermal dial that undulates with heat and rolls through the seasons.",
+ "blurb": "Grab the dial and drag: 96 radial ticks undulate with a travelling wave and trailing comet while the needle sweeps. The season title staggers through a blur, the numbers roll per digit, and the ambient wash breathes with dynamic temperature gradient colors.",
+ "highlights": [
+  "Travelling wave ticks",
+  "Seasons blur swap",
+  "Dynamic heat wash",
+  "Drag or scroll to dial"
+ ],
+ "usage": "import ThermalDial from \"@/components/library/ThermalDial\";\n\n<ThermalDial defaultValue={38} theme=\"dark\" onChange={(value, season) => console.log(value, season)} />",
+ "props": [
+  {
+   "name": "defaultValue",
+   "type": "number",
+   "fallback": "38",
+   "note": "The reading it sweeps up to and settles on when it first appears."
+  },
+  {
+   "name": "min",
+   "type": "number",
+   "fallback": "-9",
+   "note": "The bottom of the scale."
+  },
+  {
+   "name": "max",
+   "type": "number",
+   "fallback": "70",
+   "note": "The top of the scale."
+  },
+  {
+   "name": "size",
+   "type": "number",
+   "fallback": "340",
+   "note": "How wide the card is drawn, in px. Everything on it scales with it; it never exceeds 80% of the viewport."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Obsidian with an ember glow, or the same card in daylight porcelain."
+  },
+  {
+   "name": "hint",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "The line under the card saying how to use it."
+  },
+  {
+   "name": "onChange",
+   "type": "(value, season) => void",
+   "note": "Fired whenever the reading is set, with the season it falls in."
+  }
+ ],
+ "files": [
+  {
+   "name": "ThermalDial.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "thermal-dial.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "credit": {
+   "label": "bencho.dev",
+   "href": "https://bencho.dev/"
+  },
+  "paragraphs": [
+   "A hardware-inspired thermal dial. Grab the card and drag along its circumference to set the reading; the needle tracks your pointer on a damped spring that overshoots and settles with natural inertia, while mouse wheel and arrow keys step through whole degrees.",
+   "The radial ring is 96 ticks that carry an undulating wave and a brighter comet at the head. The digits roll individually with blur transitions, the season name changes with staggered letter-by-letter blurs, and the bottom heat wash blends through five dynamic color stops from deep arctic blue to scorching crimson."
+  ]
+ },
+ "origin": {
+  "label": "Temp"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "smart-pricing",
+ "name": "Smart Pricing",
+ "category": "pricing",
+ "thumb": "/blocx/thumbs/smart-pricing.webp",
+ "files": [
+  "SmartPricing.tsx",
+  "smart-pricing.css"
+ ],
+ "summary": "Lime plans with a yearly switch and rolling prices.",
+ "isNew": true,
+ "note": "Three lime plans, each with its own dark-green shape in the corner, under a two-line Bricolage headline. The monthly / yearly switch springs its knob across and rolls every price to its yearly figure (20% off); the cards rise in on a stagger and lift on hover. Three across on desktop, one centred column on a phone.",
+ "stack": "Next.js · React · CSS · Motion",
+ "canvas": "#ffffff"
+}

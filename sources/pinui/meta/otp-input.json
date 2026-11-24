@@ -1,0 +1,94 @@
+{
+ "slug": "otp-input",
+ "category": "controls",
+ "name": "Egg OTP",
+ "creator": {
+  "handle": "RachitThakur146",
+  "url": "https://x.com/RachitThakur146"
+ },
+ "clip": "/clips/loop/otp-input-dark.mp4",
+ "poster": "/clips/loop/otp-input-dark.jpg",
+ "sound": false,
+ "zoom": 1.65,
+ "stage": "#ffffff",
+ "stageDark": "#0b0b0b",
+ "clipStage": "#0b0b0b",
+ "spill": true,
+ "isNew": false,
+ "tagline": "A one-time-code field made of eggs that crack on a wrong code.",
+ "blurb": "Each egg is two clipped copies of one shape, split along a single jagged line that is also the crack's stroke, so an egg always breaks exactly where it cracked. A right code makes the row hop; a wrong one is refused with a shake, the crack draws itself down every shell, and the halves hinge open and tumble away before coming back together, empty.",
+ "highlights": [
+  "Crack, hinge and tumble",
+  "Light and dark",
+  "One-time-code autofill",
+  "Your own verify"
+ ],
+ "usage": "import OtpInput from \"@/components/library/OtpInput\";\n\n<OtpInput length={6} verify={(code) => check(code)} theme=\"light\" />",
+ "props": [
+  {
+   "name": "length",
+   "type": "number",
+   "fallback": "6",
+   "note": "How many digits. A dash splits the row in half."
+  },
+  {
+   "name": "code",
+   "type": "string",
+   "fallback": "\"123456\"",
+   "note": "The code that passes, for demos. Ignored when verify is given."
+  },
+  {
+   "name": "verify",
+   "type": "(value) => boolean | Promise<boolean>",
+   "note": "Your own check, e.g. a request to your server."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "Pale eggs on white, or charcoal eggs on black."
+  },
+  {
+   "name": "hint",
+   "type": "ReactNode | false",
+   "fallback": "\"Enter 123456 to pass.\"",
+   "note": "The line under the row; false hides it."
+  },
+  {
+   "name": "autoFocus",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Take the keyboard as soon as it mounts."
+  },
+  {
+   "name": "caret",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "A softly blinking caret in the egg the next digit goes into."
+  },
+  {
+   "name": "onSuccess",
+   "type": "(value) => void",
+   "note": "Fired once a full code has passed."
+  }
+ ],
+ "files": [
+  {
+   "name": "OtpInput.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "otp-input.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "Digits rise into the even eggs and drop into the odd ones, blurring in as they land, and the egg you are on is outlined. One invisible input owns the keyboard, so paste, backspace and the phone's one-time-code autofill all just work; the eggs only draw what it holds.",
+   "A right code turns the row green and makes it hop, egg by egg. A wrong one is refused with a heavy shake. Then the crack draws itself down each shell, the shells quiver as it widens, hinge open along it, and break away along crossing diagonals before gravity takes them — and the row comes back together, empty, ready for another try. Pass verify to check the code against your own server."
+  ]
+ },
+ "origin": {
+  "label": "Egg OTP"
+ }
+}

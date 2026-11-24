@@ -1,25 +1,37 @@
 {
-  "generated": "2026-11-14",
+  "generated": "2026-11-24",
   "totals": {
-    "all": 5768,
     "codefronts": 5047,
-    "lucianlabs": 400,
-    "motionsites_free": 321
+    "lucianlabs": 480,
+    "motionsites_free": 354,
+    "motionsites_prompt_files": 321,
+    "pinui": 42,
+    "threeui_components": 43,
+    "threeui_routes": 2470,
+    "getlayers": 966,
+    "getlayers_videos_verified": 861,
+    "getlayers_videos_gated": 69
   },
   "sources": {
     "codefronts": {
-      "manifest": "sources/codefronts/manifest.json",
-      "readme": "sources/codefronts/README.md"
+      "manifest": "sources/codefronts/manifest.json"
     },
     "lucianlabs": {
-      "manifest": "sources/lucianlabs/manifest.json",
-      "readme": "sources/lucianlabs/README.md"
+      "manifest": "sources/lucianlabs/manifest.json"
     },
     "motionsites": {
-      "manifest": "sources/motionsites/manifest.json",
-      "catalog": "sources/motionsites/catalog.json",
-      "readme": "sources/motionsites/README.md",
-      "locked_entries": 451
+      "index": "sources/motionsites/index.json",
+      "manifest": "sources/motionsites/manifest.json"
+    },
+    "pinui": {
+      "catalog": "sources/pinui/catalog.json"
+    },
+    "threeui": {
+      "manifest": "sources/threeui/manifest.json",
+      "catalog": "sources/threeui/catalog.json"
+    },
+    "getlayers": {
+      "index": "sources/getlayers/index.json"
     }
   }
 }

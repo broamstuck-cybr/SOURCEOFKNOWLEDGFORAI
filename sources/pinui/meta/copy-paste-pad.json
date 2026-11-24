@@ -1,0 +1,66 @@
+{
+ "slug": "copy-paste-pad",
+ "category": "controls",
+ "name": "Copy Paste Pad",
+ "clip": "/clips/loop/copy-paste-pad.mp4",
+ "poster": "/clips/loop/copy-paste-pad.jpg",
+ "hero": false,
+ "sound": true,
+ "zoom": 1,
+ "stage": "#f2c300",
+ "clipStage": "#f2c300",
+ "stageDark": "#0f0f11",
+ "fill": true,
+ "isNew": false,
+ "tagline": "A 3-D aluminium macro pad whose ⌘C and ⌘V copy and paste the theme.",
+ "blurb": "Three keys — cmd, C and V — on a machined aluminium plate, rendered live with three.js's WebGPU renderer. ⌘C copies the current theme; switch it, and ⌘V pastes the copied one back. The keys travel on springs and click, and when the theme flips the one key light sweeps across the back of the pad from a warm sun to a cool moon, dragging the shadow with it.",
+ "highlights": [
+  "Live WebGPU render",
+  "Copy and paste the theme",
+  "Spring key travel",
+  "Sun-to-moon light sweep"
+ ],
+ "dependencies": [
+  "three@^0.186.1"
+ ],
+ "usage": "import CopyPastePad from \"@/components/library/CopyPastePad\";\n\n<CopyPastePad theme={theme} onThemeChange={setTheme} sound />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "Lights the scene: a warm sun on yellow paper, or a cool moon on graphite. Changing it sweeps the key light across."
+  },
+  {
+   "name": "onThemeChange",
+   "type": "(theme) => void",
+   "note": "Called by ⌘V with the copied theme. Wire it to your theme switch so pasting actually changes it."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "The key clicks and the theme switch's tick-tock, synthesised at play time."
+  }
+ ],
+ "files": [
+  {
+   "name": "CopyPastePad.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "copy-paste-pad.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The pad is modelled in centimetres: a white wedge raised at the back, an aluminium top plate with three openings milled through it, a dark well under each, and ⌘ · C · V keycaps whose legends are painted onto canvases in a rounded face. A braided cable leaves the back-left and runs off across the paper, and a blurred contact shadow sits under the base. It renders with three.js's WebGPU renderer and falls back to WebGL 2 by itself.",
+   "⌘C copies the current theme and ⌘V pastes the copied one — so copy, flip the theme with your switch, and paste to flip it back. The keys work from the keyboard or the pointer (tap cmd, then C or V within a moment), travel on stiff springs and click with synthesised sound. ⌘C and ⌘V are only taken while the pad is hovered or focused, so copying text anywhere else on the page still works.",
+   "Light and shadow are one key light that moves with the theme rather than two lights crossfading: from a broad warm sun at the back-right to a narrow cool moon at the back-left, rising a little mid-arc so it passes over the pad, while the paper, sky and contact shadow ease across with it. three.js is imported when the pad mounts, so it never lands in a page's first bundle."
+  ]
+ },
+ "origin": {
+  "label": "keyboard"
+ }
+}

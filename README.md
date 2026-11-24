@@ -1,109 +1,123 @@
 # SOURCEOFKNOWLEDGFORAI
 
-An agent-ready front-end knowledge base: **5,768 reference files** collected from three public design
-libraries, normalised into markdown prompts with metadata, categories and source links.
+An agent-ready front-end knowledge base: **6,932 public reference records** from six design
+libraries, normalised into prompts, code, metadata and verified demo-video links.
 
 Built to be cloned by an AI coding agent (Arena, Claude Code, Codex, Cursor, OpenCode) so it can look up a
 real pattern before writing UI code instead of inventing one.
 
-![Liquid glass button](assets/previews/lucianlabs-liquid-glass-button.png)
-![Isometric data blocks](assets/previews/lucianlabs-isometric-data-blocks.png)
+![Liquid glass button](assets/previews/v2/lucian-liquid-glass-button.png)
+![ThreeUI Kage landing page](assets/previews/v2/threeui-kage.png)
 
 ## What is inside
 
-| Source | Items | What you get | License |
-|---|---:|---|---|
-| [`sources/codefronts/`](sources/codefronts/) | 5,047 | CSS/Tailwind components, layouts, navigation, motion, snippets, design styles. One ready-to-paste AI prompt per item, code included. | MIT (stated by CodeFronts) |
-| [`sources/lucianlabs/`](sources/lucianlabs/) | 400 | 200 interface + 200 animation elements. Full prompt, working HTML/CSS/JS, theme tokens, runnable demo files. | MIT (c) 2026 Seokwoooo |
-| [`sources/motionsites/`](sources/motionsites/) | 321 | Free website-section prompts: hero, pricing, footer, ecommerce, SaaS, dashboards. | Free prompts, property of MotionSites AI |
+| Source | Items | What you get | Public media | License |
+|---|---:|---|---|---|
+| [`sources/codefronts/`](sources/codefronts/) | 5,047 | One AI prompt per component/page, full HTML/CSS/JS inside. Manifest matches the sitemap 1:1. | none published | MIT per page |
+| [`sources/lucianlabs/`](sources/lucianlabs/) | 480 | Rebuilt from the official API: prompt + working code + 480 runnable HTML demos. | demos (MIT) | MIT (c) 2026 Seokwoooo |
+| [`sources/pinui/`](sources/pinui/) | 42 | 31 components + 11 Blocx: official shadcn registry JSON and 98 extracted code files. | code only | MIT code; recordings excluded |
+| [`sources/threeui/`](sources/threeui/) | 43 | Full MIT Community source (160 files) + 2,470-route site index. | code only | MIT Community |
+| [`sources/motionsites/`](sources/motionsites/) | 354 free | Index of 826 rows with the official URL, video kind and free flag. 321 existing prompt files kept. | links only | © MotionSites |
+| [`sources/getlayers/`](sources/getlayers/) | 966 | Every `/layer/` route, its own preview URL, tier and metadata. 861 previews verified. | links only | © GetLayers |
 
-**Paid MotionSites prompts are not included.** The archive only stores what the site publishes as free
-(`is_free = true`). No paywall was bypassed. See [`NOTICE.md`](NOTICE.md).
+Plus `sources/skills/`: the MIT MotionSites and Lucian agent skills (20 files incl. licences).
+
+## Video correctness
+
+The previous report called any `video_preview_url` a video. In the live MotionSites data
+**55 free rows are `.webp` and 3 are `.gif`**. Those are images. The new rule is extension-first:
+
+- `.mp4` / `.webm` / `.mov` / `.m4v` → video, downloaded and probed with ffprobe.
+- `.m3u8` → HLS, recorded to MP4.
+- `.webp` / `.gif` / `.png` / `.jpg` → image, never counted as video.
+- GetLayers: only the requested slug's own record is read, never the related-card rail.
+
+Every decision is in [`reports/video-review.csv`](reports/video-review.csv); the statistics workbook is
+[`reports/SOURCEOFKNOWLEDGFORAI-stats.xlsx`](reports/SOURCEOFKNOWLEDGFORAI-stats.xlsx).
+
+**1,111 preview videos verified** (250 MotionSites + 861 GetLayers) and **31 PinUI clips mapped**.
+2 MotionSites Mux streams return 403; 69 GetLayers gradients are gated, 6 more expose only an app-relative preview and were not guessed. Both are marked, not bypassed.
+
+## Local-only boundary
+
+MotionSites media/free prompts, GetLayers previews and PinUI demo recordings are copyrighted and are
+**not** in the public tree. They live in `_local_archive/` (about 1.3 GB) and are git-ignored. The public
+repo carries metadata, links and MIT-licensed code only. Read [`NOTICE.md`](NOTICE.md) before reusing
+anything. GitHub has two DMCA notices against MotionSites mirrors (`github/dmca`, 2026-05 and 2026-09).
 
 ## Quick start
 
 ```bash
-git clone https://github.com/anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI.git
+git clone https://github.com/broamstuck-cybr/SOURCEOFKNOWLEDGFORAI.git
 cd SOURCEOFKNOWLEDGFORAI
 ```
 
-1. Read [`AGENT.md`](AGENT.md) — the rules an agent must follow when using the archive.
-2. Browse [`INDEX.md`](INDEX.md) — counts, categories and highest-value picks.
-3. Copy a recipe from [`docs/usage-recipes.md`](docs/usage-recipes.md).
-4. Connect Arena with [`docs/arena-setup.md`](docs/arena-setup.md).
+1. Read [`AGENT.md`](AGENT.md) — rules an agent must follow.
+2. Browse [`INDEX.md`](INDEX.md) — counts, picks and search recipes.
+3. Read [`docs/collection-v2.md`](docs/collection-v2.md) — method, video rule, limits.
+4. Check [`docs/github-source-audit.md`](docs/github-source-audit.md) — three passes per site.
 
-Minimal Arena message:
+Minimal agent message:
 
 ```
-Read AGENT.md in anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI.
-Build <feature> in <folder> using at most two references from sources/.
-Keep license headers, use design tokens, verify 390/768/1440 + reduced motion.
+Read AGENT.md in broamstuck-cybr/SOURCEOFKNOWLEDGFORAI.
+Build <feature> using at most two references from sources/.
+Keep licence headers, use design tokens, verify 390/768/1440 + reduced motion.
 ```
 
 ## Repository map
 
 ```text
 .
-├── AGENT.md                  # rules and retrieval workflow for agents
-├── INDEX.md                  # generated entry point
-├── NOTICE.md                 # attribution, licenses, takedown
-├── catalog.json              # machine summary of the archive
+├── AGENT.md                     # retrieval + build rules
+├── INDEX.md                     # generated entry point
+├── NOTICE.md                    # licences, local-only boundary, DMCA note
+├── catalog.json                 # machine summary
 ├── sources/
-│   ├── codefronts/           # 5,047 prompts, folder = section/category
-│   ├── lucianlabs/           # 400 prompts + demos + tokens.css
-│   └── motionsites/          # 321 free prompts + full public catalogue
-├── docs/
-│   ├── arena-setup.md
-│   ├── usage-recipes.md
-│   └── repository-map.md
-├── scripts/                  # collectors, index builder, verifier
-└── assets/previews/          # screenshots of selected elements
+│   ├── codefronts/              # 5,047 prompts
+│   ├── lucianlabs/              # 480 prompts + 480 demos + tokens.css
+│   ├── pinui/                   # registry/, code/, meta/, catalog.json
+│   ├── threeui/                 # components/, catalog.json, licences
+│   ├── motionsites/             # index.json + existing prompts/
+│   ├── getlayers/               # index.json
+│   └── skills/                  # MIT agent skills
+├── reports/                     # video audit CSV + Excel with chart
+├── docs/                        # method, audit, recipes, setup
+├── scripts/                     # collectors, index builder, verifier, report
+└── assets/previews/v2/          # MIT-source screenshots
 ```
 
-## Search without loading everything
-
-Every source has a `manifest.json` with `id`, `title`, `category`, `tags`, `path`.
+## Refresh
 
 ```bash
-# find animation references
-jq -r '.[] | select((.title + " " + .category + " " + ((.tags // []) | join(" "))) | test("scroll|parallax"; "i")) | [.title, .path] | @tsv' \
-  sources/lucianlabs/manifest.json
-
-# find pricing sections
-jq -r '.[] | select(.category == "Pricing") | [.title, .path] | @tsv' sources/motionsites/manifest.json
-```
-
-## How files are shaped
-
-CodeFronts and lucianLabs files are **prompts**, not just docs. Send the whole file to an agent and it has
-the brief, the code and the constraints. MotionSites files are section briefs: layout, type, spacing and
-interaction described in detail.
-
-## Refresh the archive
-
-```bash
-python3 scripts/crawl_codefronts.py --resume --concurrency 12
-python3 scripts/fetch_lucian.py
-python3 scripts/fetch_motionsites.py 4
+python3 scripts/collect_pinui.py
+python3 scripts/collect_threeui.py
+python3 scripts/collect_lucian_official.py
+python3 scripts/collect_motionsites_v2.py
+python3 scripts/collect_getlayers.py
 python3 scripts/build_index.py
+python3 scripts/build_report.py
 python3 scripts/verify.py
 ```
 
-`verify.py` checks file counts, frontmatter, demos and that no paid MotionSites prompt leaked in.
+`verify.py` checks counts, files, SHA-256 hashes, video classification and that no restricted media
+leaked into the public tree.
 
 ## Scope and honesty
 
-- This is a **learning reference**. Adapt the patterns; do not ship the demo copy or third-party assets.
-- External image, font and video URLs inside prompts belong to their owners and may expire.
-- The archive is a snapshot. Sites change; re-run the collectors if a link is stale.
+- This is a **learning reference**. Adapt patterns; do not ship demo copy or third-party assets.
+- Demo recordings from PinUI, MotionSites and GetLayers remain their owners' property.
+- The archive is a snapshot; sites change, so re-run the collectors when a link is stale.
 - If you own content here and want it removed, open an issue.
 
 ## Tóm tắt tiếng Việt
 
-Repo này là kho tham chiếu front-end cho AI agent: 5.768 file, gồm 5.047 component CodeFronts, 400
-element MIT của lucianLabs (kèm demo chạy được) và 321 prompt section miễn phí của MotionSites.
-Prompt trả phí của MotionSites **không** được thu thập. Agent đọc `AGENT.md` trước, tra `manifest.json`
-để tìm mẫu phù hợp, mở tối đa 2–3 file rồi mới code. Xem `docs/usage-recipes.md` để lấy câu lệnh mẫu.
+Kho tham chiếu front-end cho AI agent: 6.932 bản ghi công khai từ 6 nguồn. CodeFronts 5.047 prompt;
+LucianLabs 480 prompt + 480 demo chạy được; PinUI 42 registry MIT + 98 file code; ThreeUI 43 component
+MIT đầy đủ; MotionSites 354 item free (giữ 321 prompt cũ) + 250 video xác minh; GetLayers 966 route +
+861 preview xác minh. Video được phân loại theo đuôi file nên không còn ghi nhận webp/gif là video.
+Media của MotionSites, GetLayers và clip PinUI chỉ nằm local, không push public. Đọc `AGENT.md` trước,
+tra `manifest.json`/`index.json`, mở tối đa 2–3 file rồi mới code.
 
 ## License
 

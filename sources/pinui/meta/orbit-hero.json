@@ -1,0 +1,15 @@
+{
+ "slug": "orbit-hero",
+ "name": "Orbit Hero",
+ "category": "hero",
+ "thumb": "/blocx/thumbs/orbit-hero.webp",
+ "files": [
+  "OrbitHero.tsx",
+  "orbit-hero.css",
+  "orbit-globe.ts"
+ ],
+ "summary": "Space hero with a live, turning WebGL Earth.",
+ "note": "A space hero: a bracket nav, a headline that blurs in word by word, a glowing Enter Orbit button and a live WebGL Earth turning at the bottom edge.",
+ "stack": "React · CSS · Motion · WebGL",
+ "canvas": "#121317"
+}

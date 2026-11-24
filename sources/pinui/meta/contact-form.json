@@ -1,0 +1,15 @@
+{
+ "slug": "contact-form",
+ "name": "Contact Form",
+ "category": "contact",
+ "thumb": "/blocx/thumbs/contact-form.webp",
+ "files": [
+  "ContactForm.tsx",
+  "contact-form.css"
+ ],
+ "summary": "Black tiles, a reaching hand and a real form.",
+ "isNew": true,
+ "note": "A \"Wanna Work With Me…\" block on dashed guides: a greyscale hand reaching in beside Email, Contact and Message tiles and a big Contact Me button marked at its corners. The fields validate, the button shows that it is sending and turns to a thank-you; pass onSubmit to send it anywhere. Set in Inter Tight as a free stand-in for the design's Neue Montreal.",
+ "stack": "Next.js · React · CSS · Motion",
+ "canvas": "#ffffff"
+}

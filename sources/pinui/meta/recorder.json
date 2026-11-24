@@ -1,0 +1,73 @@
+{
+ "slug": "recorder",
+ "category": "media",
+ "name": "Recorder",
+ "clip": "/clips/loop/recorder.mp4",
+ "poster": "/clips/loop/recorder.jpg",
+ "hero": false,
+ "sound": true,
+ "zoom": 1.1,
+ "stage": "#e2e2e1",
+ "stageDark": "#363636",
+ "clipStage": "#363636",
+ "isNew": false,
+ "tagline": "A voice recorder with a waveform that scrolls under the playhead.",
+ "blurb": "Record, pause, save, play back and scrub, on a dark card with a superellipse outline. The waveform is a fixed pool of bars driven by one frame loop, fading into progressive glass at both edges, and every key presses with real travel and a synthesised click. No microphone: the signal is generated, so it works anywhere.",
+ "highlights": [
+  "Scrub by drag or scroll",
+  "Hold to clear",
+  "Rolling timer",
+  "Light and dark"
+ ],
+ "usage": "import Recorder from \"@/components/library/Recorder\";\n\n<Recorder size={360} theme=\"dark\" onSave={(seconds) => console.log(seconds)} />",
+ "props": [
+  {
+   "name": "size",
+   "type": "number",
+   "fallback": "360",
+   "note": "How wide the card is drawn. It shrinks further to fit a small screen."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "A tactile click on every press and a tick as you scrub, synthesised at play time."
+  },
+  {
+   "name": "autoFocus",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Take the keyboard on mount, so Space and S work straight away."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Graphite with white bars, or porcelain with graphite bars. The red key is the same in both."
+  },
+  {
+   "name": "onSave",
+   "type": "(seconds) => void",
+   "note": "Fired when a take is saved, with its length."
+  }
+ ],
+ "files": [
+  {
+   "name": "Recorder.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "recorder.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The red key records, pauses and resumes; the side key stops and saves the take, which ripples through the waveform as it lands. On a saved take the red key plays it back, the bars ahead of the playhead dimmed, and the side key turns into hold-to-clear: a ring draws itself around it, and letting go early cancels. Drag the waveform, scroll over the card or use the arrow keys to scrub — Space and S work too.",
+   "The waveform is one pool of bars that scroll under a fixed playhead, all drawn from a single frame loop, so nothing is made or thrown away while it runs. Each bar springs up as it is born, and the edges dissolve through six stacked backdrop blurs that grow stronger toward the rim. The timer's digits roll through a blur, the glyphs on the keys morph with a twist, and there is no microphone: the signal is generated speech-shaped noise, so the card works anywhere."
+  ]
+ },
+ "origin": {
+  "label": "Recorder"
+ }
+}

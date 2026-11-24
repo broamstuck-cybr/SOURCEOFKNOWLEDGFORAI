@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "halo-sign-in",
+  "kind": "blocx",
+  "name": "Halo Sign In",
+  "category": "auth",
+  "url": "https://www.pinui.xyz/blocx/halo-sign-in",
+  "registry_url": "https://www.pinui.xyz/r/blocx/halo-sign-in.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/halo-sign-in.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/halo-sign-in.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/halo-sign-in/components/blocx/HaloSignIn.tsx",
+    "bytes": 14748,
+    "sha256": "1b9492477d756281ea16d5cee33f470d52df92a6284d63da95b90ec217955b9e",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/halo-sign-in/components/blocx/halo-sign-in.css",
+    "bytes": 8772,
+    "sha256": "413c9260fe3a6db0476fe8407a63563970754ce59781fbc2f53d47e9c59bae5e",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 746
+ },
+ {
+  "id": "pixelkit-sign-in",
+  "kind": "blocx",
+  "name": "Pixelkit Sign In",
+  "category": "auth",
+  "url": "https://www.pinui.xyz/blocx/pixelkit-sign-in",
+  "registry_url": "https://www.pinui.xyz/r/blocx/pixelkit-sign-in.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/pixelkit-sign-in.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/pixelkit-sign-in.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/pixelkit-sign-in/components/blocx/PixelkitSignIn.tsx",
+    "bytes": 9834,
+    "sha256": "4ec2ebc8fdf2009483a3b7226bc06fcef9cc2c8d6daddb5d9e594d12bd29190c",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/pixelkit-sign-in/components/blocx/pixelkit-sign-in.css",
+    "bytes": 6625,
+    "sha256": "67d2af6d850893c36f4f5804f9a630bb600ab534f0c11a3be79db24cc3630302",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 692
+ },
+ {
+  "id": "contact-form",
+  "kind": "blocx",
+  "name": "Contact Form",
+  "category": "contact",
+  "url": "https://www.pinui.xyz/blocx/contact-form",
+  "registry_url": "https://www.pinui.xyz/r/blocx/contact-form.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/contact-form.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/contact-form.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/contact-form/components/blocx/ContactForm.tsx",
+    "bytes": 13674,
+    "sha256": "b9c870c6fc10e5be08bfa291c0985115e01ddd5bf6229a133abe80ccc5164207",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/contact-form/components/blocx/contact-form.css",
+    "bytes": 12852,
+    "sha256": "fd43226056f4ce439b1c488c79b0ef66dd5cbd3d50f11131923d6513d31bef9e",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 673
+ },
+ {
+  "id": "caremetric-footer",
+  "kind": "blocx",
+  "name": "CareMetric Footer",
+  "category": "footer",
+  "url": "https://www.pinui.xyz/blocx/caremetric-footer",
+  "registry_url": "https://www.pinui.xyz/r/blocx/caremetric-footer.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/caremetric-footer.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/caremetric-footer.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/caremetric-footer/components/blocx/CaremetricFooter.tsx",
+    "bytes": 5132,
+    "sha256": "1ca2b99779a86cda29b6b121616f0881f0ceb94484f1f455a26ecbb93f3cdfe8",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/caremetric-footer/components/blocx/caremetric-footer.css",
+    "bytes": 7031,
+    "sha256": "9b1186ab678ff0c785b8b43204b7e1bf775b108dd443b78b9e4dffd9aacc4c52",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/caremetric-footer/components/blocx/caremetric-mark.ts",
+    "bytes": 11873,
+    "sha256": "a82d2f930402d7e8b18f2ecc62b6032a4d00cc45cb23081408f27f6788f43e26",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/caremetric-footer/public/blocx/caremetric-footer/logo.svg",
+    "bytes": 11992,
+    "sha256": "68877493acc369a7d2c067beb4879ee096d7410c3c68fe4b46c120d6d209ce2b",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 457
+ },
+ {
+  "id": "synais-footer",
+  "kind": "blocx",
+  "name": "Synais Footer",
+  "category": "footer",
+  "url": "https://www.pinui.xyz/blocx/synais-footer",
+  "registry_url": "https://www.pinui.xyz/r/blocx/synais-footer.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/synais-footer.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/synais-footer.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/synais-footer/components/blocx/SynaisFooter.tsx",
+    "bytes": 11645,
+    "sha256": "bb7fc80675ee3bd30959cc0936ef3bb9e54925127c421f12c3b814a602e03801",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/synais-footer/components/blocx/synais-footer.css",
+    "bytes": 6125,
+    "sha256": "c5f9cf80b18d21a7211d164eeffef14b878eb531347e2af4afb9edc72323444a",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 628
+ },
+ {
+  "id": "luna-hero",
+  "kind": "blocx",
+  "name": "Luna Hero",
+  "category": "hero",
+  "url": "https://www.pinui.xyz/blocx/luna-hero",
+  "registry_url": "https://www.pinui.xyz/r/blocx/luna-hero.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/luna-hero.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/luna-hero.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/luna-hero/components/blocx/LunaHero.tsx",
+    "bytes": 6151,
+    "sha256": "5fee3999bdc50aff48e205168113e9451d7f17d5cd82f1e641a28e1c6a974064",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/luna-hero/components/blocx/LunaNavbar.tsx",
+    "bytes": 12043,
+    "sha256": "490eb5b3b44cc75a38f64a6822bac0adbdf6cacc41632c05abe1b17526d21076",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/luna-hero/components/blocx/luna-catalog.ts",
+    "bytes": 2073,
+    "sha256": "0b44a58370233e44872db3b9245458146bd4ac51d34a4af7f055db30d2655fbd",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/luna-hero/components/blocx/luna-hero.css",
+    "bytes": 17563,
+    "sha256": "abd4645ce3589f766704d4af8a952b21b5da3e885a5dba1d73c748e632d2e485",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 718
+ },
+ {
+  "id": "orbit-hero",
+  "kind": "blocx",
+  "name": "Orbit Hero",
+  "category": "hero",
+  "url": "https://www.pinui.xyz/blocx/orbit-hero",
+  "registry_url": "https://www.pinui.xyz/r/blocx/orbit-hero.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/orbit-hero.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/orbit-hero.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/orbit-hero/components/blocx/OrbitHero.tsx",
+    "bytes": 11602,
+    "sha256": "be80fa08ca38e246bcd61d5d34e3b39ed13768a07c5db833484737cc476cffcd",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/orbit-hero/components/blocx/orbit-hero.css",
+    "bytes": 12100,
+    "sha256": "0965fb8c11b8c46d7a0520e09fe3b908a72e10906b0867134c2cb622823f6365",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/orbit-hero/components/blocx/orbit-globe.ts",
+    "bytes": 11714,
+    "sha256": "0d602c4e36aab02b124ea0663909ef29bc4a94767ee1fd9a8d39c2878f77af14",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 450
+ },
+ {
+  "id": "storybook-hero",
+  "kind": "blocx",
+  "name": "Storybook Hero",
+  "category": "hero",
+  "url": "https://www.pinui.xyz/blocx/storybook-hero",
+  "registry_url": "https://www.pinui.xyz/r/blocx/storybook-hero.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/storybook-hero.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/storybook-hero.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/storybook-hero/components/blocx/StorybookHero.tsx",
+    "bytes": 7799,
+    "sha256": "9b1321be6c5b2675d90504decc62e3c9d332b2a788db03321c3e61a5d355d238",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/storybook-hero/components/blocx/storybook-hero.css",
+    "bytes": 14042,
+    "sha256": "7d415e29fc9a7dc5a361a5a100f3d565865919e4ff2d4b1a477b4fcb3cf02a90",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/storybook-hero/public/blocx/storybook-hero/logo.svg",
+    "bytes": 59932,
+    "sha256": "2179938e88093d44b7ee11e558aabf188f17280f746d2278d5ce93908836e794",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 931
+ },
+ {
+  "id": "partylabs-hero",
+  "kind": "blocx",
+  "name": "iPartyLabs Hero",
+  "category": "hero",
+  "url": "https://www.pinui.xyz/blocx/partylabs-hero",
+  "registry_url": "https://www.pinui.xyz/r/blocx/partylabs-hero.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/partylabs-hero.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/partylabs-hero.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/partylabs-hero/components/blocx/PartylabsHero.tsx",
+    "bytes": 19494,
+    "sha256": "536b623e7641f291f6b54c57582f409996e52626ae205ad91b1a86730c4ca8b0",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/partylabs-hero/components/blocx/partylabs-hero.css",
+    "bytes": 12186,
+    "sha256": "12fbddaa398c3afd46d8846c91fe4e211e73f3091ad94cb50f154d4ea545e08a",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 713
+ },
+ {
+  "id": "odometer-pricing",
+  "kind": "blocx",
+  "name": "Odometer Pricing",
+  "category": "pricing",
+  "url": "https://www.pinui.xyz/blocx/odometer-pricing",
+  "registry_url": "https://www.pinui.xyz/r/blocx/odometer-pricing.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/odometer-pricing.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/odometer-pricing.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/odometer-pricing/components/blocx/OdometerPricing.tsx",
+    "bytes": 17199,
+    "sha256": "0d4e3bfbf09a6cfe67538837951a7af1ca917423a7a87a0b3e4d6093fddffd78",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/odometer-pricing/components/blocx/odometer-pricing.css",
+    "bytes": 12082,
+    "sha256": "115851aecc2bf08a46feea5a19a3cf053b7dee2ba6ed7656c414a6bce6987660",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 469
+ },
+ {
+  "id": "smart-pricing",
+  "kind": "blocx",
+  "name": "Smart Pricing",
+  "category": "pricing",
+  "url": "https://www.pinui.xyz/blocx/smart-pricing",
+  "registry_url": "https://www.pinui.xyz/r/blocx/smart-pricing.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": null,
+  "poster_url": "https://www.pinui.xyz/blocx/thumbs/smart-pricing.webp",
+  "local_clip": null,
+  "local_poster": "_local_archive/pinui/posters/smart-pricing.webp",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/smart-pricing/components/blocx/SmartPricing.tsx",
+    "bytes": 8712,
+    "sha256": "aa929d8666e82dc08a08549a193a3c72ae0fe9e2fc4075778c160ba246d9ece8",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/smart-pricing/components/blocx/smart-pricing.css",
+    "bytes": 8051,
+    "sha256": "fb81ef25dd96d37bd19334eae17a7390a02a7078713cb081f850a770e34afd62",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/smart-pricing/public/blocx/smart-pricing/dot-popular.svg",
+    "bytes": 227,
+    "sha256": "74855937b089d4bbc307b4ba1fd99407a718688a31e30cfebc1e4d4e02ca12d1",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/smart-pricing/public/blocx/smart-pricing/knob.svg",
+    "bytes": 972,
+    "sha256": "c733b03e3d796167743b459fa79d6252cd03594bae02f2c19a20643cc0c1d377",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/smart-pricing/public/blocx/smart-pricing/union-basic.svg",
+    "bytes": 639,
+    "sha256": "1213188e1432d89d1c0d41924ff2983fcfbd23862f9fdacc5e59fbb817893ddb",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/smart-pricing/public/blocx/smart-pricing/union-growth.svg",
+    "bytes": 833,
+    "sha256": "2f49cc5cdc7c8bd7dce59f62d5fcbc8d63aa9d1ac489be3d622a576b93637cb4",
+    "type": "registry:file"
+   },
+   {
+    "path": "sources/pinui/code/smart-pricing/public/blocx/smart-pricing/union-scale.svg",
+    "bytes": 1040,
+    "sha256": "d8f0e20ac8713a4e1d24e127cbce79c2cd8f84b78a7a9e1d92a90b5fa0ff1a6f",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 643
+ },
+ {
+  "id": "cart-card",
+  "kind": "component",
+  "name": "Add To Cart",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/cart-card",
+  "registry_url": "https://www.pinui.xyz/r/cart-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/cart-card.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/cart-card.jpg",
+  "local_clip": "_local_archive/pinui/clips/cart-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/cart-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/cart-card/components/pinui/CartCard.tsx",
+    "bytes": 29875,
+    "sha256": "b85c7ddb88bf1678f8f97054f35e3b5b0b4730569afd005b05b87a2ae1ff42e6",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/cart-card/components/pinui/cart-card.css",
+    "bytes": 6396,
+    "sha256": "721fcc0252a5c59d925d90b4db35c105245ebf2bfa4069d51b3cc3f539afcae3",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2308
+ },
+ {
+  "id": "balance-card",
+  "kind": "component",
+  "name": "Balance Card",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/balance-card",
+  "registry_url": "https://www.pinui.xyz/r/balance-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/balance-card.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/balance-card.jpg",
+  "local_clip": "_local_archive/pinui/clips/balance-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/balance-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/balance-card/components/pinui/BalanceCard.tsx",
+    "bytes": 30510,
+    "sha256": "08f81d565ce6d5684eca2c8de834265d2f5a6b16b75eb79e56cf3bf5026b7a95",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/balance-card/components/pinui/balance-card.css",
+    "bytes": 9362,
+    "sha256": "603d53bb220d243f75697d5920fb2b0c330432bb4f84857c65dc1ad1853c87b9",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2661
+ },
+ {
+  "id": "calendar-card",
+  "kind": "component",
+  "name": "Calendar",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/calendar-card",
+  "registry_url": "https://www.pinui.xyz/r/calendar-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/calendar-card.mp4?v=2",
+  "poster_url": "https://www.pinui.xyz/clips/loop/calendar-card.jpg?v=2",
+  "local_clip": "_local_archive/pinui/clips/calendar-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/calendar-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/calendar-card/components/pinui/CalendarCard.tsx",
+    "bytes": 25262,
+    "sha256": "195626929a119d27de0dd0b0e96712a4839e00be64cf47f11ae15200784f5333",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/calendar-card/components/pinui/calendar-card.css",
+    "bytes": 10479,
+    "sha256": "fd4a9b241214dd2a2f92817096a626ca721dc9fbe1d72e4ff365d54381d087e9",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3428
+ },
+ {
+  "id": "file-box",
+  "kind": "component",
+  "name": "File Box",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/file-box",
+  "registry_url": "https://www.pinui.xyz/r/file-box.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/file-box.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/file-box.jpg",
+  "local_clip": "_local_archive/pinui/clips/file-box.mp4",
+  "local_poster": "_local_archive/pinui/posters/file-box.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/file-box/components/pinui/FileBox.tsx",
+    "bytes": 24303,
+    "sha256": "d814c02e658cd898987d6d0af2147dd14bbb3dc7bab069f4633b4c3361641fdb",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/file-box/components/pinui/file-box.css",
+    "bytes": 7713,
+    "sha256": "b1e10cf18faa262b2a312dacabe691782f16d31923d2b60069ef2df18b3fca62",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2889
+ },
+ {
+  "id": "magnify",
+  "kind": "component",
+  "name": "Magnify",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/magnify",
+  "registry_url": "https://www.pinui.xyz/r/magnify.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/magnify.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/magnify.jpg",
+  "local_clip": "_local_archive/pinui/clips/magnify.mp4",
+  "local_poster": "_local_archive/pinui/posters/magnify.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/magnify/components/pinui/Magnify.tsx",
+    "bytes": 14194,
+    "sha256": "3f9bb2fa8e816fb8dcd13b45bd4b08e52b5fb985997d6de94a2b695f8a6b30ed",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/magnify/components/pinui/magnify.css",
+    "bytes": 4711,
+    "sha256": "430529f9ab1404dcda70c29d57e1db5c239d9807b585597f42135cc18ea3402e",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3505
+ },
+ {
+  "id": "presence-cards",
+  "kind": "component",
+  "name": "Presence Cards",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/presence-cards",
+  "registry_url": "https://www.pinui.xyz/r/presence-cards.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/presence-cards.mp4?v=2",
+  "poster_url": "https://www.pinui.xyz/clips/loop/presence-cards.jpg?v=2",
+  "local_clip": "_local_archive/pinui/clips/presence-cards.mp4",
+  "local_poster": "_local_archive/pinui/posters/presence-cards.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/presence-cards/components/pinui/PresenceCards.tsx",
+    "bytes": 42826,
+    "sha256": "bf9f41c8504ef90317976228a9ca15ae1da37e3c65c17b878415f4aabfe0f214",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/presence-cards/components/pinui/presence-cards.css",
+    "bytes": 12308,
+    "sha256": "5151a3678e32ef1b61c7c2bf0df7edc7b85aeb19b6a3845b0b0ff04d5a7afc4d",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3280
+ },
+ {
+  "id": "reader-card",
+  "kind": "component",
+  "name": "Reader Card",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/reader-card",
+  "registry_url": "https://www.pinui.xyz/r/reader-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/reader-card.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/reader-card.jpg",
+  "local_clip": "_local_archive/pinui/clips/reader-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/reader-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/reader-card/components/pinui/ReaderCard.tsx",
+    "bytes": 31554,
+    "sha256": "0ec6c7e5b6067fca40df20d48e02e436271ae7d2827521c6359d5c3303d38c84",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/reader-card/components/pinui/reader-card-glass.ts",
+    "bytes": 12454,
+    "sha256": "5ac1d4eca2989916ead47b7302bbadae55c70c0fc6d495af811935b5fa082737",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/reader-card/components/pinui/reader-card.css",
+    "bytes": 16792,
+    "sha256": "3aa694416d4b42277ab685725feab68a09142c17d0232e79d2d42f93576c53e4",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3590
+ },
+ {
+  "id": "swap-card",
+  "kind": "component",
+  "name": "Swap Card",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/swap-card",
+  "registry_url": "https://www.pinui.xyz/r/swap-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/swap-card.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/swap-card.jpg",
+  "local_clip": "_local_archive/pinui/clips/swap-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/swap-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/swap-card/components/pinui/SwapCard.tsx",
+    "bytes": 32894,
+    "sha256": "feaabbff98a082ae029a85e3c5ec401da76d18903b6741b3914b47b3faee7245",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/swap-card/components/pinui/swap-card.css",
+    "bytes": 11264,
+    "sha256": "2cc97120c1ec89244cf86ad1f30a4f35921bb03528d6d2424dafc06c5663fa36",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2324
+ },
+ {
+  "id": "task-card",
+  "kind": "component",
+  "name": "Task Card",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/task-card",
+  "registry_url": "https://www.pinui.xyz/r/task-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/task-card.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/task-card.jpg",
+  "local_clip": "_local_archive/pinui/clips/task-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/task-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/task-card/components/pinui/TaskCard.tsx",
+    "bytes": 25236,
+    "sha256": "97adf49f40ae04eb16d1aa02823b78e71d12fde3463d1e45813396ae1649fe0d",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/task-card/components/pinui/task-card.css",
+    "bytes": 10745,
+    "sha256": "b8f29d7b2bac640e77664dd83497c067813d1fd3e9b9d07839b54505fbc53c3c",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3355
+ },
+ {
+  "id": "taxi",
+  "kind": "component",
+  "name": "Taxi",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/taxi",
+  "registry_url": "https://www.pinui.xyz/r/taxi.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/taxi.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/taxi.jpg",
+  "local_clip": "_local_archive/pinui/clips/taxi.mp4",
+  "local_poster": "_local_archive/pinui/posters/taxi.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/taxi/components/pinui/Taxi.tsx",
+    "bytes": 42260,
+    "sha256": "b66cb71b7dcdd14afd7dc401724d8ba9071b73e7b253b9bdf67820192ffdd120",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/taxi/components/pinui/taxi.css",
+    "bytes": 8372,
+    "sha256": "df208f19f1dcc25f80839f1ff3bfbc13e631253d2cbb7db6b10664561a80060d",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2633
+ },
+ {
+  "id": "thermal-dial",
+  "kind": "component",
+  "name": "Thermal Dial",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/thermal-dial",
+  "registry_url": "https://www.pinui.xyz/r/thermal-dial.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/thermal-dial.mp4?v=2",
+  "poster_url": "https://www.pinui.xyz/clips/loop/thermal-dial.jpg?v=2",
+  "local_clip": "_local_archive/pinui/clips/thermal-dial.mp4",
+  "local_poster": "_local_archive/pinui/posters/thermal-dial.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/thermal-dial/components/pinui/ThermalDial.tsx",
+    "bytes": 16997,
+    "sha256": "2961c4141092560fc76b84941da0dc5649a89cf96c48fba08963cb374e635bae",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/thermal-dial/components/pinui/thermal-dial.css",
+    "bytes": 8459,
+    "sha256": "59f77341d254228fc0737dfb0ccf25c46cd7eafee5d33aa2c0c440852c7fcacb",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2650
+ },
+ {
+  "id": "weather",
+  "kind": "component",
+  "name": "Weather",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/weather",
+  "registry_url": "https://www.pinui.xyz/r/weather.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/weather.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/weather.jpg",
+  "local_clip": "_local_archive/pinui/clips/weather.mp4",
+  "local_poster": "_local_archive/pinui/posters/weather.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/weather/components/pinui/Weather.tsx",
+    "bytes": 11307,
+    "sha256": "ca39d89b9016beb154cdc555a3461efa2f9ad5fcd8c915785674f431a84c7a39",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/weather/components/pinui/weather.css",
+    "bytes": 11984,
+    "sha256": "e81c256ac3c7f75ab3e2069a64654046456b593683934db075a98f5f6d8de4f3",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2752
+ },
+ {
+  "id": "chips",
+  "kind": "component",
+  "name": "Chips",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/chips",
+  "registry_url": "https://www.pinui.xyz/r/chips.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/chips.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/chips.jpg",
+  "local_clip": "_local_archive/pinui/clips/chips.mp4",
+  "local_poster": "_local_archive/pinui/posters/chips.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/chips/components/pinui/Chips.tsx",
+    "bytes": 19368,
+    "sha256": "2477ff70249c5ea1e8f5d7420d29febca806ba42f2c5b4e4ec51ccc9430d5c7e",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/chips/components/pinui/chips.css",
+    "bytes": 4962,
+    "sha256": "d86b7b7e151ce6eddf3b0fb10e8a402ba27a152be795a18d2abd6eaf64012534",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2594
+ },
+ {
+  "id": "copy-paste-pad",
+  "kind": "component",
+  "name": "Copy Paste Pad",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/copy-paste-pad",
+  "registry_url": "https://www.pinui.xyz/r/copy-paste-pad.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/copy-paste-pad.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/copy-paste-pad.jpg",
+  "local_clip": "_local_archive/pinui/clips/copy-paste-pad.mp4",
+  "local_poster": "_local_archive/pinui/posters/copy-paste-pad.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/copy-paste-pad/components/pinui/CopyPastePad.tsx",
+    "bytes": 35145,
+    "sha256": "7a6b163b929cb8620f56d1d0529fa275544db599eaf22136c2a652233b97454e",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/copy-paste-pad/components/pinui/copy-paste-pad.css",
+    "bytes": 3175,
+    "sha256": "1c18b689b342b0cdfee22dfc046c056af81f4dc37564b99be7be54155ea4fba2",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2933
+ },
+ {
+  "id": "desk-computer",
+  "kind": "component",
+  "name": "Desk Computer",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/desk-computer",
+  "registry_url": "https://www.pinui.xyz/r/desk-computer.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/desk-computer.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/desk-computer.jpg",
+  "local_clip": "_local_archive/pinui/clips/desk-computer.mp4",
+  "local_poster": "_local_archive/pinui/posters/desk-computer.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/desk-computer/components/pinui/DeskComputer.tsx",
+    "bytes": 4398,
+    "sha256": "86a5fcf29ab6213cf862b05e4bbd1d7d50e52e680d7f772ff16d9bd29e931288",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/desk-computer/components/pinui/desk-computer-engine.ts",
+    "bytes": 48974,
+    "sha256": "49a8549ab2ad0b17597104d54f09912b02f3bd19d2422ff7d1957086cb950cf4",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/desk-computer/components/pinui/desk-computer.css",
+    "bytes": 16190,
+    "sha256": "ec7fcd8cae3728d2dcfadd0b9414bd1416e1af405c0d8416bf5663b1977ab0c8",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3696
+ },
+ {
+  "id": "dynamic-drop-zone",
+  "kind": "component",
+  "name": "Dynamic Drop Zone",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/dynamic-drop-zone",
+  "registry_url": "https://www.pinui.xyz/r/dynamic-drop-zone.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/dynamic-drop-zone.mp4?v=3",
+  "poster_url": "https://www.pinui.xyz/clips/loop/dynamic-drop-zone.jpg?v=3",
+  "local_clip": "_local_archive/pinui/clips/dynamic-drop-zone.mp4",
+  "local_poster": "_local_archive/pinui/posters/dynamic-drop-zone.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/dynamic-drop-zone/components/pinui/DynamicDropZone.tsx",
+    "bytes": 34101,
+    "sha256": "affe1b413c0ed22bdb32806a0860476ce935daf0ce625ffbcfd8e34ea225da6f",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/dynamic-drop-zone/components/pinui/dynamic-drop-zone.css",
+    "bytes": 5975,
+    "sha256": "28360c9bf223def8c28064acdfcae9bbb1b9f1abc47f26e4672089e740f9f21a",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2788
+ },
+ {
+  "id": "otp-input",
+  "kind": "component",
+  "name": "Egg OTP",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/otp-input",
+  "registry_url": "https://www.pinui.xyz/r/otp-input.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/otp-input-dark.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/otp-input-dark.jpg",
+  "local_clip": "_local_archive/pinui/clips/otp-input.mp4",
+  "local_poster": "_local_archive/pinui/posters/otp-input.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/otp-input/components/pinui/OtpInput.tsx",
+    "bytes": 15218,
+    "sha256": "e0214c3e25f8a29c2acb89e51a4705f37418e717c9132ff2e3f05f4ee44470a3",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/otp-input/components/pinui/otp-input.css",
+    "bytes": 5190,
+    "sha256": "94a58b66e7ea644959c2f1d5c883345a46e8da79f68ca3caf47448c867568758",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2864
+ },
+ {
+  "id": "joystick",
+  "kind": "component",
+  "name": "Joystick",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/joystick",
+  "registry_url": "https://www.pinui.xyz/r/joystick.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/joystick.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/joystick.jpg",
+  "local_clip": "_local_archive/pinui/clips/joystick.mp4",
+  "local_poster": "_local_archive/pinui/posters/joystick.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/joystick/components/pinui/Joystick.tsx",
+    "bytes": 26175,
+    "sha256": "931ae557de562c18b2545c261d48061c20125bd37bd6118747ce1338b0ece4fd",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/joystick/components/pinui/joystick.css",
+    "bytes": 1495,
+    "sha256": "8fc75e8e5d9b253a07f8f1c14862f19b3def40efeb779aab2b15777e96ca8c2a",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2875
+ },
+ {
+  "id": "lamp-switch",
+  "kind": "component",
+  "name": "Lamp Switch",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/lamp-switch",
+  "registry_url": "https://www.pinui.xyz/r/lamp-switch.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/lamp-switch.mp4?v=2",
+  "poster_url": "https://www.pinui.xyz/clips/loop/lamp-switch.jpg?v=2",
+  "local_clip": "_local_archive/pinui/clips/lamp-switch.mp4",
+  "local_poster": "_local_archive/pinui/posters/lamp-switch.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/lamp-switch/components/pinui/LampSwitch.tsx",
+    "bytes": 32343,
+    "sha256": "e9480aa36efb3ed6cab051a07d40e630e87a40e9950974294bd0b6ce997b4a41",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/lamp-switch/components/pinui/lamp-switch.css",
+    "bytes": 6443,
+    "sha256": "3289f538762af0877ed1ccf1729f6157f96899a07d178d16fbf5f091436ad2ed",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2288
+ },
+ {
+  "id": "progress-image",
+  "kind": "component",
+  "name": "Progress Image",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/progress-image",
+  "registry_url": "https://www.pinui.xyz/r/progress-image.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/progress-image.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/progress-image.jpg",
+  "local_clip": "_local_archive/pinui/clips/progress-image.mp4",
+  "local_poster": "_local_archive/pinui/posters/progress-image.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/progress-image/components/pinui/ProgressImage.tsx",
+    "bytes": 36328,
+    "sha256": "923de89a6cfc45483f781cdff0c1e1e32dc154c0c2da759bea7ca6e2b5c47bfa",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/progress-image/components/pinui/progress-image.css",
+    "bytes": 8919,
+    "sha256": "571450b2a3fc5cf52cb71f735608e2cc37210ecf26557f365241523af7db0936",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3684
+ },
+ {
+  "id": "prompt-composer",
+  "kind": "component",
+  "name": "Prompt Composer",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/prompt-composer",
+  "registry_url": "https://www.pinui.xyz/r/prompt-composer.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/prompt-composer.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/prompt-composer.jpg",
+  "local_clip": "_local_archive/pinui/clips/prompt-composer.mp4",
+  "local_poster": "_local_archive/pinui/posters/prompt-composer.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/prompt-composer/components/pinui/PromptComposer.tsx",
+    "bytes": 33640,
+    "sha256": "0052ca6913a939b936fcf2483e2124bdf92b8d47292cd31fa5adde8db31542f2",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/prompt-composer/components/pinui/prompt-composer.css",
+    "bytes": 18184,
+    "sha256": "6c6b32b41711a6aded6b696af3fcfcef93c9c730f590530e2fa38a755cb67577",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3269
+ },
+ {
+  "id": "search-card",
+  "kind": "component",
+  "name": "Search Card",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/search-card",
+  "registry_url": "https://www.pinui.xyz/r/search-card.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/search-card.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/search-card.jpg",
+  "local_clip": "_local_archive/pinui/clips/search-card.mp4",
+  "local_poster": "_local_archive/pinui/posters/search-card.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/search-card/components/pinui/SearchCard.tsx",
+    "bytes": 22083,
+    "sha256": "c9db5fa76b36006a0ce6cf9671191a545e6a8bcc3ddb8556adacbf6ad6adfa56",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/search-card/components/pinui/search-card.css",
+    "bytes": 12095,
+    "sha256": "0ecb4ade540bf2a8046b43a4790771bad50adce733bbfab4348a9a4ab66989e6",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2986
+ },
+ {
+  "id": "sling-slider",
+  "kind": "component",
+  "name": "Sling Slider",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/sling-slider",
+  "registry_url": "https://www.pinui.xyz/r/sling-slider.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/sling-slider.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/sling-slider.jpg",
+  "local_clip": "_local_archive/pinui/clips/sling-slider.mp4",
+  "local_poster": "_local_archive/pinui/posters/sling-slider.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/sling-slider/components/pinui/SlingSlider.tsx",
+    "bytes": 25059,
+    "sha256": "7eb884b8e3e73ad085183cdd9f08080da1a3d622350576022a8122df13c199be",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/sling-slider/components/pinui/sling-slider.css",
+    "bytes": 5006,
+    "sha256": "2ab39282758934c8bee49826960088302dc05a586feded13ccc31e574ae8a428",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3239
+ },
+ {
+  "id": "theme-switch",
+  "kind": "component",
+  "name": "Theme Switch",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/theme-switch",
+  "registry_url": "https://www.pinui.xyz/r/theme-switch.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/theme-switch.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/theme-switch.jpg",
+  "local_clip": "_local_archive/pinui/clips/theme-switch.mp4",
+  "local_poster": "_local_archive/pinui/posters/theme-switch.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/theme-switch/components/pinui/ThemeSwitch.tsx",
+    "bytes": 7401,
+    "sha256": "54c4f62b9a9da96ed719e64db22cd6d6bac2d0af0896182c72f53a5bf89bd1ac",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/theme-switch/components/pinui/theme-switch-engine.ts",
+    "bytes": 48680,
+    "sha256": "8a3cb2031ae3ea7fe89f2f9d1393d05e4f2cc80f4ca0bbe0a9da8a481c1c5dfc",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/theme-switch/components/pinui/theme-switch.css",
+    "bytes": 6775,
+    "sha256": "62e17072d439c7aad03cfdc685ce8400e562f4923b3b02bdd60767c8f76e0d18",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3813
+ },
+ {
+  "id": "add-member",
+  "kind": "component",
+  "name": "Add Member",
+  "category": "lists",
+  "url": "https://www.pinui.xyz/components/add-member",
+  "registry_url": "https://www.pinui.xyz/r/add-member.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/add-member.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/add-member.jpg",
+  "local_clip": "_local_archive/pinui/clips/add-member.mp4",
+  "local_poster": "_local_archive/pinui/posters/add-member.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/add-member/components/pinui/AddMember.tsx",
+    "bytes": 30832,
+    "sha256": "ad21fac674933e7cf224e80dad95d1ace7d20a4da0599e620a31ad6a5b99ebbb",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/add-member/components/pinui/add-member.css",
+    "bytes": 12440,
+    "sha256": "c8f7f0f054bd129292d98c75fd46049993c61bc3e04f2c23651834b58a49ceb6",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2427
+ },
+ {
+  "id": "chat-room",
+  "kind": "component",
+  "name": "Chat Room",
+  "category": "lists",
+  "url": "https://www.pinui.xyz/components/chat-room",
+  "registry_url": "https://www.pinui.xyz/r/chat-room.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/chat-room.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/chat-room.jpg",
+  "local_clip": "_local_archive/pinui/clips/chat-room.mp4",
+  "local_poster": "_local_archive/pinui/posters/chat-room.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/chat-room/components/pinui/ChatRoom.tsx",
+    "bytes": 18607,
+    "sha256": "93a74f089cfc445d6de1ee3ca9398ed998c6aaadb47fa246532bae6471554145",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/chat-room/components/pinui/chat-room.css",
+    "bytes": 6945,
+    "sha256": "a0133c16e85b1039821d2b8e5aafc13a73c0935bb9ddc52fa3a4621330e0c6f2",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2902
+ },
+ {
+  "id": "session-list",
+  "kind": "component",
+  "name": "Count down",
+  "category": "lists",
+  "url": "https://www.pinui.xyz/components/session-list",
+  "registry_url": "https://www.pinui.xyz/r/session-list.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/session-list.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/session-list.jpg",
+  "local_clip": "_local_archive/pinui/clips/session-list.mp4",
+  "local_poster": "_local_archive/pinui/posters/session-list.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/session-list/components/pinui/SessionList.tsx",
+    "bytes": 32114,
+    "sha256": "16e0a2b0828e1aff99130f65f14cca204d58a2f700e790a5812bfb6b0a2ac688",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/session-list/components/pinui/session-list.css",
+    "bytes": 6644,
+    "sha256": "ff927b3a3b4cfc33ce9da11ddb3fe7410ab7653172bb77b26e05812920e52955",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2546
+ },
+ {
+  "id": "liquid-tabs",
+  "kind": "component",
+  "name": "Liquid Tabs",
+  "category": "lists",
+  "url": "https://www.pinui.xyz/components/liquid-tabs",
+  "registry_url": "https://www.pinui.xyz/r/liquid-tabs.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/liquid-tabs.mp4?v=2",
+  "poster_url": "https://www.pinui.xyz/clips/loop/liquid-tabs.jpg?v=2",
+  "local_clip": "_local_archive/pinui/clips/liquid-tabs.mp4",
+  "local_poster": "_local_archive/pinui/posters/liquid-tabs.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/liquid-tabs/components/pinui/LiquidTabs.tsx",
+    "bytes": 22686,
+    "sha256": "ed476f6f7d3d61e40ed3fd85dbcedcabb41606972a643865e59a7abf463cd43a",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/liquid-tabs/components/pinui/liquid-tabs.css",
+    "bytes": 7890,
+    "sha256": "82eb4dd6f861b216b32b28389a3d2e7580105fc170ab041a91803d5efe2af995",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2421
+ },
+ {
+  "id": "selection-list",
+  "kind": "component",
+  "name": "Selection List",
+  "category": "lists",
+  "url": "https://www.pinui.xyz/components/selection-list",
+  "registry_url": "https://www.pinui.xyz/r/selection-list.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/selection-list.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/selection-list.jpg",
+  "local_clip": "_local_archive/pinui/clips/selection-list.mp4",
+  "local_poster": "_local_archive/pinui/posters/selection-list.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/selection-list/components/pinui/SelectionList.tsx",
+    "bytes": 10225,
+    "sha256": "8bba3a7db383223d374cebe986826e8ff5ab2bb401fa0b07c2147e5b341d6256",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/selection-list/components/pinui/selection-list.css",
+    "bytes": 2605,
+    "sha256": "85825e1284311618e1d9617c828d1cd3baa975a1ec132de09deae1abbc19430e",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3060
+ },
+ {
+  "id": "liquid-voice",
+  "kind": "component",
+  "name": "Liquid Voice",
+  "category": "media",
+  "url": "https://www.pinui.xyz/components/liquid-voice",
+  "registry_url": "https://www.pinui.xyz/r/liquid-voice.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/liquid-voice.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/liquid-voice.jpg",
+  "local_clip": "_local_archive/pinui/clips/liquid-voice.mp4",
+  "local_poster": "_local_archive/pinui/posters/liquid-voice.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/liquid-voice/components/pinui/LiquidVoice.tsx",
+    "bytes": 32809,
+    "sha256": "d636cab7d79a5ee91ebd1f2e9d4f22e1ccef0afb2249a4e0e8506917520dc134",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/liquid-voice/components/pinui/liquid-voice.css",
+    "bytes": 5584,
+    "sha256": "e5f4f1e5faac6e8482946698b2997f9811758fbfbaa3fbcead66ccf619d1516c",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3007
+ },
+ {
+  "id": "recorder",
+  "kind": "component",
+  "name": "Recorder",
+  "category": "media",
+  "url": "https://www.pinui.xyz/components/recorder",
+  "registry_url": "https://www.pinui.xyz/r/recorder.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/recorder.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/recorder.jpg",
+  "local_clip": "_local_archive/pinui/clips/recorder.mp4",
+  "local_poster": "_local_archive/pinui/posters/recorder.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/recorder/components/pinui/Recorder.tsx",
+    "bytes": 33330,
+    "sha256": "00dfeaaa33bbb0fa50aaded70e577059373f56423816191f54d17abaf460f5ff",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/recorder/components/pinui/recorder.css",
+    "bytes": 10845,
+    "sha256": "3da0c99d1626601f0bb38c4847717f23fbeeb93c2f732dc8c42f94ae3ccb8339",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2673
+ }
+]
