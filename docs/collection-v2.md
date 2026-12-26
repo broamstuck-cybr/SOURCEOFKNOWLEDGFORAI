@@ -73,3 +73,24 @@ matching hashes; MotionSites 826/354; GetLayers 966 unique routes.
 - CodeFronts and Lucian publish no video; their demos are code/live HTML.
 - No sub-agent tool exists in this environment; the six sources were collected with
   independent parallel processes and merged by manifest.
+
+## 7. Refresh 2026-12-26 — MotionSites and GetLayers
+
+Both catalogues were read in full; media was only fetched for items that are new or changed.
+Unchanged previews keep the size, duration and SHA-256 already recorded in `reports/video-review*.csv`.
+No prompt or gated content was fetched.
+
+| Source | Before | After | Why |
+|---|---:|---:|---|
+| MotionSites catalogue rows | 826 | 985 | 161 new rows (88 free, 73 paid), 2 rows gone (`look-circle`, `sea-ring`) |
+| MotionSites free rows | 354 | 440 | 88 new free rows, no free flag changed |
+| MotionSites free preview videos checked | 250 | 336 | 85 new free rows with a video, 1 existing row (`luxury-focus`) moved from a blocked Mux stream to an MP4 |
+| GetLayers layer pages | 966 | 1,374 | 408 new public `/layer/` pages, none removed |
+| GetLayers previews verified | 861 | 1,268 | 406 new pages with a preview, 5 existing pages now expose one, 4 existing pages (`quicksilver`, `serigraph`, `tombac`, `tress`) no longer do |
+| GetLayers gated previews | 69 | 69 | unchanged |
+
+Other changes in the same pass: MotionSites renamed 697 entries and changed the price field on 365
+paid rows (metadata only); 697 GetLayers pages show a different like count and 9 existing pages changed
+their preview link, so each of those 9 was downloaded and hashed again. The two blocked MotionSites
+streams (`no-code-waitlist`, `visual-hero`) still return an error and were not bypassed. The 321
+MotionSites prompt files and the GetLayers `manifest.json` / `items/` set were not touched.

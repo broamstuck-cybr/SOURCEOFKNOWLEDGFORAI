@@ -22,7 +22,7 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 ## 3. MotionSites AI — `sources/motionsites/`
 
 - Source: <https://motionsites.ai/>
-- Public listing: 826 rows; **354** are flagged free.
+- Public listing: 985 rows; **440** are flagged free.
 - Rights: prompts and media remain © MotionSites and their authors. The official skill licence says
   they "may not resell or redistribute them as a prompt or media collection."
 - The repository keeps the previously collected 321 free prompt files unchanged. Newly downloaded
@@ -52,7 +52,7 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 
 ## 6. GetLayers — `sources/getlayers/`
 
-- Source: <https://www.getlayers.ai/> (966 `/layer/` routes).
+- Source: <https://www.getlayers.ai/> (1,374 `/layer/` routes).
 - Collected: public metadata for each layer, plus the page's own preview video URL and poster URL.
 - Rights: the library is a paid product with no public redistribution licence. Prompts and source are
   account/premium gated; none were fetched or bypassed. Preview media and hashes stay under

@@ -268,10 +268,10 @@ def build_excel(rows: list[dict]) -> None:
     source_rows = [
         ("CodeFronts", "https://codefronts.com/", "5,047 item pages, manifest == sitemap", "Prompts + code", "none", "MIT per page"),
         ("LucianLabs", "https://lucianlabs.dev/en/uxui-prompt/", "480/480 official API items", "Prompts + demos", "none", "MIT (c) 2026 Seokwoooo"),
-        ("MotionSites", "https://motionsites.ai/", "826 catalogue / 354 free", "Index + links", "prompts + media", "© MotionSites; 2 DMCA notices"),
+        ("MotionSites", "https://motionsites.ai/", "985 catalogue / 440 free", "Index + links", "prompts + media", "© MotionSites; 2 DMCA notices"),
         ("PinUI", "https://www.pinui.xyz/", "42/42 registry items", "Code + metadata", "clips + posters", "MIT code; recordings excluded"),
         ("ThreeUI", "https://threeui.com/", "43 Community components / 2,470 routes", "Full code", "none", "MIT Community"),
-        ("GetLayers", "https://www.getlayers.ai/", "966/966 layer routes", "Index + links", "previews", "© GetLayers; prompts gated"),
+        ("GetLayers", "https://www.getlayers.ai/", "1374/1374 layer routes", "Index + links", "previews", "© GetLayers; prompts gated"),
     ]
     for row in source_rows:
         sources.append(list(row))

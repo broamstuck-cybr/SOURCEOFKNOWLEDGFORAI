@@ -11,7 +11,7 @@ old report wrong.
 
 | What | Where |
 |---|---|
-| 826 public catalogue rows with official links | [`index.json`](index.json) |
+| 985 public catalogue rows with official links | [`index.json`](index.json) |
 | Video/image classification per row | `index.json` → `video_kind` |
 | Free prompts (existing collection, unchanged) | [`prompts/`](prompts/) |
 | Media + refreshed free prompts (local only) | `_local_archive/motionsites/` |

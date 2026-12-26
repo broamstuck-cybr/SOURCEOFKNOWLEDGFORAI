@@ -1,6 +1,6 @@
 # GetLayers — public layer index
 
-Source: <https://www.getlayers.ai/> · Sitemap: 966 `/layer/` routes
+Source: <https://www.getlayers.ai/> · Sitemap: 1,374 `/layer/` routes
 
 GetLayers is a paid design library. Its public pages still expose each layer's
 metadata and a short preview video, and this archive records exactly that: the
@@ -8,7 +8,7 @@ page's **own** item record, never a related card from the “library previews”
 
 | What | Where |
 |---|---|
-| 966-route public index | [`index.json`](index.json) |
+| 1,374-route public index | [`index.json`](index.json) |
 | Preview videos / posters (local only) | `_local_archive/getlayers/` (git-ignored) |
 | Per-video audit with size, duration and SHA-256 | `reports/video-review-getlayers.csv` |
 
