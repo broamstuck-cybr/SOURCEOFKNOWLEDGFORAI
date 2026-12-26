@@ -1,13 +1,13 @@
 # Pin UI — index
 
 > Auto-generated from `manifest.json` — do not edit by hand, run `scripts/build_source_indexes.py`.
-> **41 items** · priority 1 of 6 · MIT components and page sections with real TSX/CSS.
+> **52 items** · priority 1 of 6 · MIT components and page sections with real TSX/CSS.
 
 Install any item: `npx shadcn@latest add "https://www.pinui.xyz/r/<name>.json"`.
 Each folder holds `ITEM.md` (what it does + install), `meta.json`, the `.tsx` and its `.css`.
 
 
-## Components (30)
+## Components (41)
 
 | Title | What it does | Folder |
 |---|---|---|
@@ -41,6 +41,17 @@ Each folder holds `ITEM.md` (what it does + install), `meta.json`, the `.tsx` an
 | **Theme Switch** | A theme toggle that rains, drips or sets off fireworks to change the theme. | [`registry/theme-switch/`](registry/theme-switch) |
 | **Thermal Dial** | A thermal dial that undulates with heat and rolls through the seasons. | [`registry/thermal-dial/`](registry/thermal-dial) |
 | **Weather** | A weather square that opens out into a five-day forecast. | [`registry/weather/`](registry/weather) |
+| **AI Range Control** | Which model, and how hard it should think. | [`registry/ai-range-control/`](registry/ai-range-control) |
+| **Boarding Pass** | A boarding pass you tear to board: the ticket turns into particles that fold into a plane and take off. | [`registry/boarding-pass/`](registry/boarding-pass) |
+| **Cloth Select** | A select whose menu falls out of the trigger like a sheet of cloth, and stretches when you pull it. | [`registry/cloth-select/`](registry/cloth-select) |
+| **Code Stream** | An assistant writing code, from the prompt to the last brace. | [`registry/code-stream/`](registry/code-stream) |
+| **Cover Drop** | A cover field you fill by dropping a photo in, and the photo rebuilds itself grain by grain. | [`registry/cover-drop/`](registry/cover-drop) |
+| **Edit Prompt** | Change a message you have already sent, in place, and keep every version. | [`registry/edit-prompt/`](registry/edit-prompt) |
+| **Image Loader** | A picture being generated, from noise to focus. | [`registry/image-loader/`](registry/image-loader) |
+| **Reaction** | A finished chat answer, and everything you can do to it. | [`registry/chat-reactions/`](registry/chat-reactions) |
+| **Sling Slider** | A slider you can drag, or sling: pull the ball back and let it fly to the value. | [`registry/sling-slider/`](registry/sling-slider) |
+| **Thinking Timeline** | An agent's reasoning, shown as it happens. | [`registry/thinking-timeline/`](registry/thinking-timeline) |
+| **Unfold** | A paper pop-up book of Minecraft worlds that folds open, room by room. | [`registry/unfold/`](registry/unfold) |
 
 ## Blocx (11)
 

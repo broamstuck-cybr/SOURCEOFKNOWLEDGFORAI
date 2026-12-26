@@ -10,6 +10,7 @@
  "stageDark": "#121211",
  "wide": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A selection list of 3D chips that press into the surface.",
  "blurb": "Every chip is extruded: its lip is a hard shadow as deep as the chip travels, and a press drives it down by exactly that much while the lip shrinks to match, so it lands on its own edge instead of just shrinking. The selected chip stays pressed in, inverted, a pixel proud of the surface.",
  "highlights": [
@@ -18,7 +19,7 @@
   "Synthesised clicks",
   "Arrow-key navigation"
  ],
- "usage": "import Chips from \"@/components/library/Chips\";\n\n<Chips corner={20} shadow={50} rows={2} theme=\"light\" />",
+ "usage": "import Chips from \"@/components/pinui/Chips\";\n\n<Chips corner={20} shadow={50} rows={2} theme=\"light\" />",
  "props": [
   {
    "name": "corner",

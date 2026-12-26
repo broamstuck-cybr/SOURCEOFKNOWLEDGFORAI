@@ -13,6 +13,7 @@
  "wide": true,
  "spill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "An assistant's field with its quick actions fanned out behind it.",
  "blurb": "Five tilted cards stand behind an Ask anything field — create an image, add a note, create an event, voice mode, analyse docs. Hover one and it lifts and straightens while its neighbours lean away; pick it and the fan sinks behind the field as the action arrives inside it as a chip. Voice turns the field into a recorder with a live, scrolling waveform.",
  "highlights": [
@@ -21,7 +22,7 @@
   "Voice recorder demo",
   "Gliding model list"
  ],
- "usage": "import PromptComposer from \"@/components/library/PromptComposer\";\n\n<PromptComposer theme=\"light\" onSend={({ text, action, model }) => console.log(text, action, model)} />",
+ "usage": "import PromptComposer from \"@/components/pinui/PromptComposer\";\n\n<PromptComposer theme=\"light\" onSend={({ text, action, model }) => console.log(text, action, model)} />",
  "props": [
   {
    "name": "theme",

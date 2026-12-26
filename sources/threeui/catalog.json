@@ -12409,6 +12409,14 @@
   "description": "An ivory journey button with the authored arrow chip and hover styling."
  },
  {
+  "url": "https://threeui.com/buttons/chronos-reserve-button",
+  "section": "buttons",
+  "slug": "chronos-reserve-button",
+  "title": "CHRONOS · Reserve",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "An outlined reserve button with the authored arrow and metallic warm styling."
+ },
+ {
   "url": "https://threeui.com/buttons/circle-buttons",
   "section": "buttons",
   "slug": "circle-buttons",
@@ -13106,6 +13114,14 @@
   "description": "A brushed-metal thermometer button with a glass weather orb, spring-driven capillary liquid, glowing temperature ticks, and four animated conditions: clear, cloudy, rain, and snow."
  },
  {
+  "url": "https://threeui.com/buttons/tracewood-project-button",
+  "section": "buttons",
+  "slug": "tracewood-project-button",
+  "title": "Tracewood · Start a Project",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "The authored rounded project button with its typography, colors and hover state."
+ },
+ {
   "url": "https://threeui.com/buttons/turun-cta-button",
   "section": "buttons",
   "slug": "turun-cta-button",
@@ -13128,6 +13144,14 @@
   "title": "VANTA · Explore Button",
   "license": "Link to threeui.com catalogue entry; preview media not MIT",
   "description": "A metallic explore button with pointer-driven reflections, rolling text and an illuminated dial."
+ },
+ {
+  "url": "https://threeui.com/buttons/vanta-rift-expedition-button",
+  "section": "buttons",
+  "slug": "vanta-rift-expedition-button",
+  "title": "Vanta Rift · Expedition Button",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "A compact expedition button with the authored rolling label and arrow."
  },
  {
   "url": "https://threeui.com/buttons/xgimi-cta-button",
@@ -13737,6 +13761,30 @@
   "description": "A fantasy card-game world with floating collectible cards, an atmospheric forest, elemental weather, three rival factions, an interactive card inspector, and a complete deck-building introduction."
  },
  {
+  "url": "https://threeui.com/landing-pages/chronos-landing-page",
+  "section": "landing-pages",
+  "slug": "chronos-landing-page",
+  "title": "CHRONOS",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "A mechanical watch story with an exploded movement, detailed materials, four editions and reservation controls."
+ },
+ {
+  "url": "https://threeui.com/landing-pages/cinder-flight",
+  "section": "landing-pages",
+  "slug": "cinder-flight",
+  "title": "Cinder Flight",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "Move your cursor through a red maple grove. Her eyes follow the light a beat before her head turns. Drag to orbit the portrait or change the light from sunrise to night."
+ },
+ {
+  "url": "https://threeui.com/landing-pages/cloud-pass",
+  "section": "landing-pages",
+  "slug": "cloud-pass",
+  "title": "Cloud Pass",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "Ride with Lin on an endless mountain road. Drag to orbit, scroll to widen the lens, and watch the clouds change from sunrise to night."
+ },
+ {
   "url": "https://threeui.com/landing-pages/corvane-vault-landing-page",
   "section": "landing-pages",
   "slug": "corvane-vault-landing-page",
@@ -13793,12 +13841,28 @@
   "description": "ELYTRA — Ladybug. Independently reusable source from the featured Aura team collection."
  },
  {
+  "url": "https://threeui.com/landing-pages/emberfall",
+  "section": "landing-pages",
+  "slug": "emberfall",
+  "title": "Emberfall",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "Walk through a dark-fantasy action-RPG launch in real 3D: climb to a burning gate, cross the castle, turn four rigged heroes, light the layered Bestiary with a torch and spin the Ashen Crown."
+ },
+ {
   "url": "https://threeui.com/landing-pages/etale-52-landing-page",
   "section": "landing-pages",
   "slug": "etale-52-landing-page",
   "title": "Étale 52",
   "license": "Link to threeui.com catalogue entry; preview media not MIT",
   "description": "An editorial landing page with oversized typography and animated number plates."
+ },
+ {
+  "url": "https://threeui.com/landing-pages/exuvia",
+  "section": "landing-pages",
+  "slug": "exuvia",
+  "title": "Exuvia — Field Studies",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "A rain-soaked automaton follows your pointer. Change the light and weather, rotate its optical scan and explore the materials behind the portrait."
  },
  {
   "url": "https://threeui.com/landing-pages/fathomless-landing-page",
@@ -13815,6 +13879,14 @@
   "title": "Fold Line",
   "license": "Link to threeui.com catalogue entry; preview media not MIT",
   "description": "Fold Line. Created by Sam for Aura."
+ },
+ {
+  "url": "https://threeui.com/landing-pages/folvra",
+  "section": "landing-pages",
+  "slug": "folvra",
+  "title": "Folvra — The Commission",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "A studio commission unfolds on parchment. Move across the mechanical hand to reveal its ink drawing, then follow the deposit through the working ledger to the ferry landing."
  },
  {
   "url": "https://threeui.com/landing-pages/forma-ai-landing-page",
@@ -13935,6 +14007,14 @@
   "title": "KVELD Guitar Showroom",
   "license": "Link to threeui.com catalogue entry; preview media not MIT",
   "description": "A seven-guitar showroom with playable instruments, dimensioned drawings and a workshop."
+ },
+ {
+  "url": "https://threeui.com/landing-pages/kyoto-tea-loft",
+  "section": "landing-pages",
+  "slug": "kyoto-tea-loft",
+  "title": "Kamiwada — Kyoto Tea-Loft",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "An archival Kyoto floorplan folds into a sunlit machiya tea-loft. Scroll through six focal-length chapters as light shifts from sunrise through night and storm, or switch to free orbit and 3D AR dimensions."
  },
  {
   "url": "https://threeui.com/landing-pages/lintel-landing-page",
@@ -14297,6 +14377,14 @@
   "description": "A cinematic field-geology expedition story that moves from a living desert survey into layered field notes, an interactive journal, a flight through fourteen rock exposures, an aerial lens study, expedition cards, methodology, traveller accounts, questions, and a dusk landscape."
  },
  {
+  "url": "https://threeui.com/landing-pages/tracewood-landing-page",
+  "section": "landing-pages",
+  "slug": "tracewood-landing-page",
+  "title": "Tracewood",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "A spatial design studio journey from architectural lines to a furnished room, with project and service chapters."
+ },
+ {
   "url": "https://threeui.com/landing-pages/turun-landing-page",
   "section": "landing-pages",
   "slug": "turun-landing-page",
@@ -14327,6 +14415,14 @@
   "title": "VANTA — Designed for Motion",
   "license": "Link to threeui.com catalogue entry; preview media not MIT",
   "description": "An interactive electric motorcycle concept with exploded engineering, X-ray inspection and finish controls."
+ },
+ {
+  "url": "https://threeui.com/landing-pages/vanta-rift-landing-page",
+  "section": "landing-pages",
+  "slug": "vanta-rift-landing-page",
+  "title": "Vanta Rift",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "A space expedition landing page with gameplay tabs, world sections and an interactive shuttle panel."
  },
  {
   "url": "https://threeui.com/landing-pages/volta-atelier-landing-page",
@@ -16061,6 +16157,14 @@
   "title": "Pocket Quest · Heroes",
   "license": "Link to threeui.com catalogue entry; preview media not MIT",
   "description": "Pocket Quest · Heroes. An independent component with the source page’s styling and interactions."
+ },
+ {
+  "url": "https://threeui.com/sections/section-vanta-rift-gameplay",
+  "section": "sections",
+  "slug": "section-vanta-rift-gameplay",
+  "title": "Vanta Rift · Gameplay Tabs",
+  "license": "Link to threeui.com catalogue entry; preview media not MIT",
+  "description": "Three gameplay tabs with authored imagery, keyboard navigation and responsive layout."
  },
  {
   "url": "https://threeui.com/sections/services",

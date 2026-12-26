@@ -16,6 +16,7 @@
  "spill": true,
  "stageDark": "#0c0c0d",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A stack of faces that morphs into a voice chat card, and back.",
  "blurb": "A pill of faces that grows into a voice chat card. The faces fly to their seats, the hidden ones rise into the grid after them, the live badge parks in the corner and the count dissolves on the way in — then the whole thing folds back into the pill. One spring drives every piece, so they all land together, each step with its own soft synthesised sound.",
  "highlights": [
@@ -24,7 +25,7 @@
   "Live equaliser badges",
   "Synthesised UI sounds"
  ],
- "usage": "import ChatRoom from \"@/components/library/ChatRoom\";\n\n<ChatRoom corner={20} rows={4} theme=\"light\" onJoinChange={(joined) => console.log(joined)} />",
+ "usage": "import ChatRoom from \"@/components/pinui/ChatRoom\";\n\n<ChatRoom corner={20} rows={4} theme=\"light\" onJoinChange={(joined) => console.log(joined)} />",
  "props": [
   {
    "name": "corner",

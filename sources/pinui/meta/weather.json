@@ -11,6 +11,7 @@
  "stageDark": "#0e0e0f",
  "wide": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A weather square that opens out into a five-day forecast.",
  "blurb": "One card, two states. Tap the square and it springs open into a black shell with the forecast sliding out beside it; pick a day and the panel takes its colour while the temperature rolls to the new reading, digit by digit. Every dimension is a custom property, so a tap mid-flight retargets from wherever the card has got to.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Recolours by day",
   "Light and dark"
  ],
- "usage": "import Weather from \"@/components/library/Weather\";\n\n<Weather city=\"Los Angeles\" theme=\"light\" onSelect={(day) => console.log(day)} />",
+ "usage": "import Weather from \"@/components/pinui/Weather\";\n\n<Weather city=\"Los Angeles\" theme=\"light\" onSelect={(day) => console.log(day)} />",
  "props": [
   {
    "name": "city",

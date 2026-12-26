@@ -11,6 +11,7 @@
  "stageDark": "#1f2638",
  "wide": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A pixel-art arcade stick you can grab, push to the gate and let snap back.",
  "blurb": "A real arcade stick, drawn a pixel at a time. Grab the ball and it follows your hand through an octagonal gate; let go and the return spring overshoots and settles. Four microswitches click as it crosses into each direction, the shaft knocks on the gate, and the spring twangs on release — all synthesised, with haptics on phones and rumble on a gamepad.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Microswitch clicks",
   "Keys and gamepad"
  ],
- "usage": "import Joystick from \"@/components/library/Joystick\";\n\n<Joystick theme=\"light\" onSwitch={(direction, on) => console.log(direction, on)} />",
+ "usage": "import Joystick from \"@/components/pinui/Joystick\";\n\n<Joystick theme=\"light\" onSwitch={(direction, on) => console.log(direction, on)} />",
  "props": [
   {
    "name": "pixel",

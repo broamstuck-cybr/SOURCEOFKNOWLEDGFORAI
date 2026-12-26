@@ -12,6 +12,7 @@
  "spill": true,
  "stageDark": "#0e0f12",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A token swap card where every number rolls and the button is liquid.",
  "blurb": "Swap, Buy and Stake on one card. The quote rolls in like an odometer, flipping the pair sends the two token pills gliding past each other, and the token list opens out of its pill through a blur. The button is liquid: light drifts across it, it ripples where you press, shakes when it can't swap and bursts when a swap lands.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Liquid button",
   "Light and dark"
  ],
- "usage": "import SwapCard from \"@/components/library/SwapCard\";\n\n<SwapCard theme=\"light\" onSwap={(trade) => console.log(trade)} />",
+ "usage": "import SwapCard from \"@/components/pinui/SwapCard\";\n\n<SwapCard theme=\"light\" onSwap={(trade) => console.log(trade)} />",
  "props": [
   {
    "name": "theme",

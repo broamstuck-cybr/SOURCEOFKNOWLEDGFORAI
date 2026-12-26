@@ -12,6 +12,7 @@
  "stageDark": "#0b0b0c",
  "spill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A type specimen you inspect with a real magnifying glass.",
  "blurb": "One huge letter on a paper poster — and under the glass it turns out to be printed from rows of tiny characters. The lens carries its own copy of the poster at the zoom you set, so the magnification is real, not a blurred scale. It tilts with its own speed, floats at rest, and its shadow lifts when you hold it; click to push the zoom further.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Outline-trace intro",
   "Light and dark"
  ],
- "usage": "import Magnify from \"@/components/library/Magnify\";\n\n<Magnify theme=\"light\" glyph=\"A\" micro=\"a\" onZoomChange={(zoomed) => console.log(zoomed)} />",
+ "usage": "import Magnify from \"@/components/pinui/Magnify\";\n\n<Magnify theme=\"light\" glyph=\"A\" micro=\"a\" onZoomChange={(zoomed) => console.log(zoomed)} />",
  "props": [
   {
    "name": "theme",

@@ -11,6 +11,7 @@
  "stageDark": "#060b1c",
  "fill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A voice-input pill of real liquid glass that stretches into a recorder.",
  "blurb": "A drop of glass on a moving sky. Tap the mic and it stretches into a recording bar — cancel, a live waveform, send — then gathers the waveform up, spins while it sends, ticks and melts back into a drop. The glass is drawn in WebGL 2: it bends, blurs and splits the sky behind it, and night spreads out from the pill when the theme changes.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Record, send, done",
   "Night spreads from the pill"
  ],
- "usage": "import LiquidVoice from \"@/components/library/LiquidVoice\";\n\n<LiquidVoice theme={theme} onSend={(ms) => console.log(\"sent\", ms)} onCancel={() => console.log(\"cancelled\")} />",
+ "usage": "import LiquidVoice from \"@/components/pinui/LiquidVoice\";\n\n<LiquidVoice theme={theme} onSend={(ms) => console.log(\"sent\", ms)} onCancel={() => console.log(\"cancelled\")} />",
  "props": [
   {
    "name": "theme",

@@ -10,7 +10,8 @@
  "stageDark": "#0d0d0f",
  "clipStage": "#0d0c0f",
  "fill": true,
- "isNew": true,
+ "isNew": false,
+ "isDrop": false,
  "tagline": "Two cards on a shared canvas, worked on live by four people at once.",
  "blurb": "An Activity heatmap and a Content card on a soft peach field, with four collaborators at work on them. Two paint the heatmap, one drags a corner radius handle on the artwork and one sweeps a selection across the title, each cursor travelling on a spring the way a hand moves a mouse. Everything they do, you can do too: paint the heatmap, drag the artwork's corners round, recolour it, and select and rewrite its title.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Rewrite the title",
   "Stacks on a phone"
  ],
- "usage": "import PresenceCards from \"@/components/library/PresenceCards\";\n\n<PresenceCards theme={theme} />",
+ "usage": "import PresenceCards from \"@/components/pinui/PresenceCards\";\n\n<PresenceCards theme={theme} />",
  "props": [
   {
    "name": "theme",

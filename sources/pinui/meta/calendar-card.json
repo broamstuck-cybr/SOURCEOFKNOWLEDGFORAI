@@ -12,6 +12,7 @@
  "spill": true,
  "stageDark": "#0b0b0c",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A month card where the selected day glides from date to date.",
  "blurb": "A soft, double-walled month card that opens on today, by the visitor's own clock. The selected day is one red square that glides to whichever date you pick, the big number above rolls a digit at a time, the month name swaps through a blur and the bar fills to how far through the month you are. Tap the month to pick any month and year, or press the little calendar in the corner to tear a page off to the next month.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Month and year picker",
   "Tear-off month turn"
  ],
- "usage": "import CalendarCard from \"@/components/library/CalendarCard\";\n\n<CalendarCard theme=\"light\" onChange={(date) => console.log(date)} />",
+ "usage": "import CalendarCard from \"@/components/pinui/CalendarCard\";\n\n<CalendarCard theme=\"light\" onChange={(date) => console.log(date)} />",
  "props": [
   {
    "name": "defaultDate",

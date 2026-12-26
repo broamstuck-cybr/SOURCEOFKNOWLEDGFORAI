@@ -11,6 +11,7 @@
  "stageDark": "#0f0e0b",
  "spill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "Hail a cab in one tap, and ride the whole trip on one card.",
  "blurb": "One tap runs the ride: hailing, a driver found, the cab at the curb, the trip counting down, and a rating at the end. The corner glyph morphs point for point from a waving person to the cab to a check, gooey blobs burst off the panel at every milestone, and each beat has its own sound — the horn, the door, the engine.",
  "highlights": [
@@ -19,7 +20,7 @@
   "A cue for every beat",
   "Light and dark"
  ],
- "usage": "import Taxi from \"@/components/library/Taxi\";\n\n<Taxi width={300} theme=\"light\" onRate={(stars) => console.log(stars)} />",
+ "usage": "import Taxi from \"@/components/pinui/Taxi\";\n\n<Taxi width={300} theme=\"light\" onRate={(stars) => console.log(stars)} />",
  "props": [
   {
    "name": "width",

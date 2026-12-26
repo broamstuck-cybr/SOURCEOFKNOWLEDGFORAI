@@ -15,6 +15,7 @@
  "clipStage": "#0b0b0b",
  "spill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A one-time-code field made of eggs that crack on a wrong code.",
  "blurb": "Each egg is two clipped copies of one shape, split along a single jagged line that is also the crack's stroke, so an egg always breaks exactly where it cracked. A right code makes the row hop; a wrong one is refused with a shake, the crack draws itself down every shell, and the halves hinge open and tumble away before coming back together, empty.",
  "highlights": [
@@ -23,7 +24,7 @@
   "One-time-code autofill",
   "Your own verify"
  ],
- "usage": "import OtpInput from \"@/components/library/OtpInput\";\n\n<OtpInput length={6} verify={(code) => check(code)} theme=\"light\" />",
+ "usage": "import OtpInput from \"@/components/pinui/OtpInput\";\n\n<OtpInput length={6} verify={(code) => check(code)} theme=\"light\" />",
  "props": [
   {
    "name": "length",

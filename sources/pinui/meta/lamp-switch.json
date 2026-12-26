@@ -11,6 +11,7 @@
  "clipStage": "#e0ddd4",
  "stageDark": "#313539",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A hanging ceramic lamp that swings on a cord and toggles with a liquid switch.",
  "blurb": "A ceramic pendant lamp that drops in on its cord, lands into a stretch and a swing, and switches itself on. Pull the lamp down past the detent to click the light like a pull-chain, or drag the liquid switch with elastic rubber-banding. Turning it on flickers the bulb to life, casting a warm beam and ambient glow.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Liquid gooey switch",
   "Bulb warm-up flicker"
  ],
- "usage": "import LampSwitch from \"@/components/library/LampSwitch\";\n\n<LampSwitch theme=\"dark\" onToggle={(on) => console.log(on)} />",
+ "usage": "import LampSwitch from \"@/components/pinui/LampSwitch\";\n\n<LampSwitch theme=\"dark\" onToggle={(on) => console.log(on)} />",
  "props": [
   {
    "name": "autoOn",

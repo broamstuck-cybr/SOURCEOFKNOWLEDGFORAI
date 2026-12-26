@@ -12,6 +12,7 @@
  "wide": true,
  "spill": true,
  "isNew": true,
+ "isDrop": false,
  "tagline": "A slider you can drag, or sling: pull the ball back and let it fly to the value.",
  "blurb": "A range drawn as thin bars, solid up to the value and faint after it, with a red ball on the tip of the last solid bar. Drag the bars and the head leans with your speed while every bar you pass springs up and settles. Or grab the ball and pull it back like a slingshot: a dashed arc shows exactly where it will land and the reading turns red with the value it will land on, then let go and it flies along that arc and bounces into place.",
  "highlights": [
@@ -21,7 +22,7 @@
   "Fits any width"
  ],
  "dependencies": [],
- "usage": "import SlingSlider from \"@/components/library/SlingSlider\";\n\n<SlingSlider defaultValue={36} onChange={setValue} />",
+ "usage": "import SlingSlider from \"@/components/pinui/SlingSlider\";\n\n<SlingSlider defaultValue={36} onChange={setValue} />",
  "props": [
   {
    "name": "defaultValue",

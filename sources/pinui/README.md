@@ -15,7 +15,7 @@ each item.
 
 ## What is collected
 
-- 31 components and 11 Blocx page blocks (42 items).
+- 41 components and 11 Blocx page blocks (52 items), refreshed 2026-12-26.
 - Every registry JSON and every code file it contains.
 - The site's own title, category, tagline, blurb, props, usage and file list.
 - `clip_url` and `poster_url` pointing at the exact demo recording for that item.

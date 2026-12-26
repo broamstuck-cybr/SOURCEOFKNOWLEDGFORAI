@@ -8,6 +8,7 @@
  "zoom": 1.25,
  "stage": "#232323",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A counting balance, a liquid currency selector and a drawer that settles.",
  "blurb": "The balance is held once, in USD. The figure on screen, the preset amounts and the toast are all derived from it through the current rate, so a currency swap can never leave two numbers disagreeing about what the account holds. The selector's blobs are two pills blurred into one by an SVG filter: the head snaps to the row and the tail trails after it.",
  "highlights": [
@@ -16,7 +17,7 @@
   "Synthesised cues",
   "Pointer-tracked glow"
  ],
- "usage": "import BalanceCard from \"@/components/library/BalanceCard\";\n\n<BalanceCard balance={3400089.23} currency=\"USD\" />",
+ "usage": "import BalanceCard from \"@/components/pinui/BalanceCard\";\n\n<BalanceCard balance={3400089.23} currency=\"USD\" />",
  "props": [
   {
    "name": "balance",
