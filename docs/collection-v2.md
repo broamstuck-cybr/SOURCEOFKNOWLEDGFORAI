@@ -102,3 +102,10 @@ Also in this refresh:
   from its own data, so they were not regenerated; the same goes for the older `INDEX.md` of
   LucianLabs (400 entries), GetLayers (892) and MotionSites (321 prompt files). The root
   `INDEX.md` and `catalog.json` are rebuilt by `scripts/build_index.py`.
+
+Known limits on this date:
+
+- 121 free MotionSites items are listed without a prompt file, because prompt files were not fetched for them.
+- 2 MotionSites prompt files (`look-circle`, `sea-ring`) belong to items no longer listed upstream and are kept.
+- One newer free MotionSites item (`window-walk-in-tower`) appeared after collection and is not yet in the index.
+- The GetLayers manifest lists `prompt_path` for 890 rows that have no file.

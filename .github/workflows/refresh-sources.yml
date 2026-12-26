@@ -69,7 +69,7 @@ jobs:
 
       - name: Name the pull request branch
         id: date
-        run: echo "branch=refresh/$(date +%F)" >> "$GITHUB_OUTPUT"
+        run: echo "branch=refresh/$(date +%F)-${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
 
       - name: Collect
         run: |
@@ -185,7 +185,8 @@ jobs:
             echo "EOF"
           } >> "$GITHUB_ENV"
           git add --dry-run -- $keep > .work/logs/staged-preview.txt
-          if grep -Ei '\.(mp4|webm|mov|m4v|gif|webp|png|jpe?g|avif)$|_local_archive' .work/logs/staged-preview.txt; then
+          # WHY: git prints each name as add 'name', so the pattern must allow a closing quote after the extension.
+          if grep -Ei "\.(mp4|webm|mov|m4v|gif|webp|png|jpe?g|avif)'?\$|_local_archive" .work/logs/staged-preview.txt; then
             echo "A media file or a local archive file would be committed. Stopping here."
             exit 1
           fi

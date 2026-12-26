@@ -20,7 +20,7 @@ real pattern before writing UI code instead of inventing one.
 | [`sources/motionsites/`](sources/motionsites/) | 440 free | Index of 985 rows with the official URL, video kind and free flag. 321 existing prompt files kept. | links only | © MotionSites |
 | [`sources/getlayers/`](sources/getlayers/) | 1,374 | Every `/layer/` route, its own preview URL, tier and metadata. 1,268 previews verified. | links only | © GetLayers |
 
-Plus `sources/skills/`: four MIT agent skills from MotionSites and Lucian (39 files incl. licences).
+Plus `sources/skills/`: 8 entries (4 copied skills, 4 link-only entries); the copied ones come from MotionSites and Lucian (39 files incl. licences).
 
 ## Video correctness
 
@@ -35,7 +35,7 @@ The previous report called any `video_preview_url` a video. In the live MotionSi
 Every decision is in [`reports/video-review.csv`](reports/video-review.csv); the statistics workbook is
 [`reports/SOURCEOFKNOWLEDGFORAI-stats.xlsx`](reports/SOURCEOFKNOWLEDGFORAI-stats.xlsx).
 
-**1,604 preview videos verified** (336 MotionSites + 1,268 GetLayers) and **31 PinUI clips mapped**.
+**1,604 preview videos verified** (336 MotionSites + 1,268 GetLayers) and **41 PinUI clips mapped**.
 2 MotionSites Mux streams return 403; 69 GetLayers gradients are gated, 6 more expose only an app-relative preview and were not guessed. Both are marked, not bypassed.
 
 ## Local-only boundary

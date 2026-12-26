@@ -8,9 +8,9 @@ Auto-generated entry point for the archive. Last build: 2026-12-26.
 | `sources/lucianlabs/` | 480 | MIT UI elements with runnable demos in 27 collections |
 | `sources/motionsites/` | 440 free | Index + official links; 321 existing prompt files kept; media local-only |
 | `sources/pinui/` | 52 | MIT registry items + code (41 components, 11 Blocx); clips local-only |
-| `sources/threeui/` | 43 components | MIT Community source; 2,483 site routes indexed |
+| `sources/threeui/` | 43 components | MIT Community source; 2,483 site routes (961 item pages) indexed |
 | `sources/getlayers/` | 1,374 | Public layer index, 1,268 previews verified, 69 gradient previews gated |
-| `sources/skills/` | 4 skills | MIT agent skills (motionsites-web-builder, cinematic-scroll-websites, walk-in, lucian-uxui) |
+| `sources/skills/` | 8 entries (4 copied skills, 4 link-only entries) | MIT agent skills (motionsites-web-builder, cinematic-scroll-websites, walk-in, lucian-uxui) plus 4 link-only entries |
 
 **Public reference items: 7,478**
 (MotionSites-only prompt files already in the tree: 321.)
