@@ -1,13 +1,13 @@
 {
   "generated": "2026-12-26",
   "totals": {
-    "codefronts": 5047,
+    "codefronts": 5089,
     "lucianlabs": 480,
     "motionsites_free": 440,
     "motionsites_prompt_files": 321,
-    "pinui": 42,
+    "pinui": 52,
     "threeui_components": 43,
-    "threeui_routes": 2470,
+    "threeui_routes": 2483,
     "getlayers": 1374,
     "getlayers_videos_verified": 1268,
     "getlayers_videos_gated": 69

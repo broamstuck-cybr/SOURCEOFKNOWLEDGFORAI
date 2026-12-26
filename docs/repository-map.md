@@ -16,7 +16,7 @@
 ```
 sources/codefronts/
 ├── README.md
-├── manifest.json                 # 5,047 rows
+├── manifest.json                 # 5,089 rows
 ├── components/<category>/<slug>.md
 ├── motion/<category>/<slug>.md
 ├── navigation/<category>/<slug>.md

@@ -25,6 +25,8 @@ def main() -> int:
     threeui = load(SOURCES / "threeui" / "manifest.json")
     threeui_routes = load(SOURCES / "threeui" / "catalog.json")
     getlayers = load(SOURCES / "getlayers" / "index.json")
+    skills = load(SOURCES / "skills" / "manifest.json")
+    copied = [row for row in skills if row.get("path") and str(row["path"]).startswith("sources/skills/")]
 
     ms_free = sum(1 for row in motionsites if row.get("is_free"))
     gl_video = sum(1 for row in getlayers if row.get("video_status") == "ok")
@@ -33,12 +35,12 @@ def main() -> int:
 
     rows = [
         ("`sources/codefronts/`", f"{len(codefronts):,}", "MIT components/layouts/navigation/motion/snippets, one prompt per page"),
-        ("`sources/lucianlabs/`", f"{len(lucian):,}", f"MIT UI elements with runnable demos ({lucian_collections.get('interface', 0)} interface, {lucian_collections.get('animation', 0)} animation)"),
+        ("`sources/lucianlabs/`", f"{len(lucian):,}", f"MIT UI elements with runnable demos in {len(lucian_collections)} collections"),
         ("`sources/motionsites/`", f"{ms_free:,} free", "Index + official links; 321 existing prompt files kept; media local-only"),
-        ("`sources/pinui/`", f"{len(pinui):,}", "MIT registry items + code (31 components, 11 Blocx); clips local-only"),
+        ("`sources/pinui/`", f"{len(pinui):,}", "MIT registry items + code (41 components, 11 Blocx); clips local-only"),
         ("`sources/threeui/`", f"{len(threeui):,} components", f"MIT Community source; {len(threeui_routes):,} site routes indexed"),
-        ("`sources/getlayers/`", f"{len(getlayers):,}", f"Public layer index, {gl_video} previews verified, {gl_gated} gradient previews gated"),
-        ("`sources/skills/`", "2 skills", "MIT agent skills (MotionSites Web Builder, Lucian UX/UI)"),
+        ("`sources/getlayers/`", f"{len(getlayers):,}", f"Public layer index, {gl_video:,} previews verified, {gl_gated} gradient previews gated"),
+        ("`sources/skills/`", f"{len(copied)} skills", f"MIT agent skills ({', '.join(row['id'] for row in copied)})"),
     ]
 
     table = ["| Folder | Items | What it is |", "|---|---:|---|"]
@@ -48,7 +50,7 @@ def main() -> int:
 
 Auto-generated entry point for the archive. Last build: {time.strftime('%Y-%m-%d')}.
 
-{table}
+{"\n".join(table)}
 
 **Public reference items: {len(codefronts) + len(lucian) + len(pinui) + len(threeui) + len(getlayers) + ms_free:,}**
 (MotionSites-only prompt files already in the tree: {len(motionsites_prompts)}.)

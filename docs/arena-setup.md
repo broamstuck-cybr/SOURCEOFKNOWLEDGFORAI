@@ -9,14 +9,14 @@ This repo keeps those instructions in `AGENT.md`.
 
 1. In Arena, open **Settings → Integrations → GitHub** and connect your account.
 2. Choose **Manage repositories** and enable
-   `anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI`.
+   `broamstuck-cybr/SOURCEOFKNOWLEDGFORAI`.
 3. Toggle **GitHub** on for the workspace.
 4. Start a new Agent Mode thread and reference the repo explicitly.
 
 ## 2. First message to send
 
 ```
-Work in the repo anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI.
+Work in the repo broamstuck-cybr/SOURCEOFKNOWLEDGFORAI.
 Read AGENT.md, then docs/usage-recipes.md.
 
 Task: build <what you want> in <target folder>.
