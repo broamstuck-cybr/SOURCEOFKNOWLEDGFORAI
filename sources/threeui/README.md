@@ -27,3 +27,7 @@ an agent can read one component without cloning the whole 142 MB repository.
 threeui.com are **not** MIT. They are recorded as links in `catalog.json` and are
 not downloaded into the public tree. Live demos are the actual experience: open
 the `threeui.com` URL for a component, or serve an extracted HTML file locally.
+
+## Known limits on 2026-12-26
+
+`INDEX.md` is generated from `manifest-site.json` and lists all 961 item pages.

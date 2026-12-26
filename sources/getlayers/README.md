@@ -26,3 +26,8 @@ required for prompts and source. This repository therefore publishes metadata an
 links only. Gated prompts are marked `prompt_status: "gated (account/premium); not
 fetched"` — nothing is bypassed. Preview media is kept local for study and is not
 committed or served publicly.
+
+## Known limits on 2026-12-26
+
+`manifest.json` lists `prompt_path` only where the file exists (2 rows: `flow-wave`, `soda`). `INDEX.md`
+lists all 1,374 public routes from `index.json` with their preview status.

@@ -50,3 +50,7 @@ jq -r '.[] | select((.title + " " + .category + " " + (.tags | join(" "))) | tes
 
 Read the prompt file. The `[Element]` block and the code are the source of truth; do not rewrite the
 motion values. Keep the license comment when you port the code.
+
+## Known limits on 2026-12-26
+
+`INDEX.md` is generated from `manifest.json` and lists all 480 items.

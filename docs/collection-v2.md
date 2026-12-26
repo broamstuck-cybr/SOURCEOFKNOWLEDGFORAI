@@ -98,10 +98,11 @@ Also in this refresh:
   The MotionSites publishable key is read when the script runs, from `MOTIONSITES_PUBLISHABLE_KEY`
   or from the live site, through the new `scripts/motionsites_key.py`.
 - Local home paths in the docs and scripts were replaced by repository-relative links.
-- `scripts/build_source_indexes.py` still cannot rebuild the Pin UI and ThreeUI `INDEX.md` files
-  from its own data, so they were not regenerated; the same goes for the older `INDEX.md` of
-  LucianLabs (400 entries), GetLayers (892) and MotionSites (321 prompt files). The root
-  `INDEX.md` and `catalog.json` are rebuilt by `scripts/build_index.py`.
+- `scripts/build_source_indexes.py` now builds the LucianLabs (480), ThreeUI (961 item pages) and
+  GetLayers (1,374 routes) `INDEX.md` files from the data files that hold those sets. Run it for one
+  source with `python3 scripts/build_source_indexes.py <source>`. The Pin UI and MotionSites
+  `INDEX.md` files already matched their data. The root `INDEX.md` and `catalog.json` are rebuilt by
+  `scripts/build_index.py`.
 
 Known limits on this date:
 
