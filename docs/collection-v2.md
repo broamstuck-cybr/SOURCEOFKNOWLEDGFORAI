@@ -12,7 +12,7 @@ Date: 2026-11-24. Six sites, three GitHub passes per site, one canonical copy pe
 | Lucian was 400 items, not the current 480 | official catalogue says `count=480` | rebuilt from `api/v1/en/e/*.txt` |
 | CodeFronts coverage was unproven | sitemap 5,047 vs manifest 5,047 | confirmed 1:1, zero missing, zero extra |
 
-## 2. Final inventory
+## 2. Inventory before this refresh (2026-11-24)
 
 | Source | Public tree | Items | Video | Local-only |
 |---|---|---:|---|---|
@@ -109,4 +109,4 @@ Known limits on this date:
 - 121 free MotionSites items are listed without a prompt file, because prompt files were not fetched for them.
 - 2 MotionSites prompt files (`look-circle`, `sea-ring`) belong to items no longer listed upstream and are kept.
 - One newer free MotionSites item (`window-walk-in-tower`) appeared after collection and is not yet in the index.
-- The GetLayers manifest lists `prompt_path` for 890 rows that have no file.
+- The GetLayers manifest has a prompt file for only 2 rows (`flow-wave`, `soda`); the other 890 rows have no prompt file.
