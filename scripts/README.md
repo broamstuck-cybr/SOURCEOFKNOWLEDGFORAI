@@ -29,6 +29,16 @@ python3 scripts/build_index.py
 python3 scripts/verify.py
 ```
 
+## Refresh on GitHub
+
+The refresh can run on GitHub instead of a laptop. Open the **Actions** tab, pick **Refresh sources**,
+click **Run workflow**, choose one source (or **all**) and start it. The workflow only runs when started
+this way: nothing starts it on a push, a pull request or a schedule. Each collector gets a time budget
+and the whole run stops after about 25 minutes. When it ends, a pull request appears on the branch
+`refresh/<date>` (for example `refresh/2026-12-26`), listing what finished, what was stopped early and
+what failed. The run logs are kept as an artifact of the run. Check the pull request before merging.
+The workflow file is `.github/workflows/refresh-sources.yml`.
+
 ## Notes
 
 - `crawl_codefronts.py` appends to `_manifest.jsonl` as a checkpoint. Do not delete it mid-run; it is the

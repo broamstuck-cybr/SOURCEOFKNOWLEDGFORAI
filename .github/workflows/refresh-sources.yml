@@ -1,0 +1,231 @@
+name: Refresh sources
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Which source to refresh
+        type: choice
+        required: true
+        default: all
+        options:
+          - all
+          - codefronts
+          - lucianlabs
+          - pinui
+          - threeui
+          - motionsites
+          - getlayers
+          - skills
+
+# WHY: the pull request step pushes a new branch, which GitHub only allows with contents: write.
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh-sources
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      SELECTED: ${{ inputs.source }}
+      ADD_PATHS: |
+        sources
+        reports
+        INDEX.md
+        catalog.json
+        llms.txt
+        verify-report.json
+        LICENSES
+        :!sources/getlayers/assets
+        :!sources/getlayers/media
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # WHY: no script reads git history (verify.py hashes file contents), so a depth-1 checkout is enough.
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !sources/getlayers/media/
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          python3 -m pip install --disable-pip-version-check httpx
+          if ! command -v ffprobe > /dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Name the pull request branch
+        id: date
+        run: echo "branch=refresh/$(date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Collect
+        run: |
+          set -euo pipefail
+          mkdir -p .work/logs .work/repos
+          : > .work/logs/status.txt
+          deadline=$(( SECONDS + 17 * 60 ))
+          echo "## Collectors" >> "$GITHUB_STEP_SUMMARY"
+
+          wanted() { [ "$SELECTED" = all ] || [ "$SELECTED" = "$1" ]; }
+          record() {
+            printf '%s\t%s\n' "$1" "$2" >> .work/logs/status.txt
+            echo "- $1: $2" >> "$GITHUB_STEP_SUMMARY"
+          }
+          clone() { timeout 180 git clone --depth 1 --quiet "$2" ".work/repos/$1"; }
+
+          collect() {
+            local name=$1 cap=$2
+            shift 2
+            local left=$(( deadline - SECONDS ))
+            if [ "$left" -gt "$cap" ]; then left=$cap; fi
+            if [ "$left" -lt 30 ]; then
+              record "$name" "not done (time ran out)"
+              return
+            fi
+            local code=0
+            timeout --kill-after=30 "$left" "$@" > ".work/logs/$name.log" 2>&1 || code=$?
+            case $code in
+              0) record "$name" "done" ;;
+              124 | 137) record "$name" "stopped early after ${left}s (partial)" ;;
+              *) record "$name" "failed (exit code $code)" ;;
+            esac
+          }
+
+          if wanted lucianlabs; then
+            if clone lucian-uxui-prompt https://github.com/Seokwoooo/lucian-uxui-prompt; then
+              collect lucianlabs 600 python3 scripts/collect_lucian_official.py
+            else
+              record lucianlabs "not done (could not download the upstream repository)"
+            fi
+          fi
+
+          if wanted pinui; then
+            if clone Pin-UI https://github.com/shadcn-labs/Pin-UI; then
+              collect pinui 600 python3 scripts/collect_pinui.py
+            else
+              record pinui "not done (could not download the upstream repository)"
+            fi
+          fi
+
+          if wanted threeui; then
+            if clone threeui https://github.com/MengTo/threeui; then
+              collect threeui 600 python3 scripts/collect_threeui.py
+            else
+              record threeui "not done (could not download the upstream repository)"
+            fi
+          fi
+
+          if wanted skills; then
+            if clone claude-skill https://github.com/Motionsites-AI/claude-skill \
+              && clone lucian-uxui https://github.com/Seokwoooo/lucian-uxui; then
+              collect skills 600 python3 scripts/collect_skills.py
+            else
+              record skills "not done (could not download the upstream repository)"
+            fi
+          fi
+
+          if wanted motionsites; then
+            collect motionsites 600 python3 scripts/collect_motionsites_v2.py
+          fi
+
+          if wanted getlayers; then
+            collect getlayers 600 bash -ec 'python3 scripts/fetch_getlayers.py; python3 scripts/collect_getlayers.py'
+          fi
+
+          if wanted codefronts; then
+            collect codefronts 3600 python3 scripts/crawl_codefronts.py --concurrency 12
+          fi
+
+          cat .work/logs/status.txt
+
+      - name: Rebuild indexes
+        run: |
+          python3 scripts/build_index.py 2>&1 | tee .work/logs/indexes.log
+          python3 scripts/build_source_indexes.py 2>&1 | tee -a .work/logs/indexes.log
+
+      - name: Verify
+        id: verify
+        continue-on-error: true
+        run: python3 scripts/verify.py 2>&1 | tee .work/logs/verify.log
+
+      - name: Check what will be committed and write the pull request text
+        env:
+          VERIFY_OUTCOME: ${{ steps.verify.outcome }}
+        run: |
+          set -euo pipefail
+          # WHY: git add stops on a path that does not exist, so keep only the ones present.
+          keep=""
+          kept=0
+          while IFS= read -r path; do
+            case $path in
+              ":!"*) keep+="$path"$'\n' ;;
+              *) if [ -e "$path" ]; then keep+="$path"$'\n'; kept=1; fi ;;
+            esac
+          done <<< "$ADD_PATHS"
+          if [ "$kept" -eq 0 ]; then
+            echo "No folder or file to commit is left. Stopping here."
+            exit 1
+          fi
+          {
+            echo "ADD_PATHS<<EOF"
+            printf '%s' "$keep"
+            echo "EOF"
+          } >> "$GITHUB_ENV"
+          git add --dry-run -- $keep > .work/logs/staged-preview.txt
+          if grep -Ei '\.(mp4|webm|mov|m4v|gif|webp|png|jpe?g|avif)$|_local_archive' .work/logs/staged-preview.txt; then
+            echo "A media file or a local archive file would be committed. Stopping here."
+            exit 1
+          fi
+          {
+            echo "Automatic refresh started from the Actions tab."
+            echo
+            echo "Source chosen: \`$SELECTED\`"
+            echo
+            echo "| Source | Result |"
+            echo "|---|---|"
+            while IFS=$'\t' read -r name result; do
+              echo "| $name | $result |"
+            done < .work/logs/status.txt
+            echo
+            if ! grep -q $'^codefronts\tdone$' .work/logs/status.txt; then
+              echo "CodeFronts is not fully refreshed, so its item files may be newer than its \`manifest.json\`."
+              echo
+            fi
+            if [ "$VERIFY_OUTCOME" = success ]; then
+              echo "The check script \`scripts/verify.py\` passed."
+            else
+              echo "The check script \`scripts/verify.py\` reported problems. See the \`verify.log\` file in the run artifact before merging."
+            fi
+          } > .work/logs/pr-body.md
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: refresh-logs-${{ github.run_number }}
+          path: .work/logs/
+          retention-days: 14
+
+      - name: Create or update the pull request
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          branch: ${{ steps.date.outputs.branch }}
+          base: main
+          add-paths: ${{ env.ADD_PATHS }}
+          commit-message: Refresh sources (${{ inputs.source }}) ${{ steps.date.outputs.branch }}
+          title: Refresh sources (${{ inputs.source }}) ${{ steps.date.outputs.branch }}
+          body-path: .work/logs/pr-body.md
+          delete-branch: true
