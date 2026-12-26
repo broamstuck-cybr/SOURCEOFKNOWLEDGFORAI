@@ -20,7 +20,7 @@ PRIORITY = [
     ("threeui", 2, "3D / WebGL / motion direction with runtime and live demo. Metadata only."),
     ("motionsites", 3, "Whole-section briefs and art direction. Free prompts only."),
     ("lucianlabs", 4, "Highest craft per element: MIT, working code, runnable demo."),
-    ("codefronts", 5, "Breadth: 5,047 CSS/Tailwind components, layouts, motion, design styles."),
+    ("codefronts", 5, "Breadth: 5,089 CSS/Tailwind components, layouts, motion, design styles."),
     ("getlayers", 6, "Five libraries — templates, 3D scenes, sections, backgrounds, gradients — with stack, tone and measured performance. Free prompts + metadata."),
 ]
 

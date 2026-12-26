@@ -1,4 +1,4 @@
-# CodeFronts — UI Components (1515 items)
+# CodeFronts — UI Components (1557 items)
 
 > Part of [`../INDEX.md`](../INDEX.md). Full metadata: [`../manifest.json`](../manifest.json).
 
@@ -1124,6 +1124,31 @@
 - [Single Star Numerical Rating](../components/css-star-ratings/single-star-numerical-rating.md)
 - [Vertical Sidebar Rating Filter](../components/css-star-ratings/vertical-sidebar-rating-filter.md)
 
+## Tailwind CSS Gradient Buttons (22)
+
+- [3D Tailwind CSS Button with Parallax Depth Layers](../components/tailwind-css-gradient-buttons/3d-tailwind-css-button-with-parallax-depth-layers.md)
+- [Glassmorphism Button in Tailwind CSS with Backdrop Blur](../components/tailwind-css-gradient-buttons/glassmorphism-button-in-tailwind-css-with-backdrop-blur.md)
+- [Magnetic Button in Tailwind CSS with Cursor-Following Gradient](../components/tailwind-css-gradient-buttons/magnetic-button-in-tailwind-css-with-cursor-following-gradient.md)
+- [Smooth Tailwind CSS Gradient Hover Transition for Buttons](../components/tailwind-css-gradient-buttons/smooth-tailwind-css-gradient-hover-transition-for-buttons.md)
+- [Tailwind CSS AI Generate Button with Animated Gradient Border](../components/tailwind-css-gradient-buttons/tailwind-css-ai-generate-button-with-animated-gradient-border.md)
+- [Tailwind CSS Animated Gradient Button with Staggered Shutter Hover](../components/tailwind-css-gradient-buttons/tailwind-css-animated-gradient-button-with-staggered-shutter-hover.md)
+- [Tailwind CSS Checkout Button with Loading and Success States](../components/tailwind-css-gradient-buttons/tailwind-css-checkout-button-with-loading-and-success-states.md)
+- [Tailwind CSS Gooey Button with SVG Liquid Blob Hover Effect](../components/tailwind-css-gradient-buttons/tailwind-css-gooey-button-with-svg-liquid-blob-hover-effect.md)
+- [Tailwind CSS Gradient Border Button with Animated Conic Ring](../components/tailwind-css-gradient-buttons/tailwind-css-gradient-border-button-with-animated-conic-ring.md)
+- [Tailwind CSS Gradient Button Color Combinations (from / to Recipes)](../components/tailwind-css-gradient-buttons/tailwind-css-gradient-button-color-combinations-from-to-recipes.md)
+- [Tailwind CSS Gradient Button with Glow Shadow on Hover](../components/tailwind-css-gradient-buttons/tailwind-css-gradient-button-with-glow-shadow-on-hover.md)
+- [Tailwind CSS Gradient Button with Particle Burst Click Effect](../components/tailwind-css-gradient-buttons/tailwind-css-gradient-button-with-particle-burst-click-effect.md)
+- [Tailwind CSS Gradient Pill Buttons for Multi-Select Tags](../components/tailwind-css-gradient-buttons/tailwind-css-gradient-pill-buttons-for-multi-select-tags.md)
+- [Tailwind CSS Gradient Text Button with Animated bg-clip-text](../components/tailwind-css-gradient-buttons/tailwind-css-gradient-text-button-with-animated-bg-clip-text.md)
+- [Tailwind CSS Hold to Confirm Button with Conic Gradient Progress Ring](../components/tailwind-css-gradient-buttons/tailwind-css-hold-to-confirm-button-with-conic-gradient-progress-ring.md)
+- [Tailwind CSS Neon Glow Button with Gradient Border](../components/tailwind-css-gradient-buttons/tailwind-css-neon-glow-button-with-gradient-border.md)
+- [Tailwind CSS Outline Button with Gradient Fill on Hover](../components/tailwind-css-gradient-buttons/tailwind-css-outline-button-with-gradient-fill-on-hover.md)
+- [Tailwind CSS Pulse Animation Button with Breathing Gradient](../components/tailwind-css-gradient-buttons/tailwind-css-pulse-animation-button-with-breathing-gradient.md)
+- [Tailwind CSS Search Bar with Gradient Search Button](../components/tailwind-css-gradient-buttons/tailwind-css-search-bar-with-gradient-search-button.md)
+- [Tailwind CSS Shiny Button with Animated Shine Effect](../components/tailwind-css-gradient-buttons/tailwind-css-shiny-button-with-animated-shine-effect.md)
+- [Tailwind CSS Sliding Gradient Button with Hover Shine Sweep](../components/tailwind-css-gradient-buttons/tailwind-css-sliding-gradient-button-with-hover-shine-sweep.md)
+- [Tailwind CSS Spotlight Button with Mouse-Following Gradient Glow](../components/tailwind-css-gradient-buttons/tailwind-css-spotlight-button-with-mouse-following-gradient-glow.md)
+
 ## CSS File Upload Buttons (21)
 
 - [Accessible Custom File Input](../components/css-file-upload-button/accessible-custom-file-input.md)
@@ -1426,6 +1451,29 @@
 - [Tailwind Status Filter Badge Dropdown Select](../components/tailwind-css-custom-selects/tailwind-status-filter-badge-dropdown-select.md)
 - [Tailwind User Avatar Profile Dropdown Menu](../components/tailwind-css-custom-selects/tailwind-user-avatar-profile-dropdown-menu.md)
 - [Tailwind Utility First Select Dropdown](../components/tailwind-css-custom-selects/tailwind-utility-first-select-dropdown.md)
+
+## Tailwind CSS Profile Cards (20)
+
+- [Cyberpunk Profile Card in Tailwind CSS with Neon Glitch Text](../components/tailwind-css-profile-cards/cyberpunk-profile-card-in-tailwind-css-with-neon-glitch-text.md)
+- [Discord-Style Profile Card in Tailwind CSS with Online Status](../components/tailwind-css-profile-cards/discord-style-profile-card-in-tailwind-css-with-online-status.md)
+- [Expandable Tailwind Profile Card with Show More Bio Toggle](../components/tailwind-css-profile-cards/expandable-tailwind-profile-card-with-show-more-bio-toggle.md)
+- [LinkedIn Style Profile Card in Tailwind CSS with Connect Button](../components/tailwind-css-profile-cards/linkedin-style-profile-card-in-tailwind-css-with-connect-button.md)
+- [Material Design 3 Profile Card in Tailwind with Ripple Effect](../components/tailwind-css-profile-cards/material-design-3-profile-card-in-tailwind-with-ripple-effect.md)
+- [Neumorphic Profile Card in Tailwind CSS with Soft UI Shadows](../components/tailwind-css-profile-cards/neumorphic-profile-card-in-tailwind-css-with-soft-ui-shadows.md)
+- [Tailwind CSS 3D Flip Profile Card on Hover with Bio Back Face](../components/tailwind-css-profile-cards/tailwind-css-3d-flip-profile-card-on-hover-with-bio-back-face.md)
+- [Tailwind CSS 3D Tilt Card on Hover with Cursor-Following Glare](../components/tailwind-css-profile-cards/tailwind-css-3d-tilt-card-on-hover-with-cursor-following-glare.md)
+- [Tailwind CSS Animated Gradient Border Profile Card](../components/tailwind-css-profile-cards/tailwind-css-animated-gradient-border-profile-card.md)
+- [Tailwind CSS Bento Grid Profile Card with Stats and Skills](../components/tailwind-css-profile-cards/tailwind-css-bento-grid-profile-card-with-stats-and-skills.md)
+- [Tailwind CSS Freelancer Profile Card with Hire Me Button](../components/tailwind-css-profile-cards/tailwind-css-freelancer-profile-card-with-hire-me-button.md)
+- [Tailwind CSS Glassmorphism Profile Card with Frosted Glass Blur](../components/tailwind-css-profile-cards/tailwind-css-glassmorphism-profile-card-with-frosted-glass-blur.md)
+- [Tailwind CSS Link in Bio Profile Card (Linktree Style)](../components/tailwind-css-profile-cards/tailwind-css-link-in-bio-profile-card-linktree-style.md)
+- [Tailwind CSS Skeleton Loader Profile Card with Shimmer Effect](../components/tailwind-css-profile-cards/tailwind-css-skeleton-loader-profile-card-with-shimmer-effect.md)
+- [Tailwind CSS Tabbed Profile Card with About, Skills and Contact](../components/tailwind-css-profile-cards/tailwind-css-tabbed-profile-card-with-about-skills-and-contact.md)
+- [Tailwind CSS Team Member Card with Dark Mode Toggle Switch](../components/tailwind-css-profile-cards/tailwind-css-team-member-card-with-dark-mode-toggle-switch.md)
+- [Tailwind CSS Team Section Grid with Hover Spotlight Effect](../components/tailwind-css-profile-cards/tailwind-css-team-section-grid-with-hover-spotlight-effect.md)
+- [Tailwind CSS Testimonial Card with Star Rating and Avatar](../components/tailwind-css-profile-cards/tailwind-css-testimonial-card-with-star-rating-and-avatar.md)
+- [Tailwind CSS User Profile Dropdown Menu for Navbar](../components/tailwind-css-profile-cards/tailwind-css-user-profile-dropdown-menu-for-navbar.md)
+- [Tailwind Profile Card with Social Icons Slide-Up Hover Overlay](../components/tailwind-css-profile-cards/tailwind-profile-card-with-social-icons-slide-up-hover-overlay.md)
 
 ## Tailwind SVG Stroke Buttons (20)
 

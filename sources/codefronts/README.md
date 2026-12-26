@@ -4,7 +4,7 @@ Public CSS/Tailwind component catalogue from <https://codefronts.com/>, converte
 ready-to-paste prompt per component. Each file contains the original AI prompt (which already embeds the
 working HTML/CSS/JS) plus source metadata.
 
-- Items: **5,047**
+- Items: **5,089**
 - Format: one Markdown file per component, folder = section/category
 - License: MIT, as stated inside every CodeFronts prompt
 - Manifest: [`manifest.json`](manifest.json)
@@ -13,7 +13,7 @@ working HTML/CSS/JS) plus source metadata.
 
 | Folder | Items | What it is |
 |---|---:|---|
-| `components/` | 1,515 | UI components (buttons, cards, forms, inputs, progress) |
+| `components/` | 1,557 | UI components (buttons, cards, forms, inputs, progress) |
 | `motion/` | 953 | Motion and hover effects |
 | `navigation/` | 770 | Navigation patterns |
 | `layouts/` | 710 | Page and section layouts |
