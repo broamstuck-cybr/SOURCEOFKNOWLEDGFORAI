@@ -22,13 +22,13 @@ from urllib.parse import urlparse
 
 import httpx
 
+from motionsites_key import api_headers, load_key
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sources" / "motionsites"
 LOCAL = ROOT / "_local_archive" / "motionsites"
 REPORTS = ROOT / "reports"
 SB = "https://mjofeydconwqhnyyylsd.supabase.co"
-KEY = "sb_publishable_m58T-CGj4u5RoaWo2-1ILw_meZ7yjDk"
-HEADERS = {"apikey": KEY, "Authorization": f"Bearer {KEY}"}
 UA = "SOURCEOFKNOWLEDGFORAI/2.0 (free-item study archive)"
 
 VIDEO_EXT = {".mp4", ".webm", ".mov", ".m4v"}
@@ -77,7 +77,7 @@ async def fetch_catalog(client: httpx.AsyncClient) -> list[dict]:
             response = await client.get(
                 f"{SB}/rest/v1/prompts_public",
                 params={"select": "*", "order": "sort_order.asc", "limit": "2000"},
-                headers=HEADERS,
+                headers=api_headers(await load_key(client)),
             )
             response.raise_for_status()
             return response.json()
@@ -93,7 +93,7 @@ async def fetch_prompt(client: httpx.AsyncClient, prompt_id: str) -> str | None:
     response = await client.post(
         f"{SB}/functions/v1/get-prompt",
         json={"prompt_id": prompt_id},
-        headers={**HEADERS, "Content-Type": "application/json"},
+        headers={**api_headers(await load_key(client)), "Content-Type": "application/json"},
     )
     if response.status_code == 200:
         return (response.json() or {}).get("prompt_text")

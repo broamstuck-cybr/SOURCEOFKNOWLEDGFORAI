@@ -12,6 +12,7 @@
  "stageDark": "#0e0e0f",
  "spill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A rollout card whose photograph is the progress bar.",
  "blurb": "The rollout percentage is how far the picture has resolved: drag the slider and the photograph builds itself up — or falls back apart — under your finger. Pick the look of the resolve from the bar under the card: a pixel quadtree, fog, a pencil sketch, a halftone print, a grain dissolve or bleeding ink. The presets share one liquid indicator that stretches into a drop between them.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Liquid preset pill",
   "1:1 drag, full keyboard"
  ],
- "usage": "import ProgressImage from \"@/components/library/ProgressImage\";\n\n<ProgressImage theme=\"light\" src=\"/your-photo.jpg\" onChange={(value) => console.log(value)} />",
+ "usage": "import ProgressImage from \"@/components/pinui/ProgressImage\";\n\n<ProgressImage theme=\"light\" src=\"/your-photo.jpg\" onChange={(value) => console.log(value)} />",
  "props": [
   {
    "name": "theme",

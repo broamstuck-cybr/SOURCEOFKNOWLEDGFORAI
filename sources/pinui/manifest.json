@@ -399,7 +399,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2308
+  "prompt_chars": 2323
  },
  {
   "id": "balance-card",
@@ -427,7 +427,59 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2661
+  "prompt_chars": 2676
+ },
+ {
+  "id": "boarding-pass",
+  "kind": "component",
+  "name": "Boarding Pass",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/boarding-pass",
+  "registry_url": "https://www.pinui.xyz/r/boarding-pass.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/boarding-pass.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/boarding-pass.jpg",
+  "local_clip": "_local_archive/pinui/clips/boarding-pass.mp4",
+  "local_poster": "_local_archive/pinui/posters/boarding-pass.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/boarding-pass/components/pinui/BoardingPass.tsx",
+    "bytes": 10547,
+    "sha256": "e9bc2532f8a51f5ed6ff947a68c77b332fbde8c20a7826f7f24262be2fa839da",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/boarding-pass/components/pinui/boarding-pass-tear.tsx",
+    "bytes": 25256,
+    "sha256": "028d57f034ec03e23f220a20130e833753893aa5ef8683150f169d4b1f16c94b",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/boarding-pass/components/pinui/boarding-pass-layout.ts",
+    "bytes": 12652,
+    "sha256": "b2d903646f072186f5ee1fe4cd76cc04fcf0b4a958bf4a87d8a3d9961ce141c7",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/boarding-pass/components/pinui/boarding-pass-flight.ts",
+    "bytes": 34051,
+    "sha256": "788fcbc8c0059222cccc95429ba7989d0e3f436b6a1a9a1c6c65be720b8b918b",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/boarding-pass/components/pinui/boarding-pass-sound.ts",
+    "bytes": 15913,
+    "sha256": "6f25a56a4c8a11927a3f0f92dcfe5adeff64a3605985e0f58fb6e8206998dde1",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/boarding-pass/components/pinui/boarding-pass.css",
+    "bytes": 8683,
+    "sha256": "6d832f16902354ec7898287255db3d74c571b66d71af8c1a3790086270ec0df9",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3622
  },
  {
   "id": "calendar-card",
@@ -455,7 +507,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3428
+  "prompt_chars": 3443
  },
  {
   "id": "file-box",
@@ -483,7 +535,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2889
+  "prompt_chars": 2904
  },
  {
   "id": "magnify",
@@ -511,7 +563,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3505
+  "prompt_chars": 3520
  },
  {
   "id": "presence-cards",
@@ -539,7 +591,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3280
+  "prompt_chars": 3296
  },
  {
   "id": "reader-card",
@@ -573,7 +625,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3590
+  "prompt_chars": 3606
  },
  {
   "id": "swap-card",
@@ -601,7 +653,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2324
+  "prompt_chars": 2339
  },
  {
   "id": "task-card",
@@ -629,7 +681,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3355
+  "prompt_chars": 3370
  },
  {
   "id": "taxi",
@@ -657,7 +709,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2633
+  "prompt_chars": 2648
  },
  {
   "id": "thermal-dial",
@@ -685,7 +737,101 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2650
+  "prompt_chars": 2665
+ },
+ {
+  "id": "unfold",
+  "kind": "component",
+  "name": "Unfold",
+  "category": "cards",
+  "url": "https://www.pinui.xyz/components/unfold",
+  "registry_url": "https://www.pinui.xyz/r/unfold.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/unfold.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/unfold.jpg",
+  "local_clip": "_local_archive/pinui/clips/unfold.mp4",
+  "local_poster": "_local_archive/pinui/posters/unfold.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/Unfold.tsx",
+    "bytes": 14037,
+    "sha256": "80c52c439cdbf70d3f224abe60e69681dfc70dd4e1ccb02b10e5bf632265ebe6",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-book.tsx",
+    "bytes": 21202,
+    "sha256": "0e17d0b781127d92baad7fbcd2b87e4f3f277ab9e21482937991c904f2e8db61",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-fold.ts",
+    "bytes": 4722,
+    "sha256": "ef7702b7e153955e82890b99496bbcd41a45953dcf338aab5d369b15bd842522",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-worlds.ts",
+    "bytes": 34479,
+    "sha256": "95803cb7406766df2cd5ffb7e014a4b8f4622580338c9bf39726d89c731c7998",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-blocks.ts",
+    "bytes": 27642,
+    "sha256": "5d55b6ffb390bdf067de48798bd18722616f286935947e20cf4f8bb048001331",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-pixel.ts",
+    "bytes": 7868,
+    "sha256": "e380754381ef6ca513a35a557af85b4c63d8d06163f67d92ecf5d9143839009b",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-voxel.ts",
+    "bytes": 14993,
+    "sha256": "1014749ce460e4278fcc4f4b90cc10ec31d059729a55687cb7d04ca09a05c04a",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-sketch.ts",
+    "bytes": 17059,
+    "sha256": "6abaffae4df1e89cb76d8b00b314f2284f391ac1c1c17a2bf50280f50ef0214b",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-paper.ts",
+    "bytes": 3380,
+    "sha256": "267a213c1ed726cc7ad6b99a755088913cd0f250d34a1b869598d5dfacebe32e",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-textures.ts",
+    "bytes": 2737,
+    "sha256": "2b406ce690d6a10f7ac075326ce4b396599a0fcf5cad9175828b15f084d4d8c1",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-dragon.ts",
+    "bytes": 4319,
+    "sha256": "d48deb9be8fbae2b4ae032150494287bbf9f3124e86a1edecf787eeef00a0257",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold-model.ts",
+    "bytes": 849,
+    "sha256": "16797db00cec665c3b3362be7079f88c42fb15e570b4d40d7e3c6a158a5b8b28",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/unfold/components/pinui/unfold.css",
+    "bytes": 10299,
+    "sha256": "f28185b87e1a43156481cdd3e87e4b7f795fc80a2ab468f51aeb01b237d4d15f",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3349
  },
  {
   "id": "weather",
@@ -713,7 +859,277 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2752
+  "prompt_chars": 2767
+ },
+ {
+  "id": "ai-range-control",
+  "kind": "component",
+  "name": "AI Range Control",
+  "category": "christmas",
+  "url": "https://www.pinui.xyz/components/ai-range-control",
+  "registry_url": "https://www.pinui.xyz/r/ai-range-control.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/ai-range-control.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/ai-range-control.jpg",
+  "local_clip": "_local_archive/pinui/clips/ai-range-control.mp4",
+  "local_poster": "_local_archive/pinui/posters/ai-range-control.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/AIRangeControl.tsx",
+    "bytes": 6105,
+    "sha256": "84cf9a2297a478a15c4fe251f6601409f8cd2bbc2d51b972339929374453e531",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/ai-range-control-track.tsx",
+    "bytes": 8924,
+    "sha256": "9a2e1f1b3b22cda09389ef6f312b166b07351e99765285f555f768472987b9c2",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/ai-range-control-max.tsx",
+    "bytes": 2800,
+    "sha256": "7d49bf11b4833bf400d964a2b202e4ebe66a395a65a4faafd3409514ea170a7c",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/ai-range-control-menu.tsx",
+    "bytes": 6191,
+    "sha256": "c252ff9b21d3f24ae18b9cdfe6072b23fec4cb562c534a27a3d7132a59d6608a",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/ai-range-control-logos.tsx",
+    "bytes": 6488,
+    "sha256": "7bbc507a5c17a757e8fab3a3fb9c4f38361581db13e0e2d695af9cb11a1d136f",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/ai-range-control-models.ts",
+    "bytes": 3431,
+    "sha256": "53c56a690d6b5b364fedc2328cbf83a6246a85ac55fa1badd54d13e04a7bca6c",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/ai-range-control/components/pinui/ai-range-control.css",
+    "bytes": 10366,
+    "sha256": "2a899684497a9552327f83a55a23f8fbd76762ab8567fd49d08fc7daf926f19e",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2463
+ },
+ {
+  "id": "code-stream",
+  "kind": "component",
+  "name": "Code Stream",
+  "category": "christmas",
+  "url": "https://www.pinui.xyz/components/code-stream",
+  "registry_url": "https://www.pinui.xyz/r/code-stream.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/code-stream.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/code-stream.jpg",
+  "local_clip": "_local_archive/pinui/clips/code-stream.mp4",
+  "local_poster": "_local_archive/pinui/posters/code-stream.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/code-stream/components/pinui/CodeStream.tsx",
+    "bytes": 4656,
+    "sha256": "259dd83500bdd659e2bf1296f708c8ad3dba370c774c1addb83d7991d59ea9bb",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/code-stream/components/pinui/code-stream-card.tsx",
+    "bytes": 8877,
+    "sha256": "7248ffc1feafbb1bcd169e177491cb98c32c6121ed402a32df0a0407f33c324a",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/code-stream/components/pinui/code-stream-snippets.ts",
+    "bytes": 6152,
+    "sha256": "b798c79807bdd92550efabf3061ae235974eda4e7396488b450693ea7e9fa935",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/code-stream/components/pinui/code-stream.css",
+    "bytes": 9805,
+    "sha256": "7a334287b3f2d89dd4f5fb5b652fbb6b4cfed2d0e75739b031607f824af18d2c",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2313
+ },
+ {
+  "id": "edit-prompt",
+  "kind": "component",
+  "name": "Edit Prompt",
+  "category": "christmas",
+  "url": "https://www.pinui.xyz/components/edit-prompt",
+  "registry_url": "https://www.pinui.xyz/r/edit-prompt.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/edit-prompt.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/edit-prompt.jpg",
+  "local_clip": "_local_archive/pinui/clips/edit-prompt.mp4",
+  "local_poster": "_local_archive/pinui/posters/edit-prompt.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/edit-prompt/components/pinui/EditPrompt.tsx",
+    "bytes": 12096,
+    "sha256": "072bb9b78d25272dfc5edf8db808f5c9bdf2f2c3b879f8bcc2d069c9a563775d",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/edit-prompt/components/pinui/edit-prompt-thread.ts",
+    "bytes": 3428,
+    "sha256": "ba2155d58e492c301275cd544a8d3986e4051a092e2b45522a6918f2d48d8f13",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/edit-prompt/components/pinui/edit-prompt-textarea.tsx",
+    "bytes": 1367,
+    "sha256": "a7b15c5951abf8f7b6d77368788da94588e3254f125ea18f7f1bc306fa4ce723",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/edit-prompt/components/pinui/edit-prompt-tooltip.tsx",
+    "bytes": 1803,
+    "sha256": "49595f603ec647100775c39275663344ecd544b247e18fc37fdb81de23fd5306",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/edit-prompt/components/pinui/edit-prompt-icons.tsx",
+    "bytes": 1410,
+    "sha256": "4a3af21fcceed8d3569013b76364208f4d56c32ad8cb4b6c5182e945ced340ac",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/edit-prompt/components/pinui/edit-prompt.css",
+    "bytes": 9666,
+    "sha256": "81129d8ae686ba7ff9d9bdc2c13b8394ba962aac3e37755c973accc42ea48135",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2422
+ },
+ {
+  "id": "image-loader",
+  "kind": "component",
+  "name": "Image Loader",
+  "category": "christmas",
+  "url": "https://www.pinui.xyz/components/image-loader",
+  "registry_url": "https://www.pinui.xyz/r/image-loader.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/image-loader.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/image-loader.jpg",
+  "local_clip": "_local_archive/pinui/clips/image-loader.mp4",
+  "local_poster": "_local_archive/pinui/posters/image-loader.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/image-loader/components/pinui/ImageLoader.tsx",
+    "bytes": 3402,
+    "sha256": "055bd6e16b853a76c4ece534740bf1e9dc99dcdc97f2854e969bc4f9935be661",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/image-loader/components/pinui/image-loader-canvas.tsx",
+    "bytes": 23214,
+    "sha256": "a70c9a03cab2be0a771501fc10ce98506c353ae7392716e5eab44d7276987792",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/image-loader/components/pinui/image-loader.css",
+    "bytes": 5235,
+    "sha256": "84172c319f7343787415acb6865b5c34854998d7fa816005fd1feee912569288",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2666
+ },
+ {
+  "id": "chat-reactions",
+  "kind": "component",
+  "name": "Reaction",
+  "category": "christmas",
+  "url": "https://www.pinui.xyz/components/chat-reactions",
+  "registry_url": "https://www.pinui.xyz/r/chat-reactions.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/chat-reactions.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/chat-reactions.jpg",
+  "local_clip": "_local_archive/pinui/clips/chat-reactions.mp4",
+  "local_poster": "_local_archive/pinui/posters/chat-reactions.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/chat-reactions/components/pinui/ChatReactions.tsx",
+    "bytes": 30399,
+    "sha256": "163674be5a380e5621ffb6cba17682f748b5c61aac83663f1190fe9af397d7d9",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/chat-reactions/components/pinui/chat-reactions-icons.tsx",
+    "bytes": 11808,
+    "sha256": "14f704b9afe04ff8f07a623bc44fb51f02b07b9978094c2127e4d625e29b3c89",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/chat-reactions/components/pinui/chat-reactions.css",
+    "bytes": 8943,
+    "sha256": "03a79fac4ad2fa0b048b9aa0b85cc6c8935c1aa444cafaaab950962cacddc34e",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2020
+ },
+ {
+  "id": "thinking-timeline",
+  "kind": "component",
+  "name": "Thinking Timeline",
+  "category": "christmas",
+  "url": "https://www.pinui.xyz/components/thinking-timeline",
+  "registry_url": "https://www.pinui.xyz/r/thinking-timeline.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/thinking-timeline.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/thinking-timeline.jpg",
+  "local_clip": "_local_archive/pinui/clips/thinking-timeline.mp4",
+  "local_poster": "_local_archive/pinui/posters/thinking-timeline.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/thinking-timeline/components/pinui/ThinkingTimeline.tsx",
+    "bytes": 22705,
+    "sha256": "eb52ed4bd6ff92e63b51ac6505df6583d679db954ad5a7dead892996351d2b73",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/thinking-timeline/components/pinui/thinking-timeline-mark.tsx",
+    "bytes": 6920,
+    "sha256": "36042d1109d099f78fb6f5914d1a48da9bd1d9df4fbd57d26eb16fc33f61a2ed",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/thinking-timeline/components/pinui/thinking-timeline-glyph.tsx",
+    "bytes": 1365,
+    "sha256": "8535c79fc1758404ac56081ae545343f4045b6e3e03cd2f0fad532daae4e979b",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/thinking-timeline/components/pinui/thinking-timeline-logos.ts",
+    "bytes": 9932,
+    "sha256": "398a6394100b94dbe8ab47b4c6ef9b551187a2b0d4b7c06b2034e1935a4c5bc8",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/thinking-timeline/components/pinui/thinking-timeline-tooltip.tsx",
+    "bytes": 3011,
+    "sha256": "47392f19fb2a1b86a02ee2430439900f08821c01a70b4545b7052cc040cfa1ce",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/thinking-timeline/components/pinui/thinking-timeline.css",
+    "bytes": 11917,
+    "sha256": "b22fbe965f71f16a9f91df5d778d21968f224ce43c44616065e2188c21e4a18d",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 2204
  },
  {
   "id": "chips",
@@ -741,7 +1157,41 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2594
+  "prompt_chars": 2609
+ },
+ {
+  "id": "cloth-select",
+  "kind": "component",
+  "name": "Cloth Select",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/cloth-select",
+  "registry_url": "https://www.pinui.xyz/r/cloth-select.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/cloth-select.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/cloth-select.jpg",
+  "local_clip": "_local_archive/pinui/clips/cloth-select.mp4",
+  "local_poster": "_local_archive/pinui/posters/cloth-select.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/cloth-select/components/pinui/ClothSelect.tsx",
+    "bytes": 19354,
+    "sha256": "139e4beb95c2939211f8a39212f0a73c165a8f6c421ffc75bd096a9d58b1d962",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/cloth-select/components/pinui/cloth-select-engine.ts",
+    "bytes": 19259,
+    "sha256": "261f87339f1c76be116b619e9141b4b63d39b2b0f8ab6f24bb26fa49ae697c0d",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/cloth-select/components/pinui/cloth-select.css",
+    "bytes": 5252,
+    "sha256": "384e3b749dca47d83d02867e8096f4013fa001edd3c7b1bf4225de1552c54bf9",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3279
  },
  {
   "id": "copy-paste-pad",
@@ -769,7 +1219,41 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2933
+  "prompt_chars": 2948
+ },
+ {
+  "id": "cover-drop",
+  "kind": "component",
+  "name": "Cover Drop",
+  "category": "controls",
+  "url": "https://www.pinui.xyz/components/cover-drop",
+  "registry_url": "https://www.pinui.xyz/r/cover-drop.json",
+  "license": "MIT (Pin UI Terms, 2026-09-22) — demo recording excluded",
+  "clip_url": "https://www.pinui.xyz/clips/loop/cover-drop.mp4",
+  "poster_url": "https://www.pinui.xyz/clips/loop/cover-drop.jpg",
+  "local_clip": "_local_archive/pinui/clips/cover-drop.mp4",
+  "local_poster": "_local_archive/pinui/posters/cover-drop.jpg",
+  "code_files": [
+   {
+    "path": "sources/pinui/code/cover-drop/components/pinui/CoverDrop.tsx",
+    "bytes": 22386,
+    "sha256": "e35b4ac8631a1d307f4dcb1ec66a61f3422c5ef52649a9ea09e82257efc8eb64",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/cover-drop/components/pinui/cover-drop-particles.ts",
+    "bytes": 14184,
+    "sha256": "e4d9de1087cc7006559e7a0368a92523378264b7798438f979236da742f5d436",
+    "type": "registry:component"
+   },
+   {
+    "path": "sources/pinui/code/cover-drop/components/pinui/cover-drop.css",
+    "bytes": 8099,
+    "sha256": "e2115e31af8247ab5388536cb3317dd2607b9dee2088b8769f32b72ada34e2e0",
+    "type": "registry:file"
+   }
+  ],
+  "prompt_chars": 3517
  },
  {
   "id": "desk-computer",
@@ -803,7 +1287,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3696
+  "prompt_chars": 3711
  },
  {
   "id": "dynamic-drop-zone",
@@ -831,7 +1315,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2788
+  "prompt_chars": 2803
  },
  {
   "id": "otp-input",
@@ -859,7 +1343,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2864
+  "prompt_chars": 2879
  },
  {
   "id": "joystick",
@@ -887,7 +1371,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2875
+  "prompt_chars": 2890
  },
  {
   "id": "lamp-switch",
@@ -915,7 +1399,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2288
+  "prompt_chars": 2303
  },
  {
   "id": "progress-image",
@@ -943,7 +1427,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3684
+  "prompt_chars": 3699
  },
  {
   "id": "prompt-composer",
@@ -971,7 +1455,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3269
+  "prompt_chars": 3284
  },
  {
   "id": "search-card",
@@ -999,7 +1483,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2986
+  "prompt_chars": 3002
  },
  {
   "id": "sling-slider",
@@ -1027,7 +1511,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3239
+  "prompt_chars": 3254
  },
  {
   "id": "theme-switch",
@@ -1061,7 +1545,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3813
+  "prompt_chars": 3829
  },
  {
   "id": "add-member",
@@ -1089,7 +1573,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2427
+  "prompt_chars": 2442
  },
  {
   "id": "chat-room",
@@ -1117,7 +1601,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2902
+  "prompt_chars": 2917
  },
  {
   "id": "session-list",
@@ -1145,7 +1629,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2546
+  "prompt_chars": 2561
  },
  {
   "id": "liquid-tabs",
@@ -1173,7 +1657,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2421
+  "prompt_chars": 2436
  },
  {
   "id": "selection-list",
@@ -1201,7 +1685,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3060
+  "prompt_chars": 3075
  },
  {
   "id": "liquid-voice",
@@ -1229,7 +1713,7 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 3007
+  "prompt_chars": 3022
  },
  {
   "id": "recorder",
@@ -1257,6 +1741,6 @@
     "type": "registry:file"
    }
   ],
-  "prompt_chars": 2673
+  "prompt_chars": 2688
  }
 ]

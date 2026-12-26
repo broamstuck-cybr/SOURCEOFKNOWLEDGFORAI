@@ -1,0 +1,80 @@
+{
+ "slug": "thinking-timeline",
+ "category": "christmas",
+ "name": "Thinking Timeline",
+ "clip": "/clips/loop/thinking-timeline.mp4",
+ "poster": "/clips/loop/thinking-timeline.jpg",
+ "sound": false,
+ "zoom": 1.01,
+ "stage": "#d5dfed",
+ "stageDark": "#0b0c0f",
+ "clipStage": "#0b0c0f",
+ "wide": true,
+ "replay": true,
+ "isNew": false,
+ "isDrop": true,
+ "tagline": "An agent's reasoning, shown as it happens.",
+ "blurb": "A mark breathes while the seconds count. It searches, the sources it found settle out of their skeletons, and each step takes its place on the rail with the live one shimmering until the last is ticked. Fold it away at any point.",
+ "highlights": [
+  "A mark that thinks",
+  "Skeletons that fit",
+  "Folds without replaying",
+  "One line for screen readers"
+ ],
+ "usage": "import ThinkingTimeline from \"@/components/pinui/ThinkingTimeline\";\n\n<ThinkingTimeline theme={theme} onDone={showAnswer} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Frosted white, or near-black. Both use Pin UI's crimson."
+  },
+  {
+   "name": "onDone",
+   "type": "() => void",
+   "note": "Called once the last step is ticked."
+  },
+  {
+   "name": "run",
+   "type": "number",
+   "fallback": "0",
+   "note": "Change it to think it through again."
+  }
+ ],
+ "files": [
+  {
+   "name": "ThinkingTimeline.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "thinking-timeline-mark.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "thinking-timeline-glyph.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "thinking-timeline-logos.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "thinking-timeline-tooltip.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "thinking-timeline.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The mark's three petals morph point for point between a rounded shape and a sharp one, forward and then back, so the loop has no seam; when the thinking stops it settles from wherever it was. Each skeleton is an invisible copy of the chip it becomes, so nothing shifts when the sources resolve.",
+   "The body folds with CSS grid rows and stays mounted, so opening it again never replays the entrances and pressing twice turns it round mid-way. The steps and sources are written into ThinkingTimeline.tsx: swap them for your agent's own events."
+  ],
+  "fromPinterest": false
+ },
+ "origin": {
+  "label": "Christmas drop"
+ }
+}

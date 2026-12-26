@@ -1,0 +1,79 @@
+{
+ "slug": "code-stream",
+ "category": "christmas",
+ "name": "Code Stream",
+ "clip": "/clips/loop/code-stream.mp4",
+ "poster": "/clips/loop/code-stream.jpg",
+ "sound": false,
+ "zoom": 1.01,
+ "stage": "#d5dfed",
+ "stageDark": "#0b0c0f",
+ "clipStage": "#0b0c0f",
+ "fill": true,
+ "replay": true,
+ "isNew": false,
+ "isDrop": true,
+ "tagline": "An assistant writing code, from the prompt to the last brace.",
+ "blurb": "The prompt lands, a card opens under it and thinks, then the code streams in: small bursts that resolve out of a soft blur, coloured as they arrive, with the current line lit. When it is done it says how long it took, and the copy button wakes up.",
+ "highlights": [
+  "Bursts, not a typewriter",
+  "Coloured as it streams",
+  "Never shifts the page",
+  "Copy when it is ready"
+ ],
+ "usage": "import CodeStream from \"@/components/pinui/CodeStream\";\n\n<CodeStream fill theme={theme} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Frosted white, or near-black. Both use Pin UI's crimson."
+  },
+  {
+   "name": "fill",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Take the container's whole box. Without it the scene is as tall as what is in it."
+  },
+  {
+   "name": "prompt",
+   "type": "string",
+   "fallback": "\"Code to print a Christmas tree\"",
+   "note": "What is asked for. Mention Python or TypeScript and the answer is written in that."
+  },
+  {
+   "name": "run",
+   "type": "number",
+   "fallback": "0",
+   "note": "Change it to have the code written again."
+  }
+ ],
+ "files": [
+  {
+   "name": "CodeStream.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "code-stream-card.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "code-stream-snippets.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "code-stream.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The code is split into tokens first and then into bursts of one to four characters with uneven gaps, because an even drip reads as a typewriter. A line break carries the next line's indentation with it, so the caret jumps straight to where the next word will land.",
+   "The card is measured from the finished code and opens at that height, so nothing under it moves while it fills. Each burst is only an opacity and a blur, and a settled one carries no filter at all. The snippets live in code-stream-snippets.ts, with the small tokenizer that colours them."
+  ],
+  "fromPinterest": false
+ },
+ "origin": {
+  "label": "Christmas drop"
+ }
+}

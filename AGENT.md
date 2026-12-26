@@ -14,7 +14,7 @@ scope but keep the licensing and verification rules.
 | Folder | Contents | Use it for |
 |---|---|---|
 | `sources/codefronts/` | ~5,000 public CSS/Tailwind components, layouts, navigation, motion, snippets and design styles. One Markdown file per item, containing the original AI prompt and full code. | Finding a concrete implementation of a component or interaction. |
-| `sources/lucianlabs/` | 400 MIT-licensed UI elements (200 interface, 200 animation). Each file is a complete prompt with working HTML/CSS/JS. `demos/` holds runnable standalone HTML. | Premium-feeling micro-interactions, charts, dashboards, hero and scroll motion. |
+| `sources/lucianlabs/` | 480 MIT-licensed UI elements. Each file is a complete prompt with working HTML/CSS/JS. `demos/` holds runnable standalone HTML. | Premium-feeling micro-interactions, charts, dashboards, hero and scroll motion. |
 | `sources/motionsites/` | 321 **free** website-section prompts (hero, pricing, footer, ecommerce, SaaS, etc.). | Writing a detailed build brief for a whole section or landing page. |
 | `sources/*/manifest.json` | Machine-readable index: id, title, category, tags, path, prompt size. | Fast filtering before opening files. |
 | `sources/*/catalog.json` | Original catalogue metadata (including locked MotionSites entries). | Discovering what exists; never treat locked entries as available content. |

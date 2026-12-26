@@ -9,7 +9,7 @@ an agent can read one component without cloning the whole 142 MB repository.
 | What | Where |
 |---|---|
 | 43 Community components, full working files | [`components/`](components/) |
-| Site route index (2,470 URLs) | [`catalog.json`](catalog.json) |
+| Site route index (2,483 URLs, refreshed 2026-12-26) | [`catalog.json`](catalog.json) |
 | Per-component file hashes, runtime and source commit | [`manifest.json`](manifest.json) |
 | Upstream licence and asset notices | [`LICENSES/threeui-MIT.txt`](../../LICENSES/threeui-MIT.txt), `ASSET-LICENSES.md` |
 
@@ -27,3 +27,7 @@ an agent can read one component without cloning the whole 142 MB repository.
 threeui.com are **not** MIT. They are recorded as links in `catalog.json` and are
 not downloaded into the public tree. Live demos are the actual experience: open
 the `threeui.com` URL for a component, or serve an extracted HTML file locally.
+
+## Known limits on 2026-12-26
+
+`INDEX.md` is generated from `manifest-site.json` and lists all 961 item pages.

@@ -14,10 +14,10 @@ scope but keep the licensing and verification rules.
 | Folder | Contents | Use it for |
 |---|---|---|
 | `sources/codefronts/` | ~5,000 public CSS/Tailwind components, layouts, navigation, motion, snippets and design styles. One Markdown file per item, containing the original AI prompt and full code. | Finding a concrete implementation of a component or interaction. |
-| `sources/lucianlabs/` | 400 MIT-licensed UI elements (200 interface, 200 animation). Each file is a complete prompt with working HTML/CSS/JS. `demos/` holds runnable standalone HTML. | Premium-feeling micro-interactions, charts, dashboards, hero and scroll motion. |
+| `sources/lucianlabs/` | 480 MIT-licensed UI elements. Each file is a complete prompt with working HTML/CSS/JS. `demos/` holds runnable standalone HTML. | Premium-feeling micro-interactions, charts, dashboards, hero and scroll motion. |
 | `sources/motionsites/` | 321 **free** website-section prompts (hero, pricing, footer, ecommerce, SaaS, etc.). | Writing a detailed build brief for a whole section or landing page. |
-| `sources/pinui/` | 30 React components + 11 page blocs as real `*.tsx`/`*.css` source, MIT, installable with the shadcn CLI. `pages/` holds 50 public page briefs. | Any interactive component where behaviour matters: theme switch, dialogs, menus, pricing section. |
-| `sources/threeui/` | 961 catalogue items + 1,485 tag entries: 3D, WebGL, Three.js, motion, hero and section direction with runtime and live URL. Metadata only, no source. | Choosing the effect and the runtime for 3D / scroll-driven work; never copy preview assets. |
+| `sources/pinui/` | 41 React components + 11 page blocs as real `*.tsx`/`*.css` source, MIT, installable with the shadcn CLI. `pages/` holds 50 public page briefs. | Any interactive component where behaviour matters: theme switch, dialogs, menus, pricing section. |
+| `sources/threeui/` | 961 item pages + 1,486 tag-listing pages + 36 other listing pages (2,483 site routes in total): 3D, WebGL, Three.js, motion, hero and section direction with runtime and live URL. Metadata only, no source. | Choosing the effect and the runtime for 3D / scroll-driven work; never copy preview assets. |
 | `sources/*/manifest.json` | Machine-readable index: id, title, category, tags, path, prompt size. | Fast filtering before opening files. |
 | `sources/*/catalog.json` | Original catalogue metadata (including locked MotionSites entries). | Discovering what exists; never treat locked entries as available content. |
 | `docs/` | Arena setup, usage recipes, repository map. | Onboarding and repeatable workflows. |

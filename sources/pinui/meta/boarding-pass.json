@@ -1,0 +1,84 @@
+{
+ "slug": "boarding-pass",
+ "category": "cards",
+ "name": "Boarding Pass",
+ "clip": "/clips/loop/boarding-pass.mp4",
+ "poster": "/clips/loop/boarding-pass.jpg",
+ "sound": true,
+ "zoom": 1.15,
+ "stage": "#f4f4f5",
+ "stageDark": "#1f1f1f",
+ "clipStage": "#1f1f1f",
+ "spill": true,
+ "isNew": true,
+ "isDrop": false,
+ "tagline": "A boarding pass you tear to board: the ticket turns into particles that fold into a plane and take off.",
+ "blurb": "Grab the stub and pull: the paper bridges along the perforation stretch into fibres and snap one by one, so the tear runs along the line as you pull. Let go and the whole pass dissolves into particles, each where its ink was, which swirl onto the hull of a little airliner. The plane solidifies, winds up and takes off on a climbing turn toward you, trailing contrails, with a synthesised sound design to match. Then it prints you a new pass.",
+ "highlights": [
+  "Tear it, fibre by fibre",
+  "Ticket into plane",
+  "Synthesised sound",
+  "Ready before the tear"
+ ],
+ "dependencies": [
+  "motion",
+  "three"
+ ],
+ "usage": "import BoardingPass from \"@/components/pinui/BoardingPass\";\n\n<BoardingPass theme={theme} />",
+ "props": [
+  {
+   "name": "flight",
+   "type": "Flight",
+   "fallback": "CDG → FLR",
+   "note": "What is printed: the two airports with their cities, times and dates, the duration and stops, boarding time, terminal, gate, flight, passenger, seat and cabin."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "The caption under the pass. The pass is white paper on either; on light it gets a hairline edge."
+  },
+  {
+   "name": "sound",
+   "type": "boolean",
+   "fallback": "true",
+   "note": "The synthesised sound design. It only ever answers your own gestures."
+  }
+ ],
+ "files": [
+  {
+   "name": "BoardingPass.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "boarding-pass-tear.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "boarding-pass-layout.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "boarding-pass-flight.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "boarding-pass-sound.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "boarding-pass.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The stub hangs on 35 paper bridges between punched holes. Pull it and it pivots about the far end of the perforation; every bridge stretches into two fibres that thin as they go, and snaps once it is pulled past its limit, jolting the body a little. The ones nearest the pivot hold longest, so the tear runs along the line. Pull it free and let go, and the stub is handed off exactly where you left it rather than dropped.",
+   "The pass is one draw list, printed twice: as the DOM you read and tear, and onto a canvas the particles are sampled from, so the 30,000 particles start pixel for pixel on the ink. They are paired with points on the plane's hull by their order along its heading, so the top of the pass flows into the nose and the stub into the tail, and every particle's whole flight is evaluated on the GPU from one clock. The plane itself is procedural — a lathed fuselage, extruded wings and tail, engines and glazing — and its takeoff is a climbing turn whose bank comes from the turn rate, like a real coordinated turn.",
+   "All of that is prepared when the pass mounts — the font loaded, the pass rasterised, the hull sampled, the shaders compiled, three.js fetched in its own chunk — so the tear never hitches. The sound is synthesised with Web Audio on the same timeline: fibre ticks panned along the tear, the rip, a glitter of pentatonic grains, a lock-in chord as the hull solidifies, then engines spooling into a Doppler flyby. Without WebGL, or with reduced motion, the stub still tears and the pass is simply reprinted."
+  ]
+ },
+ "origin": {
+  "label": "Folder · Aeroplane ticket"
+ }
+}

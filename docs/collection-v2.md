@@ -12,7 +12,7 @@ Date: 2026-11-24. Six sites, three GitHub passes per site, one canonical copy pe
 | Lucian was 400 items, not the current 480 | official catalogue says `count=480` | rebuilt from `api/v1/en/e/*.txt` |
 | CodeFronts coverage was unproven | sitemap 5,047 vs manifest 5,047 | confirmed 1:1, zero missing, zero extra |
 
-## 2. Final inventory
+## 2. Inventory before this refresh (2026-11-24)
 
 | Source | Public tree | Items | Video | Local-only |
 |---|---|---:|---|---|
@@ -55,8 +55,8 @@ python3 scripts/build_index.py   # INDEX.md + catalog.json
 python3 scripts/build_report.py  # video-review.csv + stats xlsx
 ```
 
-`verify.py` requires: CodeFronts 5,047; Lucian 480; Pin UI 42; ThreeUI 43 with
-matching hashes; MotionSites 826/354; GetLayers 966 unique routes.
+`verify.py` requires: CodeFronts 5,089; Lucian 480; MotionSites 985 rows / 440 free;
+ThreeUI 43 with matching hashes; GetLayers 1,374 unique routes.
 
 ## 6. Known limitations, stated plainly
 
@@ -73,3 +73,40 @@ matching hashes; MotionSites 826/354; GetLayers 966 unique routes.
 - CodeFronts and Lucian publish no video; their demos are code/live HTML.
 - No sub-agent tool exists in this environment; the six sources were collected with
   independent parallel processes and merged by manifest.
+
+## 7. Refresh 2026-12-26 — all six sources
+
+Every public catalogue was read again in full. Only free or openly licensed material was added;
+no paid MotionSites prompt and no gated GetLayers preview was fetched.
+
+| Source | Before (2026-11-24) | After (2026-12-26) | What changed |
+|---|---:|---:|---|
+| CodeFronts | 5,047 items | 5,089 items | 42 new component pages (22 gradient buttons, 20 profile cards); none removed. Manifest and sitemap match 1:1. |
+| LucianLabs | 480 items | 480 items | Nothing changed: upstream commit `8749838` (2026-11-23) still matches the archive file for file. |
+| MotionSites | 826 rows, 354 free, 250 videos checked | 985 rows, 440 free, 336 videos checked | 161 new rows (88 free, 73 paid); `look-circle` and `sea-ring` are gone. The 321 free prompt files were left untouched. |
+| Pin UI | 42 items (31 + 11 Blocx), 98 code files | 52 items (41 + 11 Blocx), 152 code files | Ten new components, each with its registry item and code. Nothing removed. |
+| ThreeUI | 43 components, 2,470 routes | 43 components, 2,483 routes | Same 43 MIT files with the same hashes; 13 new site routes, stored as links only. |
+| GetLayers | 966 routes, 861 previews verified, 69 gated | 1,374 routes, 1,268 previews verified, 69 gated | 408 new public `/layer/` pages; none removed. |
+| Skills | 6 entries, 2 copied | 8 entries, 4 copied | MotionSites Web Builder got a newer `SKILL.md` and `LICENSE`; `cinematic-scroll-websites` and `walk-in` were added. |
+
+Public reference records: 6,932 before, 7,478 after (CodeFronts + LucianLabs + MotionSites free
+rows + Pin UI + ThreeUI components + GetLayers routes).
+
+Also in this refresh:
+
+- `scripts/collect_motionsites_v2.py` and `scripts/fetch_motionsites.py` no longer hold a key.
+  The MotionSites publishable key is read when the script runs, from `MOTIONSITES_PUBLISHABLE_KEY`
+  or from the live site, through the new `scripts/motionsites_key.py`.
+- Local home paths in the docs and scripts were replaced by repository-relative links.
+- `scripts/build_source_indexes.py` now builds the LucianLabs (480), ThreeUI (961 item pages) and
+  GetLayers (1,374 routes) `INDEX.md` files from the data files that hold those sets. Run it for one
+  source with `python3 scripts/build_source_indexes.py <source>`. The Pin UI and MotionSites
+  `INDEX.md` files already matched their data. The root `INDEX.md` and `catalog.json` are rebuilt by
+  `scripts/build_index.py`.
+
+Known limits on this date:
+
+- 121 free MotionSites items are listed without a prompt file, because prompt files were not fetched for them.
+- 2 MotionSites prompt files (`look-circle`, `sea-ring`) belong to items no longer listed upstream and are kept.
+- One newer free MotionSites item (`window-walk-in-tower`) appeared after collection and is not yet in the index.
+- The GetLayers manifest has a prompt file for only 2 rows (`flow-wave`, `soda`); the other 890 rows have no prompt file.

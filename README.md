@@ -1,6 +1,6 @@
 # SOURCEOFKNOWLEDGFORAI
 
-An agent-ready front-end knowledge base: **6,932 public reference records** from six design
+An agent-ready front-end knowledge base: **7,478 public reference records** from six design
 libraries, normalised into prompts, code, metadata and verified demo-video links.
 
 Built to be cloned by an AI coding agent (Arena, Claude Code, Codex, Cursor, OpenCode) so it can look up a
@@ -13,14 +13,14 @@ real pattern before writing UI code instead of inventing one.
 
 | Source | Items | What you get | Public media | License |
 |---|---:|---|---|---|
-| [`sources/codefronts/`](sources/codefronts/) | 5,047 | One AI prompt per component/page, full HTML/CSS/JS inside. Manifest matches the sitemap 1:1. | none published | MIT per page |
+| [`sources/codefronts/`](sources/codefronts/) | 5,089 | One AI prompt per component/page, full HTML/CSS/JS inside. Manifest matches the sitemap 1:1. | none published | MIT per page |
 | [`sources/lucianlabs/`](sources/lucianlabs/) | 480 | Rebuilt from the official API: prompt + working code + 480 runnable HTML demos. | demos (MIT) | MIT (c) 2026 Seokwoooo |
-| [`sources/pinui/`](sources/pinui/) | 42 | 31 components + 11 Blocx: official shadcn registry JSON and 98 extracted code files. | code only | MIT code; recordings excluded |
-| [`sources/threeui/`](sources/threeui/) | 43 | Full MIT Community source (160 files) + 2,470-route site index. | code only | MIT Community |
-| [`sources/motionsites/`](sources/motionsites/) | 354 free | Index of 826 rows with the official URL, video kind and free flag. 321 existing prompt files kept. | links only | © MotionSites |
-| [`sources/getlayers/`](sources/getlayers/) | 966 | Every `/layer/` route, its own preview URL, tier and metadata. 861 previews verified. | links only | © GetLayers |
+| [`sources/pinui/`](sources/pinui/) | 52 | 41 components + 11 Blocx: official shadcn registry JSON and 152 extracted code files. | code only | MIT code; recordings excluded |
+| [`sources/threeui/`](sources/threeui/) | 43 | Full MIT Community source (160 files) + 2,483-route site index. | code only | MIT Community |
+| [`sources/motionsites/`](sources/motionsites/) | 440 free | Index of 985 rows with the official URL, video kind and free flag. 321 existing prompt files kept. | links only | © MotionSites |
+| [`sources/getlayers/`](sources/getlayers/) | 1,374 | Every `/layer/` route, its own preview URL, tier and metadata. 1,268 previews verified. | links only | © GetLayers |
 
-Plus `sources/skills/`: the MIT MotionSites and Lucian agent skills (20 files incl. licences).
+Plus `sources/skills/`: 8 entries (4 copied skills, 4 link-only entries); the copied ones come from MotionSites and Lucian (39 files incl. licences).
 
 ## Video correctness
 
@@ -35,7 +35,7 @@ The previous report called any `video_preview_url` a video. In the live MotionSi
 Every decision is in [`reports/video-review.csv`](reports/video-review.csv); the statistics workbook is
 [`reports/SOURCEOFKNOWLEDGFORAI-stats.xlsx`](reports/SOURCEOFKNOWLEDGFORAI-stats.xlsx).
 
-**1,111 preview videos verified** (250 MotionSites + 861 GetLayers) and **31 PinUI clips mapped**.
+**1,604 preview videos verified** (336 MotionSites + 1,268 GetLayers) and **41 PinUI clips mapped**.
 2 MotionSites Mux streams return 403; 69 GetLayers gradients are gated, 6 more expose only an app-relative preview and were not guessed. Both are marked, not bypassed.
 
 ## Local-only boundary
@@ -74,7 +74,7 @@ Keep licence headers, use design tokens, verify 390/768/1440 + reduced motion.
 ├── NOTICE.md                    # licences, local-only boundary, DMCA note
 ├── catalog.json                 # machine summary
 ├── sources/
-│   ├── codefronts/              # 5,047 prompts
+│   ├── codefronts/              # 5,089 prompts
 │   ├── lucianlabs/              # 480 prompts + 480 demos + tokens.css
 │   ├── pinui/                   # registry/, code/, meta/, catalog.json
 │   ├── threeui/                 # components/, catalog.json, licences
@@ -112,10 +112,10 @@ leaked into the public tree.
 
 ## Tóm tắt tiếng Việt
 
-Kho tham chiếu front-end cho AI agent: 6.932 bản ghi công khai từ 6 nguồn. CodeFronts 5.047 prompt;
-LucianLabs 480 prompt + 480 demo chạy được; PinUI 42 registry MIT + 98 file code; ThreeUI 43 component
-MIT đầy đủ; MotionSites 354 item free (giữ 321 prompt cũ) + 250 video xác minh; GetLayers 966 route +
-861 preview xác minh. Video được phân loại theo đuôi file nên không còn ghi nhận webp/gif là video.
+Kho tham chiếu front-end cho AI agent: 7.478 bản ghi công khai từ 6 nguồn. CodeFronts 5.089 prompt;
+LucianLabs 480 prompt + 480 demo chạy được; PinUI 52 registry MIT + 152 file code; ThreeUI 43 component
+MIT đầy đủ; MotionSites 440 item free (giữ 321 prompt cũ) + 336 video xác minh; GetLayers 1.374 route +
+1.268 preview xác minh. Video được phân loại theo đuôi file nên không còn ghi nhận webp/gif là video.
 Media của MotionSites, GetLayers và clip PinUI chỉ nằm local, không push public. Đọc `AGENT.md` trước,
 tra `manifest.json`/`index.json`, mở tối đa 2–3 file rồi mới code.
 

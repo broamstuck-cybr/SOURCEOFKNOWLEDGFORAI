@@ -11,6 +11,7 @@
  "stageDark": "#0f1013",
  "fill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A late-90s desk computer in true isometric that you can actually use.",
  "blurb": "A beige CRT, a mid-tower, a 104-key keyboard, a ball mouse and a CD-R, drawn as one isometric SVG. Type and the keys go down while the text lands in the search box on the screen; drag the mouse and its cable follows while the cursor moves on the CRT; click the jewel case and the disc flies into the drive and AutoPlay opens. It assembles itself piece by piece, and when nobody is touching it, it uses itself.",
  "highlights": [
@@ -19,7 +20,7 @@
   "CD flies into the drive",
   "Assembles itself"
  ],
- "usage": "import DeskComputer from \"@/components/library/DeskComputer\";\n\n<DeskComputer theme={theme} sound />",
+ "usage": "import DeskComputer from \"@/components/pinui/DeskComputer\";\n\n<DeskComputer theme={theme} sound />",
  "props": [
   {
    "name": "theme",

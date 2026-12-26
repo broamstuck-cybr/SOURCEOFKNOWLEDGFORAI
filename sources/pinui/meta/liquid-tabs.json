@@ -12,6 +12,7 @@
  "spill": true,
  "stageDark": "#0c0c0e",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A notifications card whose active tab is liquid, flowing from tab to tab.",
  "blurb": "The card and its active tab are one liquid shape: switch tabs and the tab slides under the next label, flowing into the card on the way. Rows leave toward where you came from and arrive from where you went, through a blur; the selected row's avatar inverts with a bounce, and the chevron swaps the third tab from an overflow menu.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Overflow tab menu",
   "Light and dark"
  ],
- "usage": "import LiquidTabs from \"@/components/library/LiquidTabs\";\n\n<LiquidTabs corner={20} rows={4} theme=\"light\" onSelect={(item, tab) => console.log(tab, item)} />",
+ "usage": "import LiquidTabs from \"@/components/pinui/LiquidTabs\";\n\n<LiquidTabs corner={20} rows={4} theme=\"light\" onSelect={(item, tab) => console.log(tab, item)} />",
  "props": [
   {
    "name": "corner",

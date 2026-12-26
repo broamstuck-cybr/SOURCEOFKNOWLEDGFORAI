@@ -38,8 +38,8 @@ def main() -> int:
     gl_index = load(SOURCES / "getlayers" / "index.json")
     skills = load(SOURCES / "skills" / "manifest.json")
 
-    if len(codefronts) != 5047:
-        errors.append(f"codefronts expected 5047, got {len(codefronts)}")
+    if len(codefronts) != 5089:
+        errors.append(f"codefronts expected 5089, got {len(codefronts)}")
     cf_missing = sum(1 for row in codefronts if not (ROOT / row["path"]).is_file())
     report["codefronts"] = {"rows": len(codefronts), "missing": cf_missing}
     if cf_missing:
@@ -81,14 +81,14 @@ def main() -> int:
     if three_missing or three_hash_bad:
         errors.append(f"threeui missing/hash: {three_missing}/{three_hash_bad}")
 
-    if len(ms_index) != 826:
-        errors.append(f"motionsites index expected 826, got {len(ms_index)}")
+    if len(ms_index) != 985:
+        errors.append(f"motionsites index expected 985, got {len(ms_index)}")
     ms_free = sum(1 for row in ms_index if row.get("is_free"))
     ms_kinds = Counter(row.get("video_kind") for row in ms_index)
     bad_kind = [row["id"] for row in ms_index if row.get("video_kind") not in {"video", "hls", "image", "none", "other"}]
     report["motionsites"] = {"index": len(ms_index), "free": ms_free, "prompt_files": len(ms_prompts), "video_kinds": dict(ms_kinds)}
-    if ms_free != 354:
-        errors.append(f"motionsites free expected 354, got {ms_free}")
+    if ms_free != 440:
+        errors.append(f"motionsites free expected 440, got {ms_free}")
     if bad_kind:
         errors.append(f"motionsites invalid video_kind: {bad_kind[:5]}")
     for row in ms_index:
@@ -106,8 +106,8 @@ def main() -> int:
     gl_status = Counter(row.get("video_status") for row in gl_index)
     gl_dupes = len(gl_index) - len({row["id"] for row in gl_index})
     report["getlayers"] = {"routes_indexed": len(gl_index), "video_status": dict(gl_status), "duplicate_ids": gl_dupes}
-    if len(gl_index) != 966:
-        errors.append(f"getlayers expected 966, got {len(gl_index)}")
+    if len(gl_index) != 1374:
+        errors.append(f"getlayers expected 1374, got {len(gl_index)}")
     if gl_dupes:
         errors.append(f"getlayers duplicate ids: {gl_dupes}")
 

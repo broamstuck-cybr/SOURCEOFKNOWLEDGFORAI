@@ -8,6 +8,7 @@
  "zoom": 1,
  "stage": "#ececec",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A product card that is only a photo until you open it.",
  "blurb": "Both growing regions are measured at their natural height and then sprung to it, so neither can be outgrown by its own content. The knob's transform is owned by the drag rather than by a spring, so the pointer is tracked exactly and nothing ever fights over the same property.",
  "highlights": [
@@ -16,7 +17,7 @@
   "Gooey heart burst",
   "A cue for every beat"
  ],
- "usage": "import CartCard from \"@/components/library/CartCard\";\n\n<CartCard title=\"Air Force 1 Low Supr…\" brand=\"Nike\" price={59} />",
+ "usage": "import CartCard from \"@/components/pinui/CartCard\";\n\n<CartCard title=\"Air Force 1 Low Supr…\" brand=\"Nike\" price={59} />",
  "props": [
   {
    "name": "title",

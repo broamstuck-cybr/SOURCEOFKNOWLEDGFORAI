@@ -1,0 +1,64 @@
+{
+ "slug": "chat-reactions",
+ "category": "christmas",
+ "name": "Reaction",
+ "clip": "/clips/loop/chat-reactions.mp4",
+ "poster": "/clips/loop/chat-reactions.jpg",
+ "sound": false,
+ "zoom": 1.01,
+ "stage": "#d5dfed",
+ "stageDark": "#0b0c0f",
+ "clipStage": "#0b0c0f",
+ "wide": true,
+ "spill": true,
+ "replay": true,
+ "isNew": false,
+ "isDrop": true,
+ "tagline": "A finished chat answer, and everything you can do to it.",
+ "blurb": "The answer streams in a word at a time, then its actions land underneath. Copy it, have it read aloud with each word lighting up as it is spoken, like it, say what was wrong with it, or ask for another take.",
+ "highlights": [
+  "Words arrive on a wave",
+  "Read-aloud karaoke",
+  "Says what went wrong",
+  "Tooltips that warm up"
+ ],
+ "usage": "import ChatReactions from \"@/components/pinui/ChatReactions\";\n\n<ChatReactions theme={theme} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Frosted white, or near-black. Both use Pin UI's crimson."
+  },
+  {
+   "name": "logo",
+   "type": "string",
+   "fallback": "\"/library/grok.webp\"",
+   "note": "The mark beside the model's name. It is drawn white and inverted on light."
+  }
+ ],
+ "files": [
+  {
+   "name": "ChatReactions.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "chat-reactions-icons.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "chat-reactions.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The words are staggered along an ease-out curve rather than a metronome, so the first few arrive slowly and the rest close up behind them, and the whole answer lands in about half a second however long it is. The actions wait for the last words to settle before they fade in.",
+   "Read aloud uses the browser's own speech, one sentence at a time, and follows its word boundaries: spoken words stay bright and the rest recede. Liking bursts six short lines at the top of the thumb's nod; disliking opens a small question about why. The first tooltip waits, and once one has been open its neighbours open at once."
+  ],
+  "fromPinterest": false
+ },
+ "origin": {
+  "label": "Christmas drop"
+ }
+}

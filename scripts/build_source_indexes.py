@@ -9,6 +9,7 @@ Usage: python3 scripts/build_source_indexes.py
 from __future__ import annotations
 
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -20,13 +21,17 @@ PRIORITY = [
     ("threeui", 2, "3D / WebGL / motion direction with runtime and live demo. Metadata only."),
     ("motionsites", 3, "Whole-section briefs and art direction. Free prompts only."),
     ("lucianlabs", 4, "Highest craft per element: MIT, working code, runnable demo."),
-    ("codefronts", 5, "Breadth: 5,047 CSS/Tailwind components, layouts, motion, design styles."),
+    ("codefronts", 5, "Breadth: 5,089 CSS/Tailwind components, layouts, motion, design styles."),
     ("getlayers", 6, "Five libraries — templates, 3D scenes, sections, backgrounds, gradients — with stack, tone and measured performance. Free prompts + metadata."),
 ]
 
 
 def load(name: str) -> list[dict]:
     return json.loads((SOURCES / name / "manifest.json").read_text(encoding="utf-8"))
+
+
+def load_file(name: str, filename: str) -> list[dict]:
+    return json.loads((SOURCES / name / filename).read_text(encoding="utf-8"))
 
 
 def rel(link_path: str, name: str) -> str:
@@ -74,7 +79,8 @@ def index_pinui() -> None:
 
 
 def index_threeui() -> None:
-    rows = load("threeui")
+    # WHY: the site catalogue (961 item pages) lives in manifest-site.json; manifest.json holds the 43 components.
+    rows = load_file("threeui", "manifest-site.json")
     groups = defaultdict(list)
     for row in rows:
         groups[row["category"]].append(row)
@@ -118,7 +124,7 @@ def index_lucianlabs() -> None:
         groups[row["category"]].append(row)
     out = head(
         "lucianLabs — index", len(rows), 4,
-        "MIT elements with working code, theme tokens and a runnable demo. 400/400 matches the upstream repo.",
+        "MIT elements with working code, theme tokens and a runnable demo.",
         "\nEvery prompt is ready to paste; `demos/...html` opens in a browser. Tokens live in `tokens.css`.\n",
     )
     for cat, items in sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])):
@@ -180,34 +186,32 @@ GETLAYERS_GROUPS = [
 
 
 def index_getlayers() -> None:
-    rows = load("getlayers")
+    # WHY: index.json holds every public route (1,374); manifest.json only the 892 rows that have an ITEM.md.
+    rows = load_file("getlayers", "index.json")
     groups = defaultdict(list)
     for row in rows:
         groups[row.get("category") or "—"].append(row)
     out = head(
         "GetLayers — index", len(rows), 6,
         "Five libraries of immersive web work: templates, 3D scenes, sections, backgrounds, gradients.",
-        "\n`ITEM.md` carries the art direction, stack, variants, frame timings and Lighthouse scores; "
-        "`prompts/` holds the free prompts verbatim. Premium prompts are not in this archive.\n",
+        "\nEvery public route is listed with its link and preview status. Rows that have a page in this "
+        "archive also carry `ITEM.md` (art direction, stack, variants, frame timings, Lighthouse scores). "
+        "`prompts/` holds the free prompts verbatim. Premium and gated content is not in this archive.\n",
     )
-    out += "\n| Library | Items | Free |\n|---|---:|---:|\n"
-    for key, label in GETLAYERS_GROUPS:
-        items = groups.get(key, [])
+    out += "\n| Library | Items | Free |\n|---|---|---:|\n"
+    for cat, items in sorted(groups.items(), key=lambda kv: -len(kv[1])):
         free = sum(1 for row in items if row.get("tier") == "Free")
-        out += f"| {label.split(' — ')[0]} | {len(items)} | {free} |\n"
-    for key, label in GETLAYERS_GROUPS:
-        items = groups.get(key, [])
-        if not items:
-            continue
+        out += f"| {cat} | {len(items)} | {free} |\n"
+    for cat, items in sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])):
         out += (
-            f"\n## {label} ({len(items)})\n\n"
-            "| Title | Tone | Tier | Likes | Brief |\n|---|---|---|---:|---|\n"
+            f"\n## {cat} ({len(items)})\n\n"
+            "| Title | Tier | Preview | Page |\n|---|---|---|---|\n"
         )
-        for row in sorted(items, key=lambda r: -(r.get("likes") or 0)):
-            link = rel(row["path"], "getlayers")
+        for row in sorted(items, key=lambda r: (r.get("title") or "").lower()):
+            page = row.get("page_url") or row.get("url") or ""
             out += (
-                f"| {row['title']} | {row.get('tone', '—')} | {row.get('tier', '—')} | "
-                f"{row.get('likes', 0)} | [`{link.split('/')[-2]}`]({link}) |\n"
+                f"| {row['title']} | {row.get('tier', '—')} | {row.get('video_status', '—')} | "
+                f"[link]({page}) |\n"
             )
     write(SOURCES / "getlayers/INDEX.md", out)
 
@@ -363,6 +367,13 @@ def main() -> int:
         index_getlayers,
         index_getlayers_media,
     ]
+    names = [arg.strip().lower() for arg in sys.argv[1:]]
+    if names:
+        # WHY: `sources/README.md` and `llms.txt` are maintained by hand; rebuilding one index must not rewrite them.
+        for job in jobs:
+            if job.__name__.removeprefix("index_") in names:
+                job()
+        return 0
     print("Generating source indexes…")
     for job in jobs:
         job()

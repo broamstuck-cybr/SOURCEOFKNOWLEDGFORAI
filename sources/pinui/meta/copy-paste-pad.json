@@ -12,6 +12,7 @@
  "stageDark": "#0f0f11",
  "fill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A 3-D aluminium macro pad whose ⌘C and ⌘V copy and paste the theme.",
  "blurb": "Three keys — cmd, C and V — on a machined aluminium plate, rendered live with three.js's WebGPU renderer. ⌘C copies the current theme; switch it, and ⌘V pastes the copied one back. The keys travel on springs and click, and when the theme flips the one key light sweeps across the back of the pad from a warm sun to a cool moon, dragging the shadow with it.",
  "highlights": [
@@ -23,7 +24,7 @@
  "dependencies": [
   "three@^0.186.1"
  ],
- "usage": "import CopyPastePad from \"@/components/library/CopyPastePad\";\n\n<CopyPastePad theme={theme} onThemeChange={setTheme} sound />",
+ "usage": "import CopyPastePad from \"@/components/pinui/CopyPastePad\";\n\n<CopyPastePad theme={theme} onThemeChange={setTheme} sound />",
  "props": [
   {
    "name": "theme",

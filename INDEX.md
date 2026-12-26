@@ -1,10 +1,18 @@
 # INDEX
 
-Auto-generated entry point for the archive. Last build: 2026-11-24.
+Auto-generated entry point for the archive. Last build: 2026-12-26.
 
-['| Folder | Items | What it is |', '|---|---:|---|', '| `sources/codefronts/` | 5,047 | MIT components/layouts/navigation/motion/snippets, one prompt per page |', '| `sources/lucianlabs/` | 480 | MIT UI elements with runnable demos (0 interface, 0 animation) |', '| `sources/motionsites/` | 354 free | Index + official links; 321 existing prompt files kept; media local-only |', '| `sources/pinui/` | 42 | MIT registry items + code (31 components, 11 Blocx); clips local-only |', '| `sources/threeui/` | 43 components | MIT Community source; 2,470 site routes indexed |', '| `sources/getlayers/` | 966 | Public layer index, 861 previews verified, 69 gradient previews gated |', '| `sources/skills/` | 2 skills | MIT agent skills (MotionSites Web Builder, Lucian UX/UI) |']
+| Folder | Items | What it is |
+|---|---:|---|
+| `sources/codefronts/` | 5,089 | MIT components/layouts/navigation/motion/snippets, one prompt per page |
+| `sources/lucianlabs/` | 480 | MIT UI elements with runnable demos in 27 collections |
+| `sources/motionsites/` | 440 free | Index + official links; 321 existing prompt files kept; media local-only |
+| `sources/pinui/` | 52 | MIT registry items + code (41 components, 11 Blocx); clips local-only |
+| `sources/threeui/` | 43 components | MIT Community source; 2,483 site routes (961 item pages) indexed |
+| `sources/getlayers/` | 1,374 | Public layer index, 1,268 previews verified, 69 gradient previews gated |
+| `sources/skills/` | 8 entries (4 copied skills, 4 link-only entries) | MIT agent skills (motionsites-web-builder, cinematic-scroll-websites, walk-in, lucian-uxui) plus 4 link-only entries |
 
-**Public reference items: 6,932**
+**Public reference items: 7,478**
 (MotionSites-only prompt files already in the tree: 321.)
 
 ## Start here

@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sources" / "codefronts"
 SITEMAP = "https://codefronts.com/sitemap-0.xml"
 SECTIONS = ("components", "motion", "navigation", "layouts", "snippets", "design-styles")
-UA = "SOURCEOFKNOWLEDGFORAI/1.0 (learning archive; +https://github.com/anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI)"
+UA = "SOURCEOFKNOWLEDGFORAI/1.0 (learning archive; +https://github.com/broamstuck-cybr/SOURCEOFKNOWLEDGFORAI)"
 
 RAW_RE = re.compile(r'<pre class="dp-raw"[^>]*>(.*?)</pre>', re.S)
 AI_RE = re.compile(r'<pre class="dp-ai-preview"[^>]*>(.*?)</pre>', re.S)

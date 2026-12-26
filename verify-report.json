@@ -1,6 +1,6 @@
 {
   "codefronts": {
-    "rows": 5047,
+    "rows": 5089,
     "missing": 0
   },
   "lucianlabs": {
@@ -9,12 +9,12 @@
     "bad_frontmatter": 0
   },
   "pinui": {
-    "items": 42,
-    "components": 31,
+    "items": 52,
+    "components": 41,
     "blocx": 11,
     "registry_missing": 0,
     "code_missing": 0,
-    "local_clip_missing": 0
+    "local_clip_missing": 41
   },
   "threeui": {
     "components": 43,
@@ -23,29 +23,29 @@
     "hash_mismatch": 0
   },
   "motionsites": {
-    "index": 826,
-    "free": 354,
+    "index": 985,
+    "free": 440,
     "prompt_files": 321,
     "video_kinds": {
-      "image": 167,
-      "none": 126,
-      "video": 526,
-      "hls": 5,
+      "image": 166,
+      "none": 125,
+      "video": 688,
+      "hls": 4,
       "other": 2
     }
   },
   "getlayers": {
-    "routes_indexed": 966,
+    "routes_indexed": 1374,
     "video_status": {
-      "ok": 861,
+      "ok": 1268,
       "gated": 69,
-      "none": 36
+      "none": 37
     },
     "duplicate_ids": 0
   },
   "skills": {
-    "entries": 6,
-    "files": 20
+    "entries": 8,
+    "files": 39
   },
   "errors": []
 }

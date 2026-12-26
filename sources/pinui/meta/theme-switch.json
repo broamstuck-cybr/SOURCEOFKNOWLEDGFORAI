@@ -10,7 +10,8 @@
  "clipStage": "#141414",
  "stageDark": "#141414",
  "fill": true,
- "isNew": true,
+ "isNew": false,
+ "isDrop": false,
  "tagline": "A theme toggle that rains, drips or sets off fireworks to change the theme.",
  "blurb": "A square button with a moon on the light face and a sun on the dark one, and a picker for how it switches. Droplet drops a bead of the next theme onto the icon that splashes and floods out from where it landed. Rain brings a shower that leaves spreading puddles until the whole scene is wet. Diwali sends rockets out from behind the button that burst and bloom into dots until they cover everything, with a whistle, a boom and a crackle.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Synthesised fireworks"
  ],
  "dependencies": [],
- "usage": "import ThemeSwitch from \"@/components/library/ThemeSwitch\";\n\n<ThemeSwitch theme={theme} onThemeChange={setTheme} defaultEffect=\"rain\" />",
+ "usage": "import ThemeSwitch from \"@/components/pinui/ThemeSwitch\";\n\n<ThemeSwitch theme={theme} onThemeChange={setTheme} defaultEffect=\"rain\" />",
  "props": [
   {
    "name": "theme",

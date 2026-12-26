@@ -12,6 +12,7 @@
  "spill": true,
  "stageDark": "#060606",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A thermal dial that undulates with heat and rolls through the seasons.",
  "blurb": "Grab the dial and drag: 96 radial ticks undulate with a travelling wave and trailing comet while the needle sweeps. The season title staggers through a blur, the numbers roll per digit, and the ambient wash breathes with dynamic temperature gradient colors.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Dynamic heat wash",
   "Drag or scroll to dial"
  ],
- "usage": "import ThermalDial from \"@/components/library/ThermalDial\";\n\n<ThermalDial defaultValue={38} theme=\"dark\" onChange={(value, season) => console.log(value, season)} />",
+ "usage": "import ThermalDial from \"@/components/pinui/ThermalDial\";\n\n<ThermalDial defaultValue={38} theme=\"dark\" onChange={(value, season) => console.log(value, season)} />",
  "props": [
   {
    "name": "defaultValue",

@@ -19,7 +19,7 @@ BASE = "https://lucianlabs.dev"
 PAGE = f"{BASE}/en/uxui-prompt/"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sources" / "lucianlabs"
-UA = "SOURCEOFKNOWLEDGFORAI/1.0 (learning archive; +https://github.com/anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI)"
+UA = "SOURCEOFKNOWLEDGFORAI/1.0 (learning archive; +https://github.com/broamstuck-cybr/SOURCEOFKNOWLEDGFORAI)"
 HANGUL = re.compile(r"[ㄱ-ㆎ가-힣]")
 ESCAPES = {"n": "\n", "t": "\t", "r": "\r", "'": "'", '"': '"', "\\": "\\", "/": "/"}
 

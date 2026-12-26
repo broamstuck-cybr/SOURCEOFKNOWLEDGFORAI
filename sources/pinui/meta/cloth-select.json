@@ -1,0 +1,84 @@
+{
+ "slug": "cloth-select",
+ "category": "controls",
+ "name": "Cloth Select",
+ "clip": "/clips/loop/cloth-select.mp4",
+ "poster": "/clips/loop/cloth-select.jpg",
+ "sound": false,
+ "zoom": 1,
+ "stage": "#fafafa",
+ "stageDark": "#0b0c10",
+ "clipStage": "#090a0f",
+ "spill": true,
+ "isNew": true,
+ "isDrop": false,
+ "tagline": "A select whose menu falls out of the trigger like a sheet of cloth, and stretches when you pull it.",
+ "blurb": "Open it and the menu tumbles out of the trigger bunched like an accordion, swings, and settles flat into an ordinary list. Close it and the sheet is yanked back up into the trigger. Once it is open, press anywhere on the menu and drag: the fabric stretches toward your hand from its pinned top edge, then recoils and wobbles flat when you let go.",
+ "highlights": [
+  "Real cloth physics",
+  "Grab and stretch it",
+  "Pixel-exact hand-off",
+  "A full listbox underneath"
+ ],
+ "usage": "import ClothSelect from \"@/components/pinui/ClothSelect\";\n\n<ClothSelect options={[\"Small\", \"Medium\", \"Large\"]} onChange={setSize} />",
+ "props": [
+  {
+   "name": "options",
+   "type": "string[]",
+   "fallback": "age ranges",
+   "note": "The choices, as labels. Six fit without scrolling; more scroll inside the menu."
+  },
+  {
+   "name": "placeholder",
+   "type": "string",
+   "fallback": "\"Select your age range\"",
+   "note": "What the trigger reads before a choice, and the list's accessible name."
+  },
+  {
+   "name": "defaultValue",
+   "type": "string | null",
+   "fallback": "null",
+   "note": "The option selected when it mounts."
+  },
+  {
+   "name": "onChange",
+   "type": "(value: string) => void",
+   "note": "Called with the option picked."
+  },
+  {
+   "name": "onOpenChange",
+   "type": "(open: boolean) => void",
+   "note": "Called as the menu opens and closes."
+  },
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"light\"",
+   "note": "Zinc on white, or on near-black. The cloth is painted from the same styles, so it matches either."
+  }
+ ],
+ "files": [
+  {
+   "name": "ClothSelect.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "cloth-select-engine.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "cloth-select.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The menu is a Verlet cloth: a grid of points pinned along its top edge, with a rigid weft so it keeps its width and a warp that resists only stretching, so it can bunch and crumple but never sag longer than it is. It opens folded like an accordion under the trigger and falls under gravity with a gentle pull back toward flat; it closes with gravity turned upside down. The physics runs in fixed 1/120s steps against the wall clock, so a slow frame never stretches the motion.",
+   "What falls is the real menu. Just before it moves, the live panel is rasterised from its computed styles — the same fonts, colours, radii and scroll position — onto a WebGL mesh lit by its own folds, so the moment it lands flat the canvas hides and the ordinary list underneath takes over in the same frame. Moving the cursor through the falling sheet pushes it like wind.",
+   "Underneath it is a plain listbox: arrows, Home and End, Page keys, type-ahead, Enter to pick and Escape to close, and any key or click mid-fall snaps it flat. On a touch screen a vertical swipe scrolls the list and a sideways drag grabs the cloth. Without WebGL, or with reduced motion, it simply opens and closes."
+  ]
+ },
+ "origin": {
+  "label": "Folder · Drop down"
+ }
+}

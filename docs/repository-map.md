@@ -16,7 +16,7 @@
 ```
 sources/codefronts/
 ├── README.md
-├── manifest.json                 # 5,047 rows
+├── manifest.json                 # 5,089 rows
 ├── components/<category>/<slug>.md
 ├── motion/<category>/<slug>.md
 ├── navigation/<category>/<slug>.md
@@ -34,12 +34,13 @@ description, the HTML/CSS/JS blocks and the `Source:` line.
 ```
 sources/lucianlabs/
 ├── README.md
-├── manifest.json                 # 400 rows
+├── manifest.json                 # 480 rows
 ├── catalog.json                  # original Korean/English metadata
 ├── tokens.css                    # --ux-* light/dark tokens
 ├── prompts/
-│   ├── interface/001-...md       # 200 items
-│   └── animation/201-...md       # 200 items
+│   ├── interface/001-...md       # 200 prompts
+│   ├── animation/201-...md       # 200 prompts
+│   └── <collection>/001-...md    # 80 prompts in 25 more collections
 └── demos/
     ├── interface/001-....html    # runnable standalone demo
     └── animation/201-....html
@@ -55,7 +56,7 @@ in the top-right corner.
 sources/motionsites/
 ├── README.md
 ├── manifest.json                 # 321 free prompts
-├── catalog.json                  # 772 public entries, `is_free` marks access
+├── catalog.json                  # 985 public entries, `is_free` marks access
 └── prompts/<category>/<id>.md
 ```
 

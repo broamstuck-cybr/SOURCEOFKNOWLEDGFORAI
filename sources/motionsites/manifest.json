@@ -1103,7 +1103,8 @@
   "prompt_chars": 60067,
   "section_names": [
    "HTML Code"
-  ]
+  ],
+  "upstream_status": "removed"
  },
  {
   "id": "outfit-builder",
@@ -3009,7 +3010,8 @@
   "prompt_chars": 31503,
   "section_names": [
    "HTML Code"
-  ]
+  ],
+  "upstream_status": "removed"
  },
  {
   "id": "vasari-vhs-hero",

@@ -50,6 +50,24 @@ def main() -> int:
         }
     )
 
+    for skill_id in ("cinematic-scroll-websites", "walk-in"):
+        skill = REPOS / "claude-skill" / "plugins" / "motionsites-web-builder" / "skills" / skill_id
+        target = OUT / skill_id
+        if target.exists():
+            shutil.rmtree(target)
+        count = copy_tree(skill, target, {"examples", "media"})
+        shutil.copy2(REPOS / "claude-skill" / "LICENSE", target / "LICENSE")
+        rows.append(
+            {
+                "id": skill_id,
+                "repo": "Motionsites-AI/claude-skill",
+                "url": "https://github.com/Motionsites-AI/claude-skill",
+                "license": "MIT (repo LICENSE names the cinematic scroll and walk-in skills); examples/media excluded",
+                "files_copied": count,
+                "path": str(target.relative_to(ROOT)),
+            }
+        )
+
     lucian = REPOS / "lucian-uxui-skill" / "skills" / "lucian-uxui"
     target = OUT / "lucian-uxui"
     if target.exists():

@@ -16,6 +16,7 @@
  "spill": true,
  "stageDark": "#050506",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A file drop zone that turns into a magnetic black hole.",
  "blurb": "Carry a file over it and the paper dims into ink: eight dashed rings fall into a tunnel that bends toward your pointer while debris spirals in from the rim. Drop it and the hole swallows the file, flashes back to paper and stacks its rings into an upload pill, with a spinner that turns into a drawn check.",
  "highlights": [
@@ -24,7 +25,7 @@
   "Rings stack into a pill",
   "Real files or a demo file"
  ],
- "usage": "import DynamicDropZone from \"@/components/library/DynamicDropZone\";\n\n<DynamicDropZone theme=\"light\" onDrop={(files) => console.log(files)} />",
+ "usage": "import DynamicDropZone from \"@/components/pinui/DynamicDropZone\";\n\n<DynamicDropZone theme=\"light\" onDrop={(files) => console.log(files)} />",
  "props": [
   {
    "name": "theme",

@@ -9,7 +9,8 @@
  "stage": "#ececef",
  "clipStage": "#ececef",
  "stageDark": "#0b0b0d",
- "isNew": true,
+ "isNew": false,
+ "isDrop": false,
  "tagline": "A centred search bar that rises and morphs open into a card of recent searches.",
  "blurb": "A small search pill with a ⌘K hint, resting in the middle of the stage. Focus it and it rises as the same surface grows into a card: a panel of recent searches unfolds under it, each with its own drawn tile, and a row of category chips below. One sheet glides between the rows under the pointer, a trash button slides in with a tooltip, and the chip count rolls as you remove them.",
  "highlights": [
@@ -18,7 +19,7 @@
   "One gliding hover sheet",
   "Rolling chip count"
  ],
- "usage": "import SearchCard from \"@/components/library/SearchCard\";\n\n<SearchCard theme={theme} corner={26} rows={3} />",
+ "usage": "import SearchCard from \"@/components/pinui/SearchCard\";\n\n<SearchCard theme={theme} corner={26} rows={3} />",
  "props": [
   {
    "name": "theme",

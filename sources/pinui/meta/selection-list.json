@@ -10,6 +10,7 @@
  "clipStage": "#f6f4f1",
  "stageDark": "#221f20",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A single-choice list whose halves snap together like magnets.",
  "blurb": "Each row is a coloured swatch and a grey label held a few pixels apart. Pick one and the two halves accelerate into each other, recoil a hair on contact and settle, the colour wiping across the label the moment they touch. Pick another and the old one's colour leaves through the right before its halves spring apart.",
  "highlights": [
@@ -18,7 +19,7 @@
   "Wipes out through the right",
   "Arrow keys and Escape"
  ],
- "usage": "import SelectionList from \"@/components/library/SelectionList\";\n\n<SelectionList theme={theme} onChange={(index) => console.log(index)} />",
+ "usage": "import SelectionList from \"@/components/pinui/SelectionList\";\n\n<SelectionList theme={theme} onChange={(index) => console.log(index)} />",
  "props": [
   {
    "name": "theme",

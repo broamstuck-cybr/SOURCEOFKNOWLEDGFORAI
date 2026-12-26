@@ -17,11 +17,12 @@ from pathlib import Path
 
 import httpx
 
+from motionsites_key import api_headers, load_key
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sources" / "motionsites"
 SUPABASE = "https://mjofeydconwqhnyyylsd.supabase.co"
-PUBLIC_KEY = "sb_publishable_m58T-CGj4u5RoaWo2-1ILw_meZ7yjDk"
-UA = "SOURCEOFKNOWLEDGFORAI/1.0 (learning archive; +https://github.com/anhtuantran0512-cyber/SOURCEOFKNOWLEDGFORAI)"
+UA = "SOURCEOFKNOWLEDGFORAI/1.0 (learning archive; +https://github.com/broamstuck-cybr/SOURCEOFKNOWLEDGFORAI)"
 
 
 def slugify(value: str) -> str:
@@ -29,8 +30,8 @@ def slugify(value: str) -> str:
     return value or "uncategorized"
 
 
-def headers() -> dict:
-    return {"apikey": PUBLIC_KEY, "Authorization": f"Bearer {PUBLIC_KEY}", "User-Agent": UA}
+async def headers(client: httpx.AsyncClient) -> dict:
+    return api_headers(await load_key(client), UA)
 
 
 async def fetch_catalog(client: httpx.AsyncClient) -> list[dict]:
@@ -41,7 +42,7 @@ async def fetch_catalog(client: httpx.AsyncClient) -> list[dict]:
             "order": "sort_order.asc",
             "limit": "2000",
         },
-        headers=headers(),
+        headers=await headers(client),
     )
     response.raise_for_status()
     return response.json()
@@ -53,7 +54,7 @@ async def fetch_prompt(client: httpx.AsyncClient, prompt_id: str, retries: int =
             response = await client.post(
                 f"{SUPABASE}/functions/v1/get-prompt",
                 json={"prompt_id": prompt_id},
-                headers={**headers(), "Content-Type": "application/json"},
+                headers={**await headers(client), "Content-Type": "application/json"},
             )
             if response.status_code == 200:
                 data = response.json()

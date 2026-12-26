@@ -23,7 +23,7 @@ content were found and deliberately **not** used.
 
 | Repo | Use in archive |
 |---|---|
-| `shadcn-labs/Pin-UI` | 42 registry items, 98 code files, MIT component code |
+| `shadcn-labs/Pin-UI` | 52 registry items, 152 code files, MIT component code |
 | `MengTo/threeui` | 43 Community components with full source, MIT |
 | `Seokwoooo/lucian-uxui-prompt` | 480 MIT prompts + 480 runnable demos |
 | `Seokwoooo/lucian-uxui` | MIT agent skill (3 files) |

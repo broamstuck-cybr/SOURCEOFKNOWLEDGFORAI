@@ -1,0 +1,108 @@
+{
+ "slug": "unfold",
+ "category": "cards",
+ "name": "Unfold",
+ "clip": "/clips/loop/unfold.mp4",
+ "poster": "/clips/loop/unfold.jpg",
+ "sound": false,
+ "zoom": 1,
+ "stage": "#e9e6dc",
+ "clipStage": "#17141f",
+ "fill": true,
+ "isNew": true,
+ "isDrop": false,
+ "tagline": "A paper pop-up book of Minecraft worlds that folds open, room by room.",
+ "blurb": "Open the cover and four rooms fold out one at a time, each a little papercraft diorama: tiled block walls, a block floor, and voxel builds that rise out of the page as the room comes to the front. There are two books — Biomes, with the Plains, a Desert, a Snowy Taiga and a Cherry Grove, and Portals, from a lit nether portal through the Nether and the End to the Deep Dark.",
+ "highlights": [
+  "A real pop-up mechanism",
+  "Two books, eight rooms",
+  "Drawn entirely in code",
+  "Drag, arrows or hotbar"
+ ],
+ "dependencies": [
+  "three",
+  "@react-three/fiber",
+  "@react-three/drei"
+ ],
+ "usage": "import Unfold from \"@/components/pinui/Unfold\";\n\n<Unfold fill />",
+ "props": [
+  {
+   "name": "defaultBook",
+   "type": "\"biomes\" | \"portals\"",
+   "fallback": "\"biomes\"",
+   "note": "The book on the table when it mounts. The other one bakes quietly while you look at the first."
+  },
+  {
+   "name": "fill",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Take the container's whole box. Without it the scene is 600px tall."
+  }
+ ],
+ "files": [
+  {
+   "name": "Unfold.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-book.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-fold.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-worlds.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-blocks.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-pixel.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-voxel.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-sketch.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-paper.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-textures.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-dragon.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold-model.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "unfold.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "It is a real pop-up mechanism, worked out in code. Every page hinges on one spine, and two neighbouring pages make a room. The room in front always opens to a right angle; the rest of the half circle is shared out between the others, the nearest getting the most, so far rooms fold flat into stacks on either side, and turning to the next room just moves which one gets the 90°.",
+   "Each floor is a square of paper creased on its diagonal, one half glued to each wall. At 90° it lies flat; as the walls close the crease rises like a tent; shut, it stands straight up between the pages. Nothing animates it by hand: the crease's tip is simply the point that stays the right distance from both walls. The builds stand up only once their room is fully open, and fold flat again the moment it starts to close — a page turn waits for them.",
+   "There are no images. The 16×16 block textures, the voxel builds — down to an ender dragon with moving joints — and both books are drawn in code as it mounts, in small chunks so nothing stalls, and every surface starts as ink line art and washes with colour as its room comes to the front. Drag sideways or use the arrows, the hotbar, the arrow keys or 1–4; Enter opens it, Escape closes it and M swaps books, while it has focus. Off screen, it stops drawing."
+  ],
+  "fromPinterest": false
+ },
+ "origin": {
+  "label": "unfold by Dakshi (MIT)",
+  "href": "https://github.com/Dksie09/unfold"
+ }
+}

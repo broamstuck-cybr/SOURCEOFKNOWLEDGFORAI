@@ -1,0 +1,83 @@
+{
+ "slug": "ai-range-control",
+ "category": "christmas",
+ "name": "AI Range Control",
+ "clip": "/clips/loop/ai-range-control.mp4",
+ "poster": "/clips/loop/ai-range-control.jpg",
+ "sound": false,
+ "zoom": 1.01,
+ "stage": "#d5dfed",
+ "stageDark": "#0b0c0f",
+ "clipStage": "#0b0c0f",
+ "spill": true,
+ "isNew": false,
+ "isDrop": true,
+ "tagline": "Which model, and how hard it should think.",
+ "blurb": "A slider with one stop for each effort level the chosen model has. The track warms as the effort goes up, and Max is another register entirely: a gradient, a pass of light and a constellation gathering at the thumb. The name above it opens a menu of models.",
+ "highlights": [
+  "A stop per level",
+  "Effort reads as heat",
+  "Max has its own light",
+  "Full keyboard support"
+ ],
+ "usage": "import AIRangeControl from \"@/components/pinui/AIRangeControl\";\n\n<AIRangeControl theme={theme} onChange={({ model, level }) => save(model.id, level)} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Frosted white, or near-black. Both use Pin UI's crimson."
+  },
+  {
+   "name": "defaultModelId",
+   "type": "string",
+   "fallback": "\"claude-opus-5-5\"",
+   "note": "The model selected when it mounts, by its id in ai-range-control-models.ts."
+  },
+  {
+   "name": "onChange",
+   "type": "(value: { model: Model; level: number }) => void",
+   "note": "Called with the model and the level's index, on mount and on every change."
+  }
+ ],
+ "files": [
+  {
+   "name": "AIRangeControl.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "ai-range-control-track.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "ai-range-control-max.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "ai-range-control-menu.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "ai-range-control-logos.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "ai-range-control-models.ts",
+   "lang": "tsx"
+  },
+  {
+   "name": "ai-range-control.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The thumb is held to the track: grab it anywhere and it follows from where you took it, let go and it settles on the nearest stop without overshooting. Changing the model re-spaces the stops and keeps your level by name where the new model has it, or by its place along the range where it does not.",
+   "The slider takes the arrows, Home and End, and moves at once under the keyboard. The menu takes the same keys, type-ahead by model or maker, Enter to pick and Escape to close. Every model, its levels and the colours they are drawn in are one list in ai-range-control-models.ts."
+  ],
+  "fromPinterest": false
+ },
+ "origin": {
+  "label": "Christmas drop"
+ }
+}

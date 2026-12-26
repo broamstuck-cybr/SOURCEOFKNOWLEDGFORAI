@@ -6,8 +6,8 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 ## 1. CodeFronts — `sources/codefronts/`
 
 - Source: <https://codefronts.com/>
-- Collected: 5,047 public component pages (live demo + code + built-in "AI prompt" block).
-  The sitemap currently lists exactly 5,047 item URLs; the manifest matches it one-to-one.
+- Collected: 5,089 public component pages (live demo + code + built-in "AI prompt" block).
+  The sitemap currently lists exactly 5,089 item URLs; the manifest matches it one-to-one.
 - License: each archived prompt keeps the site's own line: **"MIT licensed."**
 - Preserved per file: source URL, title, section, category, description, full prompt.
 
@@ -22,7 +22,7 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 ## 3. MotionSites AI — `sources/motionsites/`
 
 - Source: <https://motionsites.ai/>
-- Public listing: 826 rows; **354** are flagged free.
+- Public listing: 985 rows; **440** are flagged free.
 - Rights: prompts and media remain © MotionSites and their authors. The official skill licence says
   they "may not resell or redistribute them as a prompt or media collection."
 - The repository keeps the previously collected 321 free prompt files unchanged. Newly downloaded
@@ -35,7 +35,7 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 ## 4. Pin UI — `sources/pinui/`
 
 - Source: <https://www.pinui.xyz/> and <https://github.com/shadcn-labs/Pin-UI>
-- Collected: 42 official shadcn registry items (31 components + 11 Blocx) and the 98 code files inside
+- Collected: 52 official shadcn registry items (41 components + 11 Blocx) and the 152 code files inside
   them, plus page metadata and the exact demo-clip URL.
 - License: components are **MIT** under the site Terms (2026-09-22). The Terms explicitly exclude
   "any photograph or recording used to demonstrate a component", so demo MP4/WebP files are **not**
@@ -45,14 +45,14 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 
 - Source: <https://threeui.com/> and <https://github.com/MengTo/threeui>
 - Collected: all **43** Community components with their complete working files (160 files), extracted
-  from the upstream `public/source-code.json`, plus a 2,470-route site index.
+  from the upstream `public/source-code.json`, plus a 2,483-route site index.
 - License: **MIT**. Full text: [`LICENSES/threeui-MIT.txt`](LICENSES/threeui-MIT.txt).
 - Catalogue thumbnails and preview videos are hosted by threeui.com and are **not** MIT
   (`ASSET-LICENSES.md`); they are linked, never copied.
 
 ## 6. GetLayers — `sources/getlayers/`
 
-- Source: <https://www.getlayers.ai/> (966 `/layer/` routes).
+- Source: <https://www.getlayers.ai/> (1,374 `/layer/` routes).
 - Collected: public metadata for each layer, plus the page's own preview video URL and poster URL.
 - Rights: the library is a paid product with no public redistribution licence. Prompts and source are
   account/premium gated; none were fetched or bypassed. Preview media and hashes stay under
@@ -62,6 +62,8 @@ original attribution next to every file. Nothing here is sold, relicensed or pre
 
 - `motionsites-web-builder`: MIT instructions only (15 files). Its `examples/` and `media/` folders are
   excluded by the upstream licence and are not copied.
+- `cinematic-scroll-websites` (14 files) and `walk-in` (3 files): MIT instructions only, named in the
+  same upstream licence; `examples/` and `media/` are not copied.
 - `lucian-uxui`: MIT (3 files).
 - GetLayers plugin: no licence; linked in `manifest.json`, not copied.
 

@@ -10,7 +10,8 @@
  "clipStage": "#0e0e10",
  "stageDark": "#0e0e10",
  "fill": true,
- "isNew": true,
+ "isNew": false,
+ "isDrop": false,
  "tagline": "A story card that scrolls in place and morphs into a liquid-glass reader.",
  "blurb": "A small page of a story, set in a serif under a progressive blur at both edges, that you can scroll right there on the card. Press Open and the card's own surface grows into a frosted glass reader, already on the passage you were reading, with those lines flashing once so the eye finds its place. The close button and the toolbar are real liquid glass that bends the light drifting behind them; the type steps up and down without losing your place, and it folds back into the card.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Refracting liquid glass",
   "Type size keeps your place"
  ],
- "usage": "import ReaderCard from \"@/components/library/ReaderCard\";\n\n<ReaderCard theme={theme} onOpenChange={(open) => console.log(open)} />",
+ "usage": "import ReaderCard from \"@/components/pinui/ReaderCard\";\n\n<ReaderCard theme={theme} onOpenChange={(open) => console.log(open)} />",
  "props": [
   {
    "name": "theme",

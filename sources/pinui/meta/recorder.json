@@ -11,6 +11,7 @@
  "stageDark": "#363636",
  "clipStage": "#363636",
  "isNew": false,
+ "isDrop": false,
  "tagline": "A voice recorder with a waveform that scrolls under the playhead.",
  "blurb": "Record, pause, save, play back and scrub, on a dark card with a superellipse outline. The waveform is a fixed pool of bars driven by one frame loop, fading into progressive glass at both edges, and every key presses with real travel and a synthesised click. No microphone: the signal is generated, so it works anywhere.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Rolling timer",
   "Light and dark"
  ],
- "usage": "import Recorder from \"@/components/library/Recorder\";\n\n<Recorder size={360} theme=\"dark\" onSave={(seconds) => console.log(seconds)} />",
+ "usage": "import Recorder from \"@/components/pinui/Recorder\";\n\n<Recorder size={360} theme=\"dark\" onSave={(seconds) => console.log(seconds)} />",
  "props": [
   {
    "name": "size",

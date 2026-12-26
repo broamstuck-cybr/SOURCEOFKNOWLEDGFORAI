@@ -8,6 +8,22 @@
   "path": "sources/skills/motionsites-web-builder"
  },
  {
+  "id": "cinematic-scroll-websites",
+  "repo": "Motionsites-AI/claude-skill",
+  "url": "https://github.com/Motionsites-AI/claude-skill",
+  "license": "MIT (repo LICENSE names the cinematic scroll and walk-in skills); examples/media excluded",
+  "files_copied": 14,
+  "path": "sources/skills/cinematic-scroll-websites"
+ },
+ {
+  "id": "walk-in",
+  "repo": "Motionsites-AI/claude-skill",
+  "url": "https://github.com/Motionsites-AI/claude-skill",
+  "license": "MIT (repo LICENSE names the cinematic scroll and walk-in skills); examples/media excluded",
+  "files_copied": 3,
+  "path": "sources/skills/walk-in"
+ },
+ {
   "id": "lucian-uxui",
   "repo": "Seokwoooo/lucian-uxui",
   "url": "https://github.com/Seokwoooo/lucian-uxui",

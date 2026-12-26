@@ -11,7 +11,7 @@ old report wrong.
 
 | What | Where |
 |---|---|
-| 826 public catalogue rows with official links | [`index.json`](index.json) |
+| 985 public catalogue rows with official links | [`index.json`](index.json) |
 | Video/image classification per row | `index.json` → `video_kind` |
 | Free prompts (existing collection, unchanged) | [`prompts/`](prompts/) |
 | Media + refreshed free prompts (local only) | `_local_archive/motionsites/` |
@@ -32,3 +32,9 @@ repository also contains two notices against mirrors of this library (May and
 September 2026). Newly downloaded media and refreshed free prompts are therefore
 kept under `_local_archive/motionsites/` and are not added to the public tree. The
 earlier 321 prompt files remain untouched, as requested; they carry the same risk.
+
+## Known limits on 2026-12-26
+
+- 121 free items are listed in `index.json` without a prompt file; no prompt files were fetched for them.
+- The 2 rows marked `upstream_status: "removed"` (`look-circle`, `sea-ring`) are no longer listed upstream and are kept with their prompt files.
+- One newer free item (`window-walk-in-tower`) appeared after collection and is not in `index.json` yet.

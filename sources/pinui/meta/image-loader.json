@@ -1,0 +1,86 @@
+{
+ "slug": "image-loader",
+ "category": "christmas",
+ "name": "Image Loader",
+ "clip": "/clips/loop/image-loader.mp4",
+ "poster": "/clips/loop/image-loader.jpg",
+ "sound": false,
+ "zoom": 1.01,
+ "stage": "#d5dfed",
+ "stageDark": "#0b0c0f",
+ "clipStage": "#0b0c0f",
+ "replay": true,
+ "isNew": false,
+ "isDrop": true,
+ "tagline": "A picture being generated, from noise to focus.",
+ "blurb": "A checkerboard of tiny squares idles under a diagonal sweep while the prompt is read, then takes on colour from the middle outward, coarse shapes first and detail after. At the end the gaps close and the mosaic hands over to the real photograph through a blur that tightens into focus.",
+ "highlights": [
+  "Coarse to fine",
+  "Every square on the pixel",
+  "Focuses, never pops",
+  "Pauses with the tab"
+ ],
+ "usage": "import ImageLoader from \"@/components/pinui/ImageLoader\";\n\n<ImageLoader src={image.url} alt={image.prompt} theme={theme} />",
+ "props": [
+  {
+   "name": "theme",
+   "type": "\"light\" | \"dark\"",
+   "fallback": "\"dark\"",
+   "note": "Frosted white, or near-black. Both use Pin UI's crimson."
+  },
+  {
+   "name": "src",
+   "type": "string",
+   "fallback": "\"/library/generated.jpg\"",
+   "note": "The finished picture, cropped to 300 by 340. From another origin it needs CORS headers, or it resolves in grey."
+  },
+  {
+   "name": "alt",
+   "type": "string",
+   "fallback": "the sample's",
+   "note": "Read out once the picture is in."
+  },
+  {
+   "name": "durationMs",
+   "type": "number",
+   "fallback": "8000",
+   "note": "How long the pixels take to resolve once the picture has loaded."
+  },
+  {
+   "name": "loop",
+   "type": "boolean",
+   "fallback": "false",
+   "note": "Start again on its own four seconds after it finishes. Off, it rests on the picture."
+  },
+  {
+   "name": "run",
+   "type": "number",
+   "fallback": "0",
+   "note": "Change it to have the picture generated again: wire it to a reload button."
+  }
+ ],
+ "files": [
+  {
+   "name": "ImageLoader.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "image-loader-canvas.tsx",
+   "lang": "tsx"
+  },
+  {
+   "name": "image-loader.css",
+   "lang": "css"
+  }
+ ],
+ "info": {
+  "paragraphs": [
+   "The picture is averaged into a five-level pyramid on the same grid the squares are drawn on, and the canvas slides from the coarsest level to the finest while each square joins at its own moment, the middle before the edges. The squares are sized in whole device pixels, so every one is identical.",
+   "The ending is four still layers crossfading, two of them blurs baked once into canvases, because animating a real blur over the card dropped frames. The caption names each stage and counts it up; screen readers hear the stages and not the numbers. With reduced motion it resolves in under two seconds without the noise."
+  ],
+  "fromPinterest": false
+ },
+ "origin": {
+  "label": "Christmas drop"
+ }
+}

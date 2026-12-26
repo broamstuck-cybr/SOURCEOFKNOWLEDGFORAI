@@ -11,6 +11,7 @@
  "stageDark": "#17130f",
  "fill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A cardboard file box whose folders lift out by their tabs.",
  "blurb": "Five colourful folders standing in a cardboard file box, drawn as one SVG. Hover one and it is pulled up by its tab, the flap falls open a beat later and its sheets of paper trail behind on looser springs while its neighbours give way; click for a tug. The whole scene tilts with the pointer, and a theme change cross-fades every face and shadow.",
  "highlights": [
@@ -19,7 +20,7 @@
   "Neighbours give way",
   "Cross-fading theme"
  ],
- "usage": "import FileBox from \"@/components/library/FileBox\";\n\n<FileBox theme=\"light\" onPull={({ color, position }) => console.log(color, position)} />",
+ "usage": "import FileBox from \"@/components/pinui/FileBox\";\n\n<FileBox theme=\"light\" onPull={({ color, position }) => console.log(color, position)} />",
  "props": [
   {
    "name": "theme",

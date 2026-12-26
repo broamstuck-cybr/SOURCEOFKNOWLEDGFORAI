@@ -22,16 +22,16 @@
 `INDEX.md` per folder is the answer to "what is in here" — it is generated from `manifest.json`, so it is
 complete and current. Read it instead of listing folders or loading 66 MB of JSON.
 
-## 1. What exists — 7,662 items across six libraries
+## 1. What exists — 7,478 items across six libraries
 
 | Priority | Library | Items | What it gives | Code? |
 |---:|---|---:|---|---|
-| 1 | [`sources/pinui/`](sources/pinui/INDEX.md) | 41 | 30 React components + 11 page blocs, TSX + CSS, MIT, shadcn-installable | ✅ full source |
-| 2 | [`sources/threeui/`](sources/threeui/INDEX.md) | 961 | 3D / WebGL / motion direction: runtime, live demo, category | ⚠️ metadata only |
-| 3 | [`sources/motionsites/`](sources/motionsites/INDEX.md) | 321 | Whole-section briefs: hero, pricing, footer, ecommerce, SaaS | prompt only |
-| 4 | [`sources/lucianlabs/`](sources/lucianlabs/INDEX.md) | 400 | MIT elements with working code, runnable demo, theme tokens | ✅ full source |
-| 5 | [`sources/codefronts/`](sources/codefronts/INDEX.md) | 5,047 | Breadth: components, layouts, navigation, motion, design styles | prompt + code |
-| 6 | [`sources/getlayers/`](sources/getlayers/INDEX.md) | 892 | Five libraries — templates, 3D scenes, sections, backgrounds, gradients: stack, tone, variants, frame timings, Lighthouse, previews | 18 free prompts (1 captured) · 845 premium |
+| 1 | [`sources/pinui/`](sources/pinui/INDEX.md) | 52 | 41 React components + 11 page blocs, TSX + CSS, MIT, shadcn-installable | ✅ full source |
+| 2 | [`sources/threeui/`](sources/threeui/README.md) | 43 | 3D / WebGL / motion: 43 MIT components with full source, plus a site index of 2,483 site routes (961 item pages) | ✅ full source |
+| 3 | [`sources/motionsites/`](sources/motionsites/README.md) | 440 free | Index of 440 free rows (985 in total) with official links; 321 free prompt files kept in the tree | links + prompts |
+| 4 | [`sources/lucianlabs/`](sources/lucianlabs/INDEX.md) | 480 | MIT elements with working code, runnable demo, theme tokens | ✅ full source |
+| 5 | [`sources/codefronts/`](sources/codefronts/INDEX.md) | 5,089 | Breadth: components, layouts, navigation, motion, design styles | prompt + code |
+| 6 | [`sources/getlayers/`](sources/getlayers/INDEX.md) | 1,374 | Five libraries — templates, 3D scenes, sections, backgrounds, gradients: stack, tone, variants, frame timings, Lighthouse, previews 1,268 previews verified · 69 gated · links only |
 
 ## 2. The 100% rule (hard gate)
 

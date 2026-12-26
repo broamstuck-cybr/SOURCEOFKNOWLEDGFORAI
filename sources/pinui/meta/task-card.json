@@ -12,6 +12,7 @@
  "stageDark": "#0a0a0b",
  "spill": true,
  "isNew": false,
+ "isDrop": false,
  "tagline": "A task with subtasks on a connector tree, progress, priority and status.",
  "blurb": "A task card with its subtasks hung off one pixel-crisp connector tree. Tick one and its ring fills on a spring while the progress pill counts up and its bar fills; finish them all and the status turns to Done by itself. Priority and Status are coloured pills whose labels roll over as their width follows, and the ⋯ menu completes or resets everything.",
  "highlights": [
@@ -20,7 +21,7 @@
   "Status follows progress",
   "Rolling pill labels"
  ],
- "usage": "import TaskCard from \"@/components/library/TaskCard\";\n\n<TaskCard theme=\"light\" onChange={({ subtasks, priority, status }) => console.log(subtasks, priority, status)} />",
+ "usage": "import TaskCard from \"@/components/pinui/TaskCard\";\n\n<TaskCard theme=\"light\" onChange={({ subtasks, priority, status }) => console.log(subtasks, priority, status)} />",
  "props": [
   {
    "name": "theme",
